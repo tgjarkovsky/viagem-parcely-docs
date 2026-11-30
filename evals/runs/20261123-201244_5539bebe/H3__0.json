@@ -1,0 +1,154 @@
+{
+  "parcel": "Luboměř (688118) – 546/1",
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Parcela TTP 1,36 ha, kompaktní, 95 % v LPIS (obhospodařuje Zemědělská a.s. Spálov, pravděpodobně pacht). Půda je velmi slabá (třída V, ~14 bodů) a silně erozně ohrožená, přesto bez přírodních a záplavových omezení, tak stojí za oslovení vlastníka jako nízkonákladová investice. Hlavní slabiny jsou kvalita půdy, eroze a chybějící přímý přístup z komunikace.",
+    "parcel_category": "trvaly_travni_porost",
+    "actual_use_observed": "Na ortofotu udržovaná travní plocha, která navazuje na větší louku/pole na východě. Na západě sousedí s lesem, na severu s polní cestou. Je v souladu s KN i LPIS (TTP).",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Celá parcela je ve třídě ochrany V s vážným průměrem asi 14 bodů, tedy velmi nízká produkční kvalita.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Parcela je kompaktní, má 1,36 ha, šířku 62 m a je v LPIS. Nesousedí ale s komunikací, přístup vede přes sousední pozemky. Menší výměra pod 2 ha.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.efektivni_sirka_m",
+          "lpis.pokryti_pct",
+          "pristup.komunikace"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 4,
+        "rationale": "Běžná KN parcela bez ochrany mimo ZPF. Údaje z API KN (plomby) chybí, a proto nedávám víc než 4.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 3,
+        "rationale": "Parcela je mimo ZCHÚ, Natura i záplavy, ale je silně erozně ohrožená (SEO).",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela leží mimo zástavbu a je obklopena loukami a lesem, takže jde jen o zemědělské využití.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+        "severity": "nizka",
+        "description": "Podle katastru parcela nesousedí s komunikací. Na ortofotu je polní cesta těsně nad severní hranicí, ale oddělená sousedním pozemkem. U polí v honu je to běžné, ale při samostatném prodeji nebo změně uživatele je to slabina.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "EROZE_SEO",
+        "severity": "nizka",
+        "description": "Díl půdního bloku je silně erozně ohrožený. To může omezit orbu a ovlivnit podmínky dotací, u trvalého travního porostu je to ale méně podstatné.",
+        "fact_refs": [
+          "lpis.dily"
+        ]
+      },
+      {
+        "code": "SLABA_BONITA",
+        "severity": "stredni",
+        "description": "Celá parcela je ve třídě ochrany V s bodovou výnosností asi 14 a úřední cenou asi 1,28 Kč/m². Je to půda s nízkou produkční hodnotou.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer",
+          "bpej.cena_kc_m2_vazeny_prumer"
+        ]
+      },
+      {
+        "code": "PACHT_LPIS",
+        "severity": "nizka",
+        "description": "Půdu v LPIS užívá Zemědělská a.s. Spálov. Pravděpodobně jde o pacht, což dává výnos z pachtu, ale omezuje volné nakládání.",
+        "fact_refs": [
+          "lpis.uzivatele"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Stabilní pachtovní příjem od stávajícího uživatele, pokud pacht existuje. Pozemek je součástí většího bloku 18 ha, takže je zemědělsky využívaný.",
+        "fact_refs": [
+          "lpis.dily",
+          "lpis.uzivatele"
+        ]
+      },
+      {
+        "description": "Velmi nízká úřední cena půdy naznačuje nízkou vstupní cenu. Tržní cenu to neurčuje.",
+        "fact_refs": [
+          "bpej.cena_kc_m2_vazeny_prumer"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN: ochrana, plomby, zástavy, LV",
+        "why_it_matters": "Bez nich nelze potvrdit právní čistotu a zvláštní ochranu.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a opakovat dotaz, nebo vyžádat LV z dálkového přístupu do KN."
+      },
+      {
+        "what": "Vlastník, pachtovní smlouva, věcná břemena a územní plán",
+        "why_it_matters": "Určují možnost koupě, podmínky pachtu a případný přístup.",
+        "how_to_obtain": "LV z katastru, dotaz na vlastníka a uživatele (Zemědělská a.s. Spálov), vyjádření obce k ÚP."
+      }
+    ],
+    "verdict": "ZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Vyžádat LV a ověřit vlastníka, podíly, břemena a zástavy.",
+      "Zjistit u Zemědělské a.s. Spálov, zda půdu užívá na základě pachtu, a jeho podmínky.",
+      "Ověřit způsob přístupu přes sousední pozemky, případně věcné břemeno cesty.",
+      "Zkontrolovat územní plán na webu obce.",
+      "Doplnit data z API KN (CUZK_API_KEY) a zvážit cenu vzhledem k třídě V a erozi."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:13:24+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 18.3,
+    "cost_usd_equiv": 0.0510374,
+    "num_turns": 3,
+    "image": true
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "parcel": "Břežany II (614955) – 1490",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Parcela 1490 je ostatní plocha se způsobem využití silnice: pruh dlouhý asi 1,7 km a široký asi 13 m, který vede polní krajinou k zástavbě obce. Ortofoto to potvrzuje. Není to zemědělská ani lesní půda, takže je mimo profil Viagem. Zápis o 60 % v LPIS je jen překryv s okolními půdními bloky.",
+    "parcel_category": "ostatni_plocha",
+    "actual_use_observed": "Na ortofotu je dlouhý úzký pruh komunikace mezi poli, vedoucí k zástavbě obce. Odpovídá katastru (silnice). Překryv s půdními bloky v LPIS (60 %) je nejspíš nepřesnost hranic nebo okraj obdělávaných bloků, ne skutečné zemědělské využití.",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 1,
+        "rationale": "Neprodukční plocha, silnice. BPEJ se neuplatňuje.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Úzký protáhlý pruh o šířce asi 13 m a délce 1,7 km, prakticky nesamostatný a bez zemědělského využití.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby a ochrana z API KN nejsou k dispozici. Komunikace obvykle patří obci nebo kraji a nelze ji běžně vykoupit.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.zpusob_vyuziti"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Mimo ZCHÚ, Natura i záplavová území. Eroze v dotčených blocích LPIS je nulá nebo nízká.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Komunikace nemá jiné využití než dopravní, i když jeden konec sousedí se zástavbou.",
+        "fact_refs": [
+          "mapa.zpusob_vyuziti",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MIMO_PROFIL_SILNICE",
+        "severity": "vysoka",
+        "description": "Parcela je ostatní plocha se způsobem využití silnice, ne zemědělská ani lesní půda. Na ortofotu je komunikace.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "UZKY_PRUH",
+        "severity": "vysoka",
+        "description": "Pruh o efektivní šířce 12,7 m a délce téměř 1,7 km, kompaktnost 0,02. Samostatně není využitelný.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost"
+        ]
+      },
+      {
+        "code": "LPIS_PREKRYV",
+        "severity": "nizka",
+        "description": "LPIS eviduje 60 % parcely jako orné bloky tří uživatelů. Na ortofotu je tam silnice, takže jde o překryv hranic, ne o skutečně obdělávanou půdu.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.dily",
+          "ortofoto"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN (ochrana, plomby, LV, vlastník)",
+        "why_it_matters": "Pro verdikt nejsou rozhodující, protože parcela je mimo profil.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit dotaz znovu, nebo vyžádat výpis z LV."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Parcelu nezařazovat do výkupu, je to silnice mimo profil.",
+      "Zkontrolovat sousední orné parcely (např. ty, které na ni navazují) jako samostatné nákupní příležitosti."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:11:46+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 29.1,
+    "cost_usd_equiv": 0.0614031,
+    "num_turns": 4,
+    "image": true
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "parcel": "Břežany II (614955) – 1500",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Orná půda 0,9 ha s nejlepší bonitou (třída ochrany I, 87 bodů), kompaktní tvar, přístup z komunikace, bez Natury a záplav. Na ortofotu ale vypadá jako neobdělávaná, částečně zarostlá plocha u zemědělského areálu a v LPIS není vedena. KN tedy neodpovídá skutečnému využití, proto PROVERIT. Kvalitní půda a poloha na okraji obce jsou plus, ale výměra je pod 1 ha a chybí data z API KN.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Ortofoto: světlá, řídce zarostlá plocha bez viditelného obdělávání (pravděpodobně úhor nebo ruderál). Sousedí se zemědělským areálem (haly) a zástavbou obce, na jihu s alejí a silnicí. V LPIS parcela není, nikdo na ní nehospodaří jako na zemědělské půdě.",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 5,
+        "rationale": "Třída ochrany I a 87 bodů BPEJ (kód 2.01.00) na celé výměře. Skutečné využití ale vypadá nevyužívané.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Kompaktní tvar, šířka 73 m a přístup z komunikace jsou dobré. Výměra je pod 1 ha a parcela není v LPIS, což je problém.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "tvar.efektivni_sirka_m",
+          "pristup.komunikace",
+          "lpis.pokryti_pct"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby, ochrana a LV nejsou známy, protože API KN neběželo. Rozpor KN s ortofotem a LPIS snižuje jistotu.",
+        "fact_refs": [
+          "mapa.existuje",
+          "mapa.druh_pozemku",
+          "lpis.pokryti_pct"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Mimo ZCHÚ, Natura 2000 i záplavová území. Údaj o erozi chybí, protože parcela není v LPIS.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 3,
+        "rationale": "Parcela leží na okraji obce u zemědělského areálu a zástavby. Bez územního plánu nelze říct víc.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "mapa.budova"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "ROZPOR_KN_REALITA",
+        "severity": "stredni",
+        "description": "V KN je orná půda, ale na ortofotu je zjevně neobdělávaná, zarostlá plocha vedle zemědělského areálu. Skutečný stav (úhor, ruderál, zázemí areálu) je třeba ověřit.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "MIMO_LPIS",
+        "severity": "stredni",
+        "description": "Parcela není v LPIS, nikdo ji nehlásí jako obhospodařovanou. Pozemek tak nepřináší pachtovní výnos a nelze ověřit erozní ohrožení. Může jít o nevyužívanou půdu nebo o chybu v evidenci.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.dily",
+          "lpis.uzivatele"
+        ]
+      },
+      {
+        "code": "NEZNAME_PRAVNI_STAV",
+        "severity": "stredni",
+        "description": "API KN neodpovědělo, takže plomby, ochrana a zápisy z LV nejsou známy.",
+        "fact_refs": [
+          "mapa.existuje"
+        ]
+      },
+      {
+        "code": "MALA_VYMERA",
+        "severity": "nizka",
+        "description": "Výměra 0,9 ha je malá a hodí se spíš jako doplněk k větším celkům.",
+        "fact_refs": [
+          "mapa.vymera_m2"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Půda třídy I s 87 body je špičková a po obnovení obdělávání nebo pachtu dobře zhodnotitelná.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer"
+        ]
+      },
+      {
+        "description": "Parcela je na okraji obce u zemědělského areálu a dobře dostupná ze silnice. Případný potenciál nad zemědělské využití závisí na územním plánu.",
+        "fact_refs": [
+          "pristup.sousedni_komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Vlastník, spoluvlastnické podíly, plomby, věcná břemena, zástavy a pachtovní smlouvy",
+        "why_it_matters": "Bez nich nelze říct, kdo parcelu užívá ani jestli je prodejná.",
+        "how_to_obtain": "List vlastnictví z KN (nahlížení do KN), doplnit CUZK_API_KEY. Pachty zjistit dotazem u vlastníka."
+      },
+      {
+        "what": "Územní plán obce Břežany II",
+        "why_it_matters": "Parcela je u zástavby a zemědělského areálu a může mít jiné určení než zemědělské.",
+        "how_to_obtain": "Územní plán na webu obce nebo úřadu územního plánování."
+      },
+      {
+        "what": "Skutečné využití pozemku",
+        "why_it_matters": "Parcela není v LPIS a na ortofotu vypadá nevyužívaná, což rozhoduje o ceně i způsobu využití.",
+        "how_to_obtain": "Terénní ohledání a dotaz u vlastníka nebo sousedního zemědělského podniku."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Doplnit API KN a stáhnout LV: vlastník, podíly, plomby, břemena, zástavy.",
+      "Zjistit v terénu, jak je parcela skutečně využívána a proč není v LPIS.",
+      "Zkontrolovat územní plán, zda parcela nemá jiné určení než zemědělské.",
+      "Zjistit, jestli parcelu nepoužívá sousední zemědělský areál bez smlouvy nebo na základě pachtu.",
+      "Při kladném výsledku oslovit vlastníka."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T18:56:27+00:00",
+    "prompt_version": "a73a7854",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 45.4,
+    "cost_usd_equiv": 0.08365209999999998,
+    "num_turns": 4,
+    "image": true
+  }
+}

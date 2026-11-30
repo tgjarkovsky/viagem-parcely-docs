@@ -1,0 +1,153 @@
+{
+  "parcel": "Hrušovany u Brna (648833) – 1800/3",
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Orná půda 1,19 ha, 99 % ve II. třídě ochrany (61 bodů). Obhospodařuje ji Zemědělské družstvo Hrušovany (93,8 % v LPIS), takže je pravděpodobně propachtovaná. Parcela je dlouhý pruh podél potoka a cesty, bez zásahu ZCHÚ, Natury i záplav. Verdikt je ZAJEM: je v profilu a nemá žádné vysoké riziko. Slabinou je menší výměra a protáhlý tvar.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu je dlouhý úzký pruh orné půdy mezi korytem vodního toku s doprovodnou zelení a polem ZD. Na východě sousedí s ostatní komunikací a zahrádkářskou či chatovou osadou. LPIS eviduje 93,8 % parcely, většinou jako ornou půdu a menší část jako úhor. Zástavba, les ani vodní plocha na parcele nejsou.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 4,
+        "rationale": "Třída ochrany II na 99,4 % parcely by podle rubriky dávala 5. Bodová výnosnost je ale jen 61, proto 4.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Výměra 1,19 ha je pod 2 ha a tvar je protáhlý (kompaktnost 0,25, délka 365 m, šířka 33 m). Přístup z komunikace je a parcela je v LPIS, takže zbývá jeden problém.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "pristup.komunikace",
+          "lpis.pokryti_pct"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 4,
+        "rationale": "Běžná KN parcela druhu orná půda, ochrana jen ZPF. Plomby z API KN nejsou k dispozici, proto nejvýš 4.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 4,
+        "rationale": "Parcela je mimo ZCHÚ, Natura 2000 i záplavová území. Většina je mírně erozně ohrožená (MEO-VR), proto 4.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 3,
+        "rationale": "Parcela sousedí s chatovou či zahrádkářskou osadou na okraji zástavby. Bez územního plánu nelze říct víc.",
+        "fact_refs": [
+          "ortofoto",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "PROTAHLY_TVAR",
+        "severity": "nizka",
+        "description": "Parcela je dlouhý pruh 365 m × 33 m o výměře 1,19 ha. Je pod 2 ha a hůře se obdělává samostatně. Je ale obdělávaná společně se sousedním blokem ZD.",
+        "fact_refs": [
+          "tvar.kompaktnost",
+          "tvar.delka_m",
+          "tvar.efektivni_sirka_m",
+          "mapa.vymera_m2"
+        ]
+      },
+      {
+        "code": "PACHT_ZD",
+        "severity": "nizka",
+        "description": "Parcelu obhospodařuje Zemědělské družstvo Hrušovany. Uživatel v LPIS není vlastník, takže je pravděpodobně propachtovaná. To je pro investora běžné a dává to výnos z pachtu, ale omezuje to volné nakládání.",
+        "fact_refs": [
+          "lpis.uzivatele"
+        ]
+      },
+      {
+        "code": "EROZE_MEO",
+        "severity": "nizka",
+        "description": "Na většině parcely (76 %) je LPIS blok označen jako mírně erozně ohrožený.",
+        "fact_refs": [
+          "lpis.dily"
+        ]
+      },
+      {
+        "code": "KOMUNIKACE_PRISTUP",
+        "severity": "nizka",
+        "description": "Sousední komunikace je ostatní komunikace. Katastr nezaručuje její sjízdnost ani veřejný přístup. Na ortofotu je při východní hranici cesta.",
+        "fact_refs": [
+          "pristup.sousedni_komunikace",
+          "ortofoto"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Pacht družstvu zajišťuje průběžný výnos a parcela je bez problémů obdělávána. Nabízí se jednání o dlouhodobém pachtu.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "lpis.pokryti_pct"
+        ]
+      },
+      {
+        "description": "Parcela leží na kvalitní půdě (třída II, 61 bodů). Přiléhá k chatové osadě, takže by mohla mít potenciál nad rámec zemědělství, ale bez územního plánu to nelze doložit.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "ortofoto"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN: plomby, způsob ochrany a BPEJ z KN",
+        "why_it_matters": "Bez nich nelze vyloučit plomby ani zjednodušenou evidenci.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit analýzu znovu, nebo zkontrolovat LV v Nahlížení do KN."
+      },
+      {
+        "what": "Vlastník, spoluvlastnické podíly, břemena a pachtovní smlouva",
+        "why_it_matters": "Ovlivňují možnost koupě a výši pachtu.",
+        "how_to_obtain": "LV z katastru nemovitostí a dotaz u vlastníka a ZD."
+      },
+      {
+        "what": "Územní plán obce Hrušovany u Brna",
+        "why_it_matters": "Rozhoduje o případném upsidu u osady a o omezeních, například u protierozních a vodohospodářských opatření.",
+        "how_to_obtain": "Územní plán na webu obce nebo úřadu územního plánování."
+      }
+    ],
+    "verdict": "ZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Stáhnout LV a ověřit vlastníka, podíly, plomby a břemena.",
+      "Zjistit u ZD nebo vlastníka pachtovní smlouvu (doba, výše pachtovného).",
+      "Zkontrolovat územní plán a případná omezení u vodního toku.",
+      "Doplnit API KN (CUZK_API_KEY) kvůli plombám a ochraně.",
+      "Ověřit na místě fyzický přístup po ostatní komunikaci."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:12:44+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 43.8,
+    "cost_usd_equiv": 0.10349249999999999,
+    "num_turns": 4,
+    "image": true
+  }
+}

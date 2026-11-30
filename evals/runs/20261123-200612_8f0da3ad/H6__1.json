@@ -1,0 +1,165 @@
+{
+  "parcel": "Hašlovice (781193) – 615/5",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Velký blok 12,8 ha vedený jako orná půda, v terénu převážně louka/pole, obhospodařovaný dvěma firmami (pravděpodobně pacht). Bonita je velmi slabá (vážený průměr 14,7 bodu, 76 % výměry třída V), bez omezení z ochrany přírody a záplav. PROVERIT: KN (orná půda) se rozchází s LPIS (24 % je TTP) a na ortofotu je v obrysu parcely vidět zalesněný pruh. Je třeba ověřit skutečné využití a podíl lesa.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Většina parcely je travnatý nebo polní porost, v severovýchodní části louka. Při východní hranici je v obrysu tmavý zalesněný pruh. LPIS vede 74 % jako ornou půdu a 24 % jako TTP.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Vážený průměr 14,7 bodu a 76 % výměry třídy V. Třída I (21 %) má jen 24 bodů, což působí nesourodě.",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Kompaktní blok 12,8 ha, v LPIS (98 %), ale podle katastru bez přístupu z komunikace. Do parcely zasahuje lesní pruh.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "lpis.pokryti_pct",
+          "pristup.komunikace",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby a ochrana z KN nejsou k dispozici. Je zjištěn rozpor druhu pozemku s LPIS a ortofotem a chybí přístup z komunikace.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.druh_pozemku",
+          "lpis.dily",
+          "pristup.komunikace"
+        ]
+      },
+      "omezeni": {
+        "value": 4,
+        "rationale": "Mimo ZCHÚ, Natura i záplavy. Část (DPB SUTERA, 24 %) je silně erozně ohrožená, zbytek mírně.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.natura_evl",
+          "ochrana.natura_po",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Pole mimo zástavbu, hraničí s lesy a loukami. Bez ÚP žádný doložitelný potenciál.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "ROZPOR_KN_LPIS_ORTOFOTO",
+        "severity": "stredni",
+        "description": "KN vede celou parcelu jako ornou půdu, LPIS z 24 % jako trvalý travní porost (jiný uživatel, přechodné období) a na ortofotu je v obrysu zalesněný pruh. Skutečný druh a podíl lesa je nutné ověřit.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "lpis.dily",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "SLABA_BONITA",
+        "severity": "stredni",
+        "description": "Vážený průměr 14,7 bodu, 76 % výměry ve třídě V. Úřední cena asi 2 Kč/m². Půda je produkčně slabá, hodnota je spíš ve výměře. Údaje BPEJ jsou vnitřně nesourodé (třída I s 24 body).",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct",
+          "bpej.cena_kc_m2_vazeny_prumer",
+          "bpej.kody"
+        ]
+      },
+      {
+        "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+        "severity": "nizka",
+        "description": "Parcela podle katastru nesousedí s komunikací. Přístup vede přes sousední pozemky, což je u polí v honu běžné, ale právně nezajištěný přístup.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      },
+      {
+        "code": "EROZE",
+        "severity": "nizka",
+        "description": "Část parcely (24 %) je silně erozně ohrožená (SEO), zbytek mírně (MEO).",
+        "fact_refs": [
+          "lpis.dily"
+        ]
+      },
+      {
+        "code": "DVA_UZIVATELE_PACHT",
+        "severity": "nizka",
+        "description": "Půdu užívají dva různí uživatelé, pravděpodobně pacht. Omezuje volné nakládání, ale je zdrojem výnosu z pachtu.",
+        "fact_refs": [
+          "lpis.uzivatele"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Velká souvislá výměra 12,8 ha, kompaktní blok, v LPIS. Pravděpodobný pachtovní příjem od stávajících uživatelů.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "lpis.pokryti_pct",
+          "lpis.uzivatele"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN (plomby, způsob ochrany, BPEJ z KN, LV)",
+        "why_it_matters": "Nelze vyloučit plombu nebo zvláštní evidenci. Chybí potvrzení BPEJ z katastru.",
+        "how_to_obtain": "Zadat CUZK_API_KEY a spustit dotaz znovu, nebo stáhnout LV z Nahlížení do KN."
+      },
+      {
+        "what": "Podíl lesa a TTP uvnitř parcely",
+        "why_it_matters": "Les v parcele vedené jako orná půda mění hodnotu i využití.",
+        "how_to_obtain": "Porovnat geometrii s ortofotem, případně s aktuální KN mapou a LPIS."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Ověřit rozpor KN × LPIS × ortofoto: podíl lesa a TTP v parcele.",
+      "Stáhnout LV: vlastníci, podíly, plomby, břemena.",
+      "Zjistit pachtovní smlouvy s AGROCON Kájov a SUTERA (doba, cena, výpověď).",
+      "Ověřit přístup a věcná břemena cesty přes sousední pozemky.",
+      "Prověřit územní plán a smysluplnost nákupu při velmi nízké bonitě."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:07:29+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 42.2,
+    "cost_usd_equiv": 0.0822811,
+    "num_turns": 4,
+    "image": true
+  }
+}

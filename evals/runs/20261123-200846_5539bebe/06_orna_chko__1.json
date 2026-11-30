@@ -1,0 +1,161 @@
+{
+  "parcel": "Rovné (742210) – 283",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "VZCHU_ZONA_I",
+      "severity": "vysoka",
+      "message": "I. zóna VZCHÚ: CHKO Žďárské vrchy – zóna III.",
+      "fact_refs": [
+        "ochrana.vzchu_zona"
+      ],
+      "verdict_cap": "PROVERIT"
+    }
+  ],
+  "assessment": {
+    "summary": "Orná půda 1,74 ha v CHKO Žďárské vrchy, zóna III, celá v LPIS u AGRO Rozsochy, a.s. (pravděpodobně pacht). Půda je slabá (cca 22 bodů, třída III a IV). Tvrdý flag označuje zónu jako „I. zóna“, ale data uvádějí zónu III, takže jde nejspíš o chybu pravidla. Verdikt je omezen na PROVERIT, dokud se zóna neověří. Pokud je to opravdu zóna III, parcela je v profilu a vlastníka lze oslovit.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu je obdělávané pole bez zástavby, lesa a vodní plochy, parcela nemá viditelnou hranici vůči okolním polím. V LPIS je 100 % parcely jako standardní orná půda, což odpovídá KN.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Vážený průměr 21,9 bodu, 65 % třída III a 35 % třída IV. Je to podprůměrná půda (body < 40).",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 4,
+        "rationale": "Kompaktní celek 1,74 ha, šířka 66 m, sousedí s komunikací a je celý v LPIS. Mírně pod 2 ha a nepravidelný tvar.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.efektivni_sirka_m",
+          "tvar.kompaktnost",
+          "pristup.komunikace",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Běžná KN parcela s ochranou ZPF a CHKO. API KN neodpovědělo, takže plomby a ochrana z KN nejsou známé. Zóna CHKO je ve sporu s flagem.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "ochrana.vzchu_zona"
+        ]
+      },
+      "omezeni": {
+        "value": 3,
+        "rationale": "Celá parcela leží v CHKO, zóna III. Je mimo Natura 2000, MZCHÚ i záplavy, eroze je mírná.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.vzchu_zona",
+          "ochrana.natura_evl",
+          "ochrana.natura_po",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela leží uprostřed polí bez zástavby a navíc v CHKO. Využití je jen zemědělské.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ochrana.vzchu",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "VZCHU_ZONA_FLAG",
+        "severity": "stredni",
+        "description": "Tvrdý flag označuje zónu jako I. zónu VZCHÚ, ale v textu i v datech je CHKO Žďárské vrchy zóna III. Flag nejspíš zbytečně omezuje verdikt, nutno ověřit skutečnou zónu.",
+        "fact_refs": [
+          "ochrana.vzchu_zona"
+        ]
+      },
+      {
+        "code": "CHKO_ZONA_III",
+        "severity": "nizka",
+        "description": "Celá parcela leží v CHKO, zóna III. Omezení jsou mírná a běžné zemědělské hospodaření je obvykle možné, mohou ale platit zvláštní podmínky.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.vzchu_zona"
+        ]
+      },
+      {
+        "code": "SLABA_PUDA",
+        "severity": "stredni",
+        "description": "Půda má nízkou bonitu, vážený průměr 21,9 bodu, třída III a IV. Úřední cena je jen 2,63 Kč/m².",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.cena_kc_m2_vazeny_prumer",
+          "bpej.tridy_ochrany_pct"
+        ]
+      },
+      {
+        "code": "PACHT_LPIS",
+        "severity": "nizka",
+        "description": "Celou parcelu obhospodařuje AGRO Rozsochy, a.s. Jde pravděpodobně o pacht, který omezuje volné nakládání, ale dává výnos z pachtu.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "lpis.pokryti_pct"
+        ]
+      },
+      {
+        "code": "EROZE_MIRNA",
+        "severity": "nizka",
+        "description": "Parcela je mírně erozně ohrožená.",
+        "fact_refs": [
+          "lpis.dily"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Pravděpodobný pachtovní vztah s aktivním zemědělcem dává stabilní výnos z pachtu a parcela je kompaktní a dobře dostupná.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "tvar.kompaktnost",
+          "pristup.komunikace"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Ochrana, BPEJ z KN a plomby z API KN",
+        "why_it_matters": "Bez nich nelze vyloučit plombu nebo jinou evidenci. Kódy BPEJ jsme ale získali z VÚMOP.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit dotaz znovu, případně ověřit na nahlížení do KN."
+      },
+      {
+        "what": "Skutečná zóna CHKO Žďárské vrchy",
+        "why_it_matters": "Flag uvádí I. zónu, data zónu III. Zóna I by byla vážné omezení a změnila by verdikt na NEZAJEM.",
+        "how_to_obtain": "Ověřit v mapě zonace AOPK nebo ve vyhlášce o CHKO, případně u správy CHKO."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Ověřit zonaci CHKO pro parcelu 283 v k.ú. Rovné (zóna III, ne I) a případně opravit flag.",
+      "Doplnit data z API KN (plomby, ochrana) nebo zkontrolovat nahlížení do KN.",
+      "Po ověření zóny oslovit vlastníka a vyžádat LV (vlastníci, podíly, břemena, zástavy).",
+      "Zjistit pachtovní smlouvu s AGRO Rozsochy, a.s. (doba, výše pachtu, výpověď).",
+      "Ověřit v územním plánu obce, zda parcela nemá jiné určení."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:10:05+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 43.1,
+    "cost_usd_equiv": 0.08284019999999999,
+    "num_turns": 4,
+    "image": true
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "parcel": "Boršice u Blatnice (607975) – 2759/61",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    },
+    {
+      "code": "UZKY_PRUH",
+      "severity": "stredni",
+      "message": "Úzký pruh (efektivní šířka 4.9 m).",
+      "fact_refs": [
+        "tvar.efektivni_sirka_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Úzký pruh orné půdy (1 310 m², šířka cca 5 m, délka 269 m) uprostřed velkého honu, který obhospodařuje Dolňácko, a.s. Samostatně je prakticky neobhospodařovatelný a nesousedí s žádnou komunikací. Využitelný je jen společně s okolními pozemky, proto NEZAJEM. Dával by smysl jen jako součást většího balíku s navazujícími parcelami.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu je pruh součástí jednoho velkého zemědělského honu, který se obdělává jako celek. LPIS potvrzuje 95 % pokrytí (Dolňácko, a.s.). Na parcele není zástavba. Jižní konec zasahuje do okraje stromořadí.",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 4,
+        "rationale": "Třída ochrany III, 63 bodů, spadá do pásma 55–69.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Úzký pruh o šířce 4,9 m, výměra 0,13 ha a bez sousedící komunikace. Samostatně se neobhospodařuje, jen jako součást okolního honu.",
+        "fact_refs": [
+          "tvar.uzky_pruh",
+          "tvar.efektivni_sirka_m",
+          "pristup.komunikace",
+          "mapa.vymera_m2",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "API KN nebylo k dispozici, takže plomby a ochrana z KN nejsou známé. Ostatní registry nic zvláštního nenaznačují. Chybí zajištěný přístup.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "pristup.komunikace"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Parcela je mimo ZCHÚ, Natura 2000 i záplavová území. Eroze je mírná.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela leží uprostřed polí, ne u zástavby. Využití je jen zemědělské.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "UZKY_PRUH",
+        "severity": "vysoka",
+        "description": "Efektivní šířka je 4,9 m při délce 269 m, takže parcela je samostatně nepoužitelná. Obdělávat ji lze jen společně se sousedními pozemky.",
+        "fact_refs": [
+          "tvar.uzky_pruh",
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+        "severity": "nizka",
+        "description": "Podle katastru parcela nesousedí s žádnou komunikací. Přístup vede přes sousední pozemky, což je u polí uvnitř honu běžné.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      },
+      {
+        "code": "MALA_VYMERA",
+        "severity": "stredni",
+        "description": "Výměra je jen 0,13 ha, takže ji nelze smysluplně využít ani prodat samostatně.",
+        "fact_refs": [
+          "mapa.vymera_m2"
+        ]
+      },
+      {
+        "code": "RUZNA_KULTURA_LPIS",
+        "severity": "nizka",
+        "description": "Parcela leží z 90,7 % na orné půdě a ze 4,3 % na TTP. Jde o běžný rozdíl mezi evidencemi.",
+        "fact_refs": [
+          "lpis.dily"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Pacht Dolňácko, a.s. by mohl přinášet drobný výnos. Pruh má hodnotu hlavně pro vlastníka okolních pozemků, kterému by se mohl hodit jako doplněk.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN: plomby, ochrana a BPEJ z KN",
+        "why_it_matters": "Bez nich nelze vyloučit omezení v katastru. Verdikt by to ale nezměnilo.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit dotaz znovu."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Oslovit vlastníka jen v případě, že jde o součást většího balíku okolních parcel.",
+      "Zjistit, komu patří sousední parcely, a zvážit společný výkup.",
+      "Doplnit údaje z API KN a prověřit LV, břemena a pacht Dolňácko, a.s., až při případném zájmu o balík."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:13:17+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 33.6,
+    "cost_usd_equiv": 0.0685823,
+    "num_turns": 4,
+    "image": true
+  }
+}

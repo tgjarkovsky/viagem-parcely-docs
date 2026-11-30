@@ -1,0 +1,126 @@
+{
+  "parcel": "Malá Bělá (690023) – 388",
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Velký souvislý lesní pozemek (cca 60,7 ha) mimo ZCHÚ a Natura 2000, s přístupem z komunikací. Ortofoto potvrzuje převážně zapojený les. Je v profilu a bez závažných rizik, takže stojí za oslovení vlastníka. Chybí údaje z API KN (plomby, ochrana), ty se ověří při standardní due diligence.",
+    "parcel_category": "lesni_pozemek",
+    "actual_use_observed": "Ortofoto: převážně zapojený les (jehličnatý a smíšený) v dlouhém úzkém pásu. Na okolních lesích jsou místy holiny, na parcele jen drobně. V LPIS není, což u lesa odpovídá.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 3,
+        "rationale": "Les se hodnotí podle ortofota: převážně zapojený porost. Bez dat o druhu porostu a zásobě je maximum 3.",
+        "fact_refs": [
+          "ortofoto",
+          "mapa.druh_pozemku",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 4,
+        "rationale": "Velká výměra a přístup z komunikací po velké části hranice. Protáhlý tvar (délka 2,7 km, kompaktnost 0,2) hodnocení mírně snižuje.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "tvar.delka_m",
+          "tvar.efektivni_sirka_m",
+          "pristup.komunikace",
+          "pristup.sousedni_komunikace"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Běžná KN parcela, ale údaje o plombách a ochraně z API KN chybí.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.existuje"
+        ]
+      },
+      "omezeni": {
+        "value": 4,
+        "rationale": "Mimo ZCHÚ a Natura. Do záplavových území zasahuje jen zanedbatelně (Q20 0,1 %, Q500 0,3 %), aktivní zóna 0 %.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.q20_pct",
+          "zaplavy.q500_pct"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Rozsáhlý les mimo zástavbu, jen lesnické využití. Jižní cíp sousedí se zástavbou, ale jde o zanedbatelný podíl.",
+        "fact_refs": [
+          "ortofoto",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "PROTAHLY_TVAR",
+        "severity": "nizka",
+        "description": "Parcela je protáhlá (délka 2,7 km, efektivní šířka 225 m, kompaktnost 0,2). Těžba a správa jsou o něco složitější.",
+        "fact_refs": [
+          "tvar.kompaktnost",
+          "tvar.delka_m",
+          "tvar.efektivni_sirka_m"
+        ]
+      },
+      {
+        "code": "ZAPLAVY_Q20_MINIMALNI",
+        "severity": "nizka",
+        "description": "Zanedbatelný zásah do záplavového území (Q20 0,1 %), bez aktivní zóny.",
+        "fact_refs": [
+          "zaplavy.q20_pct",
+          "zaplavy.aktivni_zona_pct"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Velká souvislá lesní plocha (cca 60 ha) s dobrým přístupem z veřejných i ostatních komunikací, vhodná pro dlouhodobé držení.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "pristup.sousedni_komunikace"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN: plomby, ochrana, LV",
+        "why_it_matters": "Mohou odhalit řízení o změně nebo omezení, která z ostatních zdrojů nejsou vidět.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY, případně stáhnout LV z dálkového přístupu do KN."
+      },
+      {
+        "what": "Druh, věk a zásoba porostu (LHP/LHO)",
+        "why_it_matters": "Hodnota lesa závisí hlavně na porostu, ortofoto to neukáže.",
+        "how_to_obtain": "Výpis z lesního hospodářského plánu nebo osnovy u pověřeného orgánu státní správy lesů (obec s rozšířenou působností) či od vlastníka."
+      }
+    ],
+    "verdict": "ZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Stáhnout LV: vlastník, podíly, břemena, zástavy.",
+      "Ověřit přístup po komunikacích 437, 438 a 441 (veřejné, nebo soukromé).",
+      "Vyžádat LHP/LHO a údaje o porostu a těžbě.",
+      "Ověřit územní plán a případné lesnické omezení (lesy zvláštního určení, ochranné lesy).",
+      "Doplnit data z API KN (CUZK_API_KEY) a zkontrolovat plomby."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:09:21+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 35.3,
+    "cost_usd_equiv": 0.0825145,
+    "num_turns": 4,
+    "image": true
+  }
+}

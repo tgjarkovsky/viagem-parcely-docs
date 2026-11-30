@@ -1,0 +1,177 @@
+{
+  "parcel": "Bečváry (601292) – 650/1",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "AKTIVNI_ZONA_ZAPLAV",
+      "severity": "vysoka",
+      "message": "16.9 % parcely leží v aktivní zóně záplavového území.",
+      "fact_refs": [
+        "zaplavy.aktivni_zona_pct"
+      ],
+      "verdict_cap": "PROVERIT"
+    },
+    {
+      "code": "UZKY_PRUH",
+      "severity": "stredni",
+      "message": "Úzký pruh (efektivní šířka 8.6 m).",
+      "fact_refs": [
+        "tvar.efektivni_sirka_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Parcela 650/1 vedená jako orná půda (0,16 ha) je ve skutečnosti úzký pás dřevin na břehu rybníka. Přes kvalitní BPEJ (třída II, 83 bodů) je neobdělávatelná: pruh široký 8,6 m, mimo LPIS, z 16,9 % v aktivní zóně záplav. Jako samostatný nákup nedoporučuji; strop verdiktu je PROVERIT, reálně jde spíš o nezájem.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu je souvislý pás stromů a keřů (břehový porost) na břehu rybníka, ne orná půda. Parcela není v LPIS a nikdo ji nehospodaří.",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "BPEJ by dávala třídu II a 83 bodů, ale na ortofotu je dřevinný porost a půda se nevyužívá. Skóre proto snižuji.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Členitý protáhlý pruh šířky 8,6 m o výměře 0,16 ha, zarostlý, mimo LPIS. Samostatně prakticky nehospodařit. S komunikací sousedí jen 6,9 m.",
+        "fact_refs": [
+          "tvar.uzky_pruh",
+          "tvar.efektivni_sirka_m",
+          "tvar.kompaktnost",
+          "mapa.vymera_m2",
+          "lpis.pokryti_pct",
+          "pristup.sousedni_komunikace",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby a ochrana z API KN nejsou k dispozici (zdroj přeskočen). Rozpor mezi druhem pozemku a skutečným stavem přidává nejistotu. Vlastnictví a břemena ve vstupu nejsou.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "ortofoto"
+        ]
+      },
+      "omezeni": {
+        "value": 1,
+        "rationale": "16,9 % parcely leží v aktivní zóně záplavového území, v Q100 je 30,5 %. Natura ani ZCHÚ parcelu nezasahují.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.q100_pct",
+          "ochrana.natura_evl",
+          "ochrana.natura_po",
+          "ochrana.vzchu",
+          "ochrana.mzchu"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Pruh na břehu rybníka v záplavovém území, bez územního plánu nelze doložit žádný potenciál. Sousedí s rybníkem a areálem, ale parcela sama je nezastavitelná.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "AKTIVNI_ZONA_ZAPLAV",
+        "severity": "vysoka",
+        "description": "16,9 % parcely leží v aktivní zóně záplavového území, kde platí přísná omezení. Dalších 30,5 % je v Q100.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.q100_pct"
+        ]
+      },
+      {
+        "code": "UZKY_PRUH",
+        "severity": "stredni",
+        "description": "Efektivní šířka 8,6 m, délka asi 183 m, kompaktnost 0,12. Pro zemědělské využití je nepoužitelná.",
+        "fact_refs": [
+          "tvar.uzky_pruh",
+          "tvar.efektivni_sirka_m",
+          "tvar.kompaktnost",
+          "tvar.delka_m"
+        ]
+      },
+      {
+        "code": "ROZPOR_KN_ORTOFOTO",
+        "severity": "stredni",
+        "description": "V katastru je orná půda, na ortofotu je dřevinný porost na břehu rybníka. Parcela není v LPIS. Skutečný stav neodpovídá evidenci.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "lpis.pokryti_pct",
+          "lpis.dily",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "SOUSEDI_RYBNIK",
+        "severity": "nizka",
+        "description": "Parcela sousedí s rybníkem po celé délce (197 m společné hranice). Možný spor o hranici břehu nebo hráze, správa vodního díla.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "CHYBI_API_KN",
+        "severity": "nizka",
+        "description": "API KN nebylo dotázáno, takže nevíme o plombách ani o ochraně z katastru.",
+        "fact_refs": [
+          "mapa.existuje"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Plomby, zástavy, věcná břemena, vlastník a podíly (API KN a list vlastnictví)",
+        "why_it_matters": "Bez nich nelze posoudit právní čistotu. U parcely u rybníka může být vlastnictví nebo správa vázána na vodní dílo.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a zopakovat dotaz, nebo vyžádat LV z Nahlížení do KN."
+      },
+      {
+        "what": "Skutečný stav a využití (dřeviny na orné půdě)",
+        "why_it_matters": "Zarostlý pás nese znaky nesouladu s KN. Může vyžadovat změnu druhu pozemku nebo povolení kácení.",
+        "how_to_obtain": "Ohledání na místě a dotaz na obecní úřad / orgán ochrany ZPF."
+      },
+      {
+        "what": "Přesné vymezení aktivní zóny a omezení z ní plynoucí",
+        "why_it_matters": "Omezuje oplocení, stavby a terénní úpravy.",
+        "how_to_obtain": "Vodoprávní úřad, mapa záplavových území VÚV TGM."
+      },
+      {
+        "what": "Územní plán",
+        "why_it_matters": "Určuje, zda má parcela jiný potenciál než zemědělský (pravděpodobně ne).",
+        "how_to_obtain": "Obec Bečváry, web územního plánu."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Nezařazovat do aktivního výkupu jako samostatnou parcelu; řešit jen jako součást balíku okolních pozemků.",
+      "Doplnit CUZK_API_KEY a zjistit plomby, ochranu a vlastníka.",
+      "Zjistit u vlastníka nebo správce rybníka, komu patří břeh a hráz a zda je parcela součástí vodního díla.",
+      "Ověřit na místě, že jde o dřevinný porost, a u obce případný územní plán."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T18:54:49+00:00",
+    "prompt_version": "a73a7854",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 41.2,
+    "cost_usd_equiv": 0.09381319999999999,
+    "num_turns": 4,
+    "image": true
+  }
+}

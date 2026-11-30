@@ -1,0 +1,154 @@
+{
+  "parcel": "Bečváry (601292) – 650/1",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "AKTIVNI_ZONA_ZAPLAV",
+      "severity": "vysoka",
+      "message": "16.9 % parcely leží v aktivní zóně záplavového území.",
+      "fact_refs": [
+        "zaplavy.aktivni_zona_pct"
+      ],
+      "verdict_cap": "PROVERIT"
+    },
+    {
+      "code": "UZKY_PRUH",
+      "severity": "stredni",
+      "message": "Úzký pruh (efektivní šířka 8.6 m).",
+      "fact_refs": [
+        "tvar.efektivni_sirka_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Parcela 650/1 je v KN vedená jako orná půda (1 564 m²), ale na ortofotu je to úzký pás keřů a stromů na hrázi/břehu rybníka. Orná půda tam fyzicky není. Parcela má kvalitní BPEJ (třída II, 83 bodů), ale 16,9 % leží v aktivní zóně záplav (strop PROVERIT), je úzký pruh široký 8,6 m a není v LPIS. Prakticky jde o nesamostatný břehový pozemek bez zemědělské hodnoty, proto doporučuji nezájem.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu je souvislý pás stromů a keřů (břehový porost) na okraji rybníka. Pozemek se nepoužívá jako orná půda a není v LPIS.",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "BPEJ by dávala vysokou bonitu (třída II, 83 bodů), ale fyzicky je to zarostlý břehový pás, takže zemědělská produkce reálně není. Hodnotu proto snižuji.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "ortofoto"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Úzký pruh široký 8,6 m a dlouhý 183 m, kompaktnost 0,12, výměra jen 0,16 ha. Je zarostlý, sousedí s rybníkem a není v LPIS. Prakticky nesamostatná parcela.",
+        "fact_refs": [
+          "tvar.uzky_pruh",
+          "tvar.efektivni_sirka_m",
+          "tvar.kompaktnost",
+          "mapa.vymera_m2",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Rozpor mezi druhem pozemku v KN a skutečným stavem na ortofotu. Plomby ani ochrana z API KN nejsou k dispozici.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "ortofoto",
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 1,
+        "rationale": "16,9 % parcely leží v aktivní zóně záplavového území a 30,5 % v Q100. Natura ani ZCHÚ se parcely netýkají.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.q100_pct",
+          "ochrana.natura_evl",
+          "ochrana.vzchu"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Nic nenasvědčuje potenciálu nad zemědělské využití. Aktivní zóna záplav a břeh rybníka stavební využití prakticky vylučují.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "AKTIVNI_ZONA_ZAPLAV",
+        "severity": "vysoka",
+        "description": "16,9 % parcely leží v aktivní zóně záplavového území. Je tam omezené využití a zákaz stavění. Dalších 30,5 % parcely spadá do Q100.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.q100_pct"
+        ]
+      },
+      {
+        "code": "ROZPOR_KN_ORTOFOTO",
+        "severity": "vysoka",
+        "description": "KN vede ornou půdu, ale na ortofotu je břehový porost (stromy a keře) u rybníka. Parcela není v LPIS ani v žádném půdním bloku.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "lpis.pokryti_pct",
+          "lpis.dily",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "UZKY_PRUH",
+        "severity": "stredni",
+        "description": "Pruh široký 8,6 m a dlouhý 183 m, kompaktnost 0,12. Z větší části sousedí s rybníkem (197 m společné hranice) a obhospodařovat se prakticky nedá. Komunikace se dotýká jen na 6,9 m.",
+        "fact_refs": [
+          "tvar.uzky_pruh",
+          "tvar.efektivni_sirka_m",
+          "tvar.kompaktnost",
+          "okoli.sousede_dle_vyuziti_m",
+          "pristup.sousedni_komunikace"
+        ]
+      },
+      {
+        "code": "MALA_VYMERA",
+        "severity": "stredni",
+        "description": "Výměra je jen 1 564 m².",
+        "fact_refs": [
+          "mapa.vymera_m2"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Ochrana, BPEJ z KN, plomby a LV z API KN",
+        "why_it_matters": "Bez nich nevíme o plombách ani o zvláštní evidenci parcely.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit dotaz znovu. Případně vyžádat LV z dálkového přístupu do KN."
+      },
+      {
+        "what": "Vlastnictví vodní plochy a hráze (rybník)",
+        "why_it_matters": "Pás přímo sousedí s rybníkem a může být funkčně součástí hráze nebo břehu, kde se vlastnictví často váže na vodní dílo.",
+        "how_to_obtain": "Zjistit z LV sousedního rybníka a od správce vodního toku (povodí)."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Neoslovovat vlastníka, pokud to nebude součástí většího balíku sousedních pozemků.",
+      "Pokud by se přesto řešil, ověřit z LV vlastníka a vztah k rybníku a hrázi.",
+      "Doplnit data z API KN (plomby, evidence) před případným dalším posouzením."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:01:42+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 17.4,
+    "cost_usd_equiv": 0.0325004,
+    "num_turns": 3,
+    "image": true
+  }
+}

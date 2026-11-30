@@ -1,0 +1,169 @@
+{
+  "parcel": "Přísnotice (736261) – 753/30",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "AKTIVNI_ZONA_ZAPLAV",
+      "severity": "vysoka",
+      "message": "100.0 % parcely leží v aktivní zóně záplavového území.",
+      "fact_refs": [
+        "zaplavy.aktivni_zona_pct"
+      ],
+      "verdict_cap": "PROVERIT"
+    },
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    },
+    {
+      "code": "UZKY_PRUH",
+      "severity": "stredni",
+      "message": "Úzký pruh (efektivní šířka 3.6 m).",
+      "fact_refs": [
+        "tvar.efektivni_sirka_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Úzký pruh orné půdy (728 m², šířka ~3,6 m, délka ~200 m) uprostřed obdělávaného honu, bez přístupu z komunikace. Celý leží v aktivní zóně záplavového území (strop PROVERIT) a prakticky nelze obdělávat samostatně. Pro nákup samostatně nedává smysl, jen jako doplněk při koupi sousedních pozemků.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu je parcela úzký pruh mezi dlouhými pásy sousedních políček, obdělávaný spolu se sousední ornou půdou. LPIS ji z 98,4 % eviduje jako standardní ornou půdu, takže KN, LPIS i snímek se shodují.",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 4,
+        "rationale": "Vážený průměr 57 bodů, 76,5 % ve třídě III a 23,5 % ve třídě II, což odpovídá převaze III.",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Pruh široký 3,6 m a dlouhý 200 m bez přístupu z komunikace nelze samostatně obdělávat. Je to jen součást cizího bloku.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.uzky_pruh",
+          "pristup.komunikace",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Chybí údaje z API KN (plomby, ochrana) a parcela nemá zajištěný přístup, proto 3.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "pristup.komunikace"
+        ]
+      },
+      "omezeni": {
+        "value": 1,
+        "rationale": "100 % parcely leží v aktivní zóně záplavového území. ZCHÚ a Natura se jí netýkají a eroze je nulová.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.nejhorsi",
+          "ochrana.natura_evl"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Jen zemědělské využití. Aktivní zóna záplav a úzký tvar navíc brání jakémukoli jinému využití.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "tvar.uzky_pruh"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "AKTIVNI_ZONA_ZAPLAV",
+        "severity": "vysoka",
+        "description": "100 % parcely leží v aktivní zóně záplavového území, kde platí nejpřísnější omezení (zákaz staveb, omezení hospodaření).",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      {
+        "code": "UZKY_PRUH",
+        "severity": "vysoka",
+        "description": "Efektivní šířka je 3,6 m při délce 201 m. Parcela je prakticky nesamostatná a použitelná jen s okolními pozemky.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "BEZ_PRISTUPU",
+        "severity": "stredni",
+        "description": "Parcela nesousedí s žádnou komunikací a přístup je možný jen přes sousední pozemky.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "pristup.sousedni_komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      },
+      {
+        "code": "MALA_VYMERA",
+        "severity": "stredni",
+        "description": "Výměra 728 m² je malá a v kombinaci s tvarem nemá samostatnou hodnotu.",
+        "fact_refs": [
+          "mapa.vymera_m2"
+        ]
+      },
+      {
+        "code": "UZIVATEL_FO",
+        "severity": "nizka",
+        "description": "Pozemek obhospodařuje fyzická osoba, pravděpodobně pachtýř, který ho obdělává společně se sousedními pozemky. To omezuje volné nakládání.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "lpis.dily"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Pruh by mohl sloužit jako doplněk při souběžném výkupu sousedních parcel nebo jako předmět směny s vlastníky sousedních pásů.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN: plomby, způsob ochrany, vlastník, LV",
+        "why_it_matters": "Bez nich nelze potvrdit právní čistotu. Pro tak malý pruh to ale samo verdikt nemění.",
+        "how_to_obtain": "Zadat CUZK_API_KEY a spustit dotaz znovu, nebo vyžádat LV z nahlížení do KN."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Samostatný výkup nedoporučit. Vrátit se k ní, jen pokud tým skupuje sousední pozemky ve stejném honu.",
+      "Případně zjistit z LV vlastníka a podíly, pokud by šlo o balíkový nákup s okolními parcelami.",
+      "Ověřit u vodoprávního úřadu, jak aktivní zóna záplav omezuje hospodaření."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:02:42+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 40.7,
+    "cost_usd_equiv": 0.07775969999999999,
+    "num_turns": 4,
+    "image": true
+  }
+}

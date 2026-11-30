@@ -1,0 +1,154 @@
+{
+  "parcel": "Rovné (742210) – 283",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "VZCHU_ZONA_I",
+      "severity": "vysoka",
+      "message": "I. zóna VZCHÚ: CHKO Žďárské vrchy – zóna III.",
+      "fact_refs": [
+        "ochrana.vzchu_zona"
+      ],
+      "verdict_cap": "PROVERIT"
+    }
+  ],
+  "assessment": {
+    "summary": "Orná půda 1,74 ha, kompaktní, s přístupem z komunikace, celá v LPIS (AGRO Rozsochy, a.s.), ale s nízkou bonitou (21,9 b., třída III a IV). Celá parcela leží v CHKO Žďárské vrchy, zóna III. Tvrdý flag ji označuje jako „I. zónu“ a omezuje verdikt na PROVERIT, přestože fakt uvádí zónu III, tedy nejmírnější. Před oslovením vlastníka je proto potřeba ověřit zónu CHKO. Jinak jde o běžnou pachtovanou ornou půdu s nízkou produkční hodnotou.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Ortofoto ukazuje obdělávanou ornou půdu (strniště nebo holá půda se stopami po technice), bez zástavby a bez dřevin uvnitř parcely. Odpovídá KN i LPIS (standardní orná půda).",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Vážený průměr 21,9 bodu (hluboko pod 40). 65 % výměry je ve třídě III, ale jen s 24 body, 35 % ve třídě IV. Úřední cena je 2,63 Kč/m².",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 4,
+        "rationale": "Výměra 1,74 ha je těsně pod hranicí 2 ha, jinak je parcela souvislá, široká 66 m, s přístupem z ostatních komunikací a celá v LPIS. Navazuje na velké bloky orné půdy.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.efektivni_sirka_m",
+          "tvar.uzky_pruh",
+          "pristup.komunikace",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 4,
+        "rationale": "Běžná KN parcela orné půdy s ochranou ZPF. Plomby z API KN nejsou k dispozici a vlastnictví a břemena nejsou ve vstupu, proto nejvýše 4.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 3,
+        "rationale": "Celá parcela leží v CHKO (zóna III), mimo Natura 2000, MZCHÚ i záplavy. Eroze je jen mírná.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.vzchu_zona",
+          "ochrana.natura_evl",
+          "ochrana.natura_po",
+          "ochrana.mzchu",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela je v polích mimo zástavbu a v CHKO. Jiný potenciál než zemědělský se z dat nedá doložit.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ochrana.vzchu",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "CHKO_ZONA_NESROVNALOST",
+        "severity": "stredni",
+        "description": "Celá parcela leží v CHKO Žďárské vrchy, zóna III. Tvrdý flag ji ale označuje jako I. zónu, což neodpovídá faktu o zóně. Zóna III je nejmírnější, orná půda se v ní běžně hospodaří. Je třeba ověřit skutečnou zónu a omezení ze zákona 114/1992 Sb. a plánu péče.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.vzchu_zona"
+        ]
+      },
+      {
+        "code": "NIZKA_BONITA",
+        "severity": "stredni",
+        "description": "Půda má nízkou bodovou výnosnost (21,9 b.). Část ve třídě IV (35 %), zbytek je třída III s nízkými body.",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct"
+        ]
+      },
+      {
+        "code": "PRAVDEPODOBNY_PACHT",
+        "severity": "nizka",
+        "description": "Parcelu obhospodařuje AGRO Rozsochy, a.s. a je celá v LPIS. Uživatel nemusí být vlastník, pravděpodobně jde o pacht. To je pro investora spíš plus, omezuje ale volné nakládání.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "lpis.pokryti_pct"
+        ]
+      },
+      {
+        "code": "MIRNA_EROZE",
+        "severity": "nizka",
+        "description": "Díly půdních bloků jsou mírně erozně ohrožené (MEO).",
+        "fact_refs": [
+          "lpis.dily"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Případný výnos z pachtu od stávajícího uživatele, který obhospodařuje navazující bloky (21 ha). Parcela je kompaktní a dobře přístupná.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "lpis.dily",
+          "pristup.komunikace"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Plomby, ochrana a BPEJ z KN (API KN nebylo dotázáno)",
+        "why_it_matters": "Nelze vyloučit plombu nebo jiné omezení v katastru.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit dotaz znovu, případně získat LV z Nahlížení do KN."
+      },
+      {
+        "what": "Skutečná zóna CHKO a režim péče o ni",
+        "why_it_matters": "Flag uvádí I. zónu, fakt zónu III. Rozhodne o tom, zda je výkup bez omezení.",
+        "how_to_obtain": "Ověřit v AOPK/správě CHKO Žďárské vrchy (zonace dle vyhlášky) a dohledat plán péče."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Ověřit zonaci CHKO Žďárské vrchy pro parcelu 283 v k. ú. Rovné. Jde o rozpor mezi flagem (I. zóna) a faktem (zóna III).",
+      "Získat LV: vlastník, podíly, břemena, zástavy a plomby, nejlépe i s API KN.",
+      "Zjistit pachtovní smlouvu s AGRO Rozsochy, a.s. (doba, výše pachtu, výpověď).",
+      "Ověřit v územním plánu obce Rovné využití plochy.",
+      "Rozhodnout o oslovení vlastníka až po vyjasnění zóny CHKO. Při nízké bonitě je pro nákup rozhodující cena."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:01:18+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 44.4,
+    "cost_usd_equiv": 0.08458940000000001,
+    "num_turns": 4,
+    "image": true
+  }
+}

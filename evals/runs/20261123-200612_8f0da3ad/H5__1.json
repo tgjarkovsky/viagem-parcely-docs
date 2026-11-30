@@ -1,0 +1,116 @@
+{
+  "parcel": "Klíčov u Mrákova (666238) – 5103",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Parcela 5103 je ostatní plocha s využitím ostatní komunikace: dlouhý úzký pruh (cca 1,26 km × 8,4 m, 1,06 ha), který na ortofotu odpovídá polní cestě mezi bloky. Není to zemědělská půda v profilu Viagem, proto NEZAJEM. LPIS ji z 58 % vede v blocích ZOD Mrákov (orná půda, TTP), jde ale jen o záběr cesty obhospodařovaným blokem, ne o samostatně využitelnou půdu.",
+    "parcel_category": "ostatni_plocha",
+    "actual_use_observed": "Na ortofotu je úzký pruh mezi polními bloky, který sleduje stopu polní cesty. Podle LPIS se z 58 % překrývá s půdními bloky ZOD Mrákov (orná půda a TTP). Zbytek tvoří cesta a okraje bloků.",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 1,
+        "rationale": "Ostatní plocha, komunikace. BPEJ se neuplatňuje, jde o neprodukční plochu.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Pruh široký 8,4 m a dlouhý 1,26 km s kompaktností 0,02. Samostatně ho prakticky nelze obhospodařovat, slouží jako cesta pro okolní bloky.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby a ochrana z KN nejsou k dispozici (API KN přeskočeno). Komunikace může sloužit okolním pozemkům, což omezuje volné nakládání. Vlastnictví a břemena nejsou ve vstupu.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.zpusob_vyuziti"
+        ]
+      },
+      "omezeni": {
+        "value": 4,
+        "rationale": "Mimo ZCHÚ, Natura i záplavová území. Okolní bloky jsou mírně až silně erozně ohrožené.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Liniový pruh v krajině mimo zástavbu, bez zjevného potenciálu nad rámec komunikace.",
+        "fact_refs": [
+          "ortofoto",
+          "mapa.zpusob_vyuziti"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MIMO_PROFIL_KOMUNIKACE",
+        "severity": "vysoka",
+        "description": "Parcela je v KN vedená jako ostatní plocha, ostatní komunikace. Nejde o zemědělskou ani lesní půdu.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti"
+        ]
+      },
+      {
+        "code": "UZKY_PRUH",
+        "severity": "vysoka",
+        "description": "Efektivní šířka 8,4 m při délce 1,26 km. Samostatně nelze obhospodařovat a je nesamostatná.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost"
+        ]
+      },
+      {
+        "code": "ROZPOR_KN_LPIS",
+        "severity": "stredni",
+        "description": "V KN je to komunikace, ale LPIS z 58 % vede části parcely jako orná půda a TTP družstva. Pravděpodobně jde o zorání nebo záběr cesty sousedními bloky, případně o překryv s hranicemi bloků.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.dily",
+          "mapa.zpusob_vyuziti"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN (plomby, ochrana, LV, vlastník)",
+        "why_it_matters": "Nejsou k dispozici. Pro komunikaci je zásadní vlastník (obec, stát, soukromník) a případná věcná břemena nebo veřejný přístup.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a zopakovat dotaz, nebo vyžádat LV na Nahlížení do KN."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Parcelu nevykupovat, jde o komunikaci mimo profil.",
+      "Pokud by byl zájem o okolní bloky, řešit je samostatně jako parcely s BPEJ a zemědělským druhem pozemku."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:07:08+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 32.3,
+    "cost_usd_equiv": 0.0650892,
+    "num_turns": 4,
+    "image": true
+  }
+}

@@ -1,0 +1,410 @@
+{
+  "query": {
+    "ku_input": "614955",
+    "parcel_input": "470/7",
+    "ku_code": 614955,
+    "ku_name": "Břežany II",
+    "parcel_label": "470/7"
+  },
+  "generated_at": "2026-11-25T13:09:50+00:00",
+  "sources": [
+    {
+      "source": "cuzk_wfs",
+      "name": "ČÚZK INSPIRE CPX WFS (geometrie, druh pozemku, sousedé)",
+      "status": "ok",
+      "fetched_at": "2026-11-25T13:09:53+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "api_kn",
+      "name": "ČÚZK REST API KN (ochrana, BPEJ, plomby, LV)",
+      "status": "ok",
+      "fetched_at": "2026-11-25T13:09:53+00:00",
+      "detail": "data k 2026-11-25T14:00:00",
+      "url": null
+    },
+    {
+      "source": "bpej",
+      "name": "VÚMOP eKatalog BPEJ (třída ochrany, cena, body)",
+      "status": "ok",
+      "fetched_at": "2026-11-25T13:09:53+00:00",
+      "detail": "kódy BPEJ z: API KN",
+      "url": null
+    },
+    {
+      "source": "lpis",
+      "name": "eAGRI LPIS (kultura, uživatel, eroze)",
+      "status": "ok",
+      "fetched_at": "2026-11-25T13:09:53+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "aopk",
+      "name": "AOPK (ZCHÚ, Natura 2000)",
+      "status": "ok",
+      "fetched_at": "2026-11-25T13:09:53+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "vuv",
+      "name": "VÚV TGM (záplavová území)",
+      "status": "ok",
+      "fetched_at": "2026-11-25T13:09:53+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "geometrie",
+      "name": "Výpočet z geometrie (tvar, přístup)",
+      "status": "ok",
+      "fetched_at": "2026-11-25T13:09:53+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "ortofoto",
+      "name": "ČÚZK ortofoto",
+      "status": "ok",
+      "fetched_at": "2026-11-25T13:09:53+00:00",
+      "detail": "ortofoto.png",
+      "url": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "mapa.existuje",
+      "label": "Parcela nalezena v katastrální mapě",
+      "value": true,
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "mapa.vymera_m2",
+      "label": "Výměra (m²)",
+      "value": 153.0,
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "mapa.druh_pozemku",
+      "label": "Druh pozemku",
+      "value": "Zahrada",
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "mapa.zpusob_vyuziti",
+      "label": "Způsob využití",
+      "value": "neuveden",
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "mapa.budova",
+      "label": "Na parcele je budova",
+      "value": false,
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "kn.existuje",
+      "label": "Parcela v KN existuje",
+      "value": true,
+      "source": "api_kn",
+      "note": null
+    },
+    {
+      "id": "kn.typ_parcely",
+      "label": "Typ evidence",
+      "value": "parcela KN",
+      "source": "api_kn",
+      "note": null
+    },
+    {
+      "id": "kn.vymera_m2",
+      "label": "Výměra dle KN (m²)",
+      "value": 153,
+      "source": "api_kn",
+      "note": null
+    },
+    {
+      "id": "kn.druh_pozemku",
+      "label": "Druh pozemku (KN)",
+      "value": "zahrada",
+      "source": "api_kn",
+      "note": null
+    },
+    {
+      "id": "kn.zpusob_vyuziti",
+      "label": "Způsob využití (KN)",
+      "value": null,
+      "source": "api_kn",
+      "note": null
+    },
+    {
+      "id": "kn.zpusob_urceni_vymery",
+      "label": "Způsob určení výměry",
+      "value": "Ze souřadnic v S-JTSK",
+      "source": "api_kn",
+      "note": null
+    },
+    {
+      "id": "kn.lv",
+      "label": "Číslo listu vlastnictví",
+      "value": 407,
+      "source": "api_kn",
+      "note": null
+    },
+    {
+      "id": "kn.zpusoby_ochrany",
+      "label": "Způsoby ochrany nemovitosti (KN)",
+      "value": [
+        "zemědělský půdní fond"
+      ],
+      "source": "api_kn",
+      "note": null
+    },
+    {
+      "id": "kn.plomby",
+      "label": "Rozpracovaná řízení (plomby)",
+      "value": "žádné",
+      "source": "api_kn",
+      "note": "Plomba = probíhá změna právních vztahů (např. prodej, zástava). Před výkupem nutno prověřit."
+    },
+    {
+      "id": "kn.stavba",
+      "label": "Stavba na parcele",
+      "value": "žádná",
+      "source": "api_kn",
+      "note": null
+    },
+    {
+      "id": "kn.pravo_stavby",
+      "label": "Právo stavby",
+      "value": "ne",
+      "source": "api_kn",
+      "note": null
+    },
+    {
+      "id": "bpej.kody",
+      "label": "BPEJ na parcele (zdroj kódů: API KN)",
+      "value": [
+        {
+          "kod": "2.10.00",
+          "trida_ochrany": "I",
+          "cena_kc_m2": 15.82,
+          "body": 85,
+          "vymera_m2": 153.0
+        }
+      ],
+      "source": "bpej",
+      "note": null
+    },
+    {
+      "id": "bpej.tridy_ochrany_pct",
+      "label": "Třídy ochrany ZPF – podíl výměry (%)",
+      "value": {
+        "I": 100.0
+      },
+      "source": "bpej",
+      "note": null
+    },
+    {
+      "id": "bpej.nejvyssi_trida",
+      "label": "Nejpřísnější třída ochrany ZPF na parcele",
+      "value": "I",
+      "source": "bpej",
+      "note": null
+    },
+    {
+      "id": "bpej.body_vazeny_prumer",
+      "label": "Bodová výnosnost (6–100), vážený průměr",
+      "value": 85.0,
+      "source": "bpej",
+      "note": null
+    },
+    {
+      "id": "bpej.cena_kc_m2_vazeny_prumer",
+      "label": "Základní (úřední) cena půdy dle BPEJ, Kč/m², vážený průměr",
+      "value": 15.82,
+      "source": "bpej",
+      "note": "Úřední cena dle vyhlášky, NE tržní cena. Tržní ceny zemědělské půdy bývají násobně vyšší."
+    },
+    {
+      "id": "lpis.pokryti_pct",
+      "label": "Podíl parcely evidovaný v LPIS (obhospodařovaný)",
+      "value": 0,
+      "source": "lpis",
+      "note": null
+    },
+    {
+      "id": "lpis.uzivatele",
+      "label": "Uživatelé dílů půdních bloků (typ / název PO)",
+      "value": "žádný",
+      "source": "lpis",
+      "note": "Uživatel v LPIS ≠ vlastník. Pokud vlastník nehospodaří sám, jde typicky o pacht."
+    },
+    {
+      "id": "lpis.dily",
+      "label": "Díly půdních bloků zasahující parcelu",
+      "value": "žádné",
+      "source": "lpis",
+      "note": null
+    },
+    {
+      "id": "ochrana.vzchu",
+      "label": "Velkoplošné ZCHÚ (NP, CHKO)",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "ochrana.vzchu_zona",
+      "label": "Zóna VZCHÚ",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "ochrana.mzchu",
+      "label": "Maloplošné ZCHÚ (NPR, PR, NPP, PP)",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "ochrana.mzchu_op",
+      "label": "Ochranné pásmo MZCHÚ",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "ochrana.natura_po",
+      "label": "Natura 2000 – ptačí oblast",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "ochrana.natura_evl",
+      "label": "Natura 2000 – evropsky významná lokalita",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "zaplavy.nejhorsi",
+      "label": "Nejrizikovější zasažené záplavové pásmo",
+      "value": "mimo záplavová území",
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "zaplavy.aktivni_zona_pct",
+      "label": "Aktivní zóna záplavového území – podíl parcely (%)",
+      "value": 0,
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "zaplavy.q5_pct",
+      "label": "Záplavové území Q5 – podíl parcely (%)",
+      "value": 0,
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "zaplavy.q20_pct",
+      "label": "Záplavové území Q20 – podíl parcely (%)",
+      "value": 0,
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "zaplavy.q100_pct",
+      "label": "Záplavové území Q100 – podíl parcely (%)",
+      "value": 0,
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "zaplavy.q500_pct",
+      "label": "Záplavové území Q500 – podíl parcely (%)",
+      "value": 0,
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "tvar.vymera_geom_m2",
+      "label": "Výměra z geometrie (m²)",
+      "value": 153,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "tvar.kompaktnost",
+      "label": "Kompaktnost tvaru (1 = kruh, <0.3 = protáhlý/členitý)",
+      "value": 0.76,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "tvar.efektivni_sirka_m",
+      "label": "Efektivní šířka parcely (m)",
+      "value": 10.2,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "tvar.delka_m",
+      "label": "Délka (delší strana opsaného obdélníku, m)",
+      "value": 15.0,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "tvar.uzky_pruh",
+      "label": "Úzký pruh (efektivní šířka < 20 m)",
+      "value": true,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "tvar.casti",
+      "label": "Počet samostatných částí geometrie",
+      "value": 1,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "pristup.komunikace",
+      "label": "Sousedí s parcelou komunikace (silnice / ostatní komunikace)",
+      "value": false,
+      "source": "cuzk_wfs",
+      "note": "Odvozeno z katastru. Nezaručuje fyzickou sjízdnost ani veřejný přístup (komunikace může být soukromá)."
+    },
+    {
+      "id": "pristup.sousedni_komunikace",
+      "label": "Sousední komunikace",
+      "value": "žádné",
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "okoli.sousede_dle_vyuziti_m",
+      "label": "Délka společné hranice se sousedy dle využití (m)",
+      "value": {
+        "Zahrada": 26.7,
+        "Zastavěná plocha a nádvoří": 27.4
+      },
+      "source": "cuzk_wfs",
+      "note": null
+    }
+  ],
+  "geometry_wkt": "POLYGON ((-715854.99 -1045850.9, -715861.08 -1045859.26, -715848.61 -1045867.47, -715847.43 -1045865.73, -715842.89 -1045858.72, -715854.99 -1045850.9))",
+  "ortofoto_path": "evals\\cases\\16_zahrada_v_zastavbe\\ortofoto.png"
+}

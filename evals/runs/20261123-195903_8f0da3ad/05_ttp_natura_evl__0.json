@@ -1,0 +1,155 @@
+{
+  "parcel": "Suhrovice (667064) – 190/1",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "VZCHU_ZONA_I",
+      "severity": "vysoka",
+      "message": "I. zóna VZCHÚ: CHKO Český ráj – zóna I.",
+      "fact_refs": [
+        "ochrana.vzchu_zona"
+      ],
+      "verdict_cap": "PROVERIT"
+    }
+  ],
+  "assessment": {
+    "summary": "Parcela 190/1 (0,88 ha) je v KN vedená jako trvalý travní porost, ale na ortofotu je zarostlá stromy a křovím uprostřed lesa, ne obhospodařovaná louka. Leží z 98,8 % v I. zóně CHKO Český ráj a celá v EVL Drhleny, půda je třídy ochrany V (19 bodů) a není v LPIS. Verdikt PROVERIT: platí strop z I. zóny CHKO a je tu rozpor mezi KN a ortofotem. Pro investora je to nízká hodnota.",
+    "parcel_category": "trvaly_travni_porost",
+    "actual_use_observed": "Na ortofotu je zapojený porost stromů a keřů (náletové dřeviny, místy listnáče a jehličnany), na jihu možná zamokřená stopa. Parcela je obklopená lesem a nevypadá jako využívaná louka. To odpovídá tomu, že není v LPIS.",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Třída ochrany V, 19 bodů, úřední cena 1,62 Kč/m². Skutečně je to zarostlý pozemek, ne využívané TTP.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "ortofoto"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 2,
+        "rationale": "Tvar je kompaktní a parcela sousedí s komunikací, ale výměra je pod 1 ha. Pozemek je zarostlý, není v LPIS a leží uprostřed lesa.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "pristup.komunikace",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby a ochrana z API KN nejsou k dispozici. Je zjištěná silná ochranářská regulace (I. zóna CHKO, EVL) a rozpor druhu pozemku s ortofotem.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "ochrana.vzchu_zona",
+          "ochrana.natura_evl",
+          "mapa.druh_pozemku"
+        ]
+      },
+      "omezeni": {
+        "value": 1,
+        "rationale": "98,8 % parcely leží v I. zóně CHKO Český ráj a celá v EVL Drhleny. Záplavy se parcely netýkají.",
+        "fact_refs": [
+          "ochrana.vzchu_zona",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela je mimo zástavbu, uvnitř lesa a v I. zóně CHKO. Jiné využití než zemědělské či lesní nepřipadá v úvahu.",
+        "fact_refs": [
+          "ochrana.vzchu_zona",
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "VZCHU_ZONA_I",
+        "severity": "vysoka",
+        "description": "98,8 % parcely leží v I. zóně CHKO Český ráj. To je nejpřísnější režim a výrazně omezuje hospodaření i změny využití.",
+        "fact_refs": [
+          "ochrana.vzchu_zona"
+        ]
+      },
+      {
+        "code": "NATURA_EVL",
+        "severity": "stredni",
+        "description": "Celá parcela je v EVL Drhleny. Hospodaření podléhá ohledu na předměty ochrany lokality.",
+        "fact_refs": [
+          "ochrana.natura_evl"
+        ]
+      },
+      {
+        "code": "ROZPOR_KN_ORTOFOTO",
+        "severity": "stredni",
+        "description": "V KN je trvalý travní porost, na ortofotu je zarostlý porost stromů a keřů. Parcela není v LPIS. Skutečný stav neodpovídá evidenci a může jít o faktický les nebo sukcesi.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "SLABA_BONITA",
+        "severity": "stredni",
+        "description": "Třída ochrany V a 19 bodů značí málo produkční půdu. Výměra 0,88 ha je malá.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "mapa.vymera_m2"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Parcela sousedí s lesními pozemky (cca 183 m společné hranice). Pro majitele okolních lesů by mohla být doplňkem, jinak je hodnota omezená.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN: plomby, ochrana, BPEJ z KN, LV",
+        "why_it_matters": "Bez nich nelze ověřit, zda je parcela v KN bez plomb nebo zvláštní ochrany.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit dotaz znovu, případně vyžádat LV z KN."
+      },
+      {
+        "what": "Podmínky I. zóny CHKO a předměty ochrany EVL Drhleny",
+        "why_it_matters": "Určují, co lze na pozemku dělat a jestli se vůbec vyplatí ho koupit.",
+        "how_to_obtain": "Správa CHKO Český ráj (plán péče, zonace), AOPK (předměty ochrany EVL)."
+      },
+      {
+        "what": "Skutečný stav a historie porostu",
+        "why_it_matters": "Může jít o faktický les nebo zarostlý TTP, což ovlivňuje režim pozemku.",
+        "how_to_obtain": "Terénní ohledání, starší ortofota, dotaz na odbor životního prostředí."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Doplnit data z API KN (plomby, ochrana) a vyžádat LV.",
+      "Zjistit u Správy CHKO Český ráj, co I. zóna a EVL umožňují na této parcele.",
+      "Ověřit skutečný stav terénem nebo na starších ortofotech (TTP vs. zarostlý pozemek, případně les).",
+      "Rozhodnout, jestli má smysl vlastník oslovit: malá výměra, třída V a I. zóna CHKO.",
+      "Při oslovení vlastníka ověřit vlastnictví, podíly, břemena a pacht."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:00:28+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 42.3,
+    "cost_usd_equiv": 0.0964498,
+    "num_turns": 4,
+    "image": true
+  }
+}

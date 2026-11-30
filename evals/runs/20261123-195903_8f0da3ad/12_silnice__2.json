@@ -1,0 +1,117 @@
+{
+  "parcel": "Břežany II (614955) – 1490",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Parcela 1490 je ostatní plocha se způsobem využití silnice: úzký pruh asi 1,7 km dlouhý a 13 m široký, který vede polní cestou nebo silnicí mezi poli k obci. Není to zemědělská ani lesní půda, takže je mimo profil Viagem. Půdu pod komunikací nelze rozumně obhospodařovat ani využít jinak, proto NEZAJEM.",
+    "parcel_category": "ostatni_plocha",
+    "actual_use_observed": "Na ortofotu je v tělese parcely cesta nebo silnice vedoucí mezi poli k zástavbě obce. Podle LPIS se okrajově překrývá s půdními bloky orné půdy (cca 60 % parcely), což je nejspíš zorávání nebo vedení hranic bloků po okraji komunikace.",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 1,
+        "rationale": "Ostatní plocha se způsobem využití silnice, BPEJ se neuplatňuje, jde o neprodukční plochu.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Úzký pruh dlouhý 1,7 km, široký 12,7 m, s kompaktností 0,02. Je to komunikace, prakticky nesamostatná.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 2,
+        "rationale": "Jde o komunikaci, která je s největší pravděpodobností veřejná a jejíž převod je omezený. Údaje z API KN (plomby, ochrana) chybí.",
+        "fact_refs": [
+          "mapa.zpusob_vyuziti",
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Parcela je mimo ZCHÚ, Natura 2000 i záplavová území, eroze se netýká komunikace.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Komunikace bez jiného využití. Dotýká se zástavby jen na východním konci a nemá žádný rozvojový potenciál.",
+        "fact_refs": [
+          "mapa.zpusob_vyuziti",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MIMO_PROFIL_KOMUNIKACE",
+        "severity": "vysoka",
+        "description": "Parcela je silnice (ostatní plocha), ne zemědělská ani lesní půda. Přístup k ní je veřejný nebo se tak aspoň využívá, a nelze ji hospodářsky využít.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "UZKY_PRUH",
+        "severity": "vysoka",
+        "description": "Parcela je dlouhá asi 1,7 km a široká 12,7 m, takže je to dlouhý úzký pruh bez samostatného využití.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost"
+        ]
+      },
+      {
+        "code": "ROZPOR_LPIS_KN",
+        "severity": "nizka",
+        "description": "Podle LPIS zasahují do parcely půdní bloky orné půdy (60 % parcely v LPIS), přestože v KN je silnice. Pravděpodobně jde o nepřesnost hranic bloků nebo o záběr okolních polí.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.dily",
+          "mapa.zpusob_vyuziti"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN (vlastník, plomby, ochrana, LV)",
+        "why_it_matters": "U komunikace by šlo zjistit, zda je ve vlastnictví obce, kraje nebo soukromé osoby. Na verdiktu NEZAJEM by to ale nic nezměnilo.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY nebo vyžádat LV z Nahlížení do KN."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Parcelu z nákupního seznamu vyřadit, protože jde o komunikaci mimo profil.",
+      "Pokud šlo o nákup okolních orných pozemků, ověřit přístup po této komunikaci přes sousední parcely."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:03:55+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 15.1,
+    "cost_usd_equiv": 0.028787399999999998,
+    "num_turns": 3,
+    "image": true
+  }
+}

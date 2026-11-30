@@ -1,0 +1,125 @@
+{
+  "parcel": "Břežany II (614955) – 1490",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Parcela 1490 je ostatní plocha se způsobem využití silnice, tedy úzký pruh dlouhý asi 1,7 km, široký asi 13 m. Podle ortofota je to polní/spojovací komunikace mezi dvěma částmi obce. Do profilu zemědělské a lesní půdy nepatří, proto NEZAJEM.",
+    "parcel_category": "ostatni_plocha",
+    "actual_use_observed": "Na ortofotu je souvislý pruh komunikace vedoucí polem k zástavbě obce. Okolo je orná půda. Podle LPIS zasahují do parcely díly půdních bloků orné půdy (cca 60 % parcely), pravděpodobně jde o nesoulad hranic a ne o skutečné obdělávání silnice.",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 1,
+        "rationale": "Ostatní plocha s využitím silnice, BPEJ se neuplatňuje. Půda je neprodukční.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Úzký pruh, efektivní šířka 12,7 m při délce 1,7 km a kompaktnosti 0,02. Je to komunikace, ne samostatně obhospodařovatelný pozemek.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost",
+          "mapa.zpusob_vyuziti"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 2,
+        "rationale": "Pozemní komunikace je veřejně využívaná, nejspíš ve vlastnictví obce nebo kraje. Údaje z API KN o plombách a ochraně chybí a vlastnictví ve vstupu není.",
+        "fact_refs": [
+          "mapa.zpusob_vyuziti",
+          "stav_zdroju.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 4,
+        "rationale": "Parcela je mimo ZCHÚ, Natura 2000 i záplavová území. Zůstává omezení plynoucí z toho, že jde o komunikaci.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Komunikace nemá jiný potenciál než současné využití. Parcela jen na jednom konci zasahuje k zástavbě.",
+        "fact_refs": [
+          "mapa.zpusob_vyuziti",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MIMO_PROFIL_KOMUNIKACE",
+        "severity": "vysoka",
+        "description": "Parcela je ostatní plocha se způsobem využití silnice. Není to zemědělská ani lesní půda, kterou Viagem vykupuje.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "NESOULAD_LPIS",
+        "severity": "stredni",
+        "description": "LPIS eviduje díly půdních bloků orné půdy přes cca 60 % parcely, ačkoli jde o silnici. Hranice bloků a katastru se nejspíš překrývají. Případné obdělávání komunikace by nic nemění na jejím právním statusu.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.dily",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "UZKY_PRUH",
+        "severity": "stredni",
+        "description": "Pruh o šířce 12,7 m a délce 1,7 km se nedá samostatně obhospodařovat.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost"
+        ]
+      },
+      {
+        "code": "CHYBI_API_KN",
+        "severity": "nizka",
+        "description": "Chybí data z API KN o plombách, ochraně a listu vlastnictví.",
+        "fact_refs": [
+          "stav_zdroju.api_kn"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Vlastník, věcná břemena a stav komunikace (veřejná, účelová, soukromá)",
+        "why_it_matters": "U komunikace je pravděpodobný vlastník obec nebo kraj a koupě by nedávala investiční smysl. Mohlo by jít jen o doplnění sousedních pozemků.",
+        "how_to_obtain": "List vlastnictví z KN (nahlížení do KN nebo API KN s klíčem) a dotaz na obec."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Parcelu dál neřešit, je to komunikace mimo investiční profil.",
+      "Pokud jde o nákup sousedních polí, ověřit u nich, zda jim komunikace slouží jako přístup."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T18:57:06+00:00",
+    "prompt_version": "a73a7854",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 15.8,
+    "cost_usd_equiv": 0.029501700000000002,
+    "num_turns": 3,
+    "image": true
+  }
+}

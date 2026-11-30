@@ -1,0 +1,169 @@
+{
+  "parcel": "Hrušovany u Brna (648833) – 1800/3",
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Orná půda o výměře 1,19 ha, třída ochrany II (61 bodů), obhospodařovaná Zemědělským družstvem Hrušovany u Brna, tedy pravděpodobně propachtovaná. Parcela je dlouhý pás (365 m, šířka cca 33 m) podél vodního toku a komunikace. Nemá žádné zásadní riziko: je mimo ZCHÚ, Naturu i záplavy a údaje z registrů sedí s ortofotem. Je v profilu, a proto ZAJEM. Menší výměra a protáhlý tvar ale omezují hodnotu.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu je pás zemědělské půdy podél vodního toku. Západní část navazuje na velký obdělávaný lán (LPIS: standardní orná půda a úhor). Východní okraj podél koryta a cesty je částečně zarostlý travou a dřevinami. Budova na parcele není. Východně sousedí zahrádkářská či chatová osada.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 4,
+        "rationale": "99,4 % výměry je ve třídě ochrany II, vážený průměr 61 bodů (pásmo 55–69).",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Výměra je pod 2 ha a tvar je protáhlý (kompaktnost 0,25). Parcela sousedí s komunikací, je v LPIS (93,8 %) a navazuje na velký půdní blok, takže se obdělává společně se sousedy.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "tvar.efektivni_sirka_m",
+          "pristup.sousedni_komunikace",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 4,
+        "rationale": "Jde o běžnou parcelu KN, orná půda, bez zjištěné zvláštní ochrany. Plomby a ochrana z API KN nejsou k dispozici, proto nedávám víc než 4.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 4,
+        "rationale": "Parcela je mimo ZCHÚ, Natura 2000 i záplavová území. Z 76 % je mírně erozně ohrožená (MEO-VR). Sousedí s korytem vodního toku.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi",
+          "lpis.dily",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      },
+      "upside": {
+        "value": 2,
+        "rationale": "Východně sousedí zahrádkářská osada, ale parcela leží mimo zástavbu a územní plán není k dispozici. Nad rámec zemědělského využití proto nelze nic doložit.",
+        "fact_refs": [
+          "ortofoto",
+          "mapa.budova"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MALA_PROTAZENA_PARCELA",
+        "severity": "nizka",
+        "description": "Výměra 1,19 ha a tvar dlouhého pásu (365 m × cca 33 m, kompaktnost 0,25). Samostatně se obhospodařuje hůř, hodnotu drží hlavně napojení na okolní lán.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "tvar.delka_m",
+          "tvar.efektivni_sirka_m"
+        ]
+      },
+      {
+        "code": "SOUSEDI_S_VODNIM_TOKEM",
+        "severity": "nizka",
+        "description": "Dlouhá společná hranice (346 m) s korytem vodního toku. Na ortofotu je tam zarostlý břeh a pás dřevin. Může to omezovat obdělávatelnou plochu a znamenat ochranný pruh u toku.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "EROZE_MEO",
+        "severity": "nizka",
+        "description": "Převážná část (76 %) leží v půdním bloku mírně erozně ohrožené půdy (MEO-VR). To může přinést podmínky pro hospodaření.",
+        "fact_refs": [
+          "lpis.dily"
+        ]
+      },
+      {
+        "code": "PACHT_UZIVATEL_LPIS",
+        "severity": "nizka",
+        "description": "Půdu v LPIS užívá Zemědělské družstvo Hrušovany u Brna. Pokud družstvo není vlastník, je půda pravděpodobně propachtovaná, což omezuje volné nakládání. Pro investora je to ale i zdroj výnosu z pachtu.",
+        "fact_refs": [
+          "lpis.uzivatele"
+        ]
+      },
+      {
+        "code": "CAST_MIMO_LPIS",
+        "severity": "nizka",
+        "description": "Asi 6 % parcely není v LPIS. Na ortofotu jde pravděpodobně o zarostlý okraj u toku. Část je navíc vedena jako úhor.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.dily",
+          "ortofoto"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Kvalitní půda třídy II navazující na velký půdní blok stejného uživatele. Je zde předpoklad stálého pachtýře a výnosu z pachtu.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "lpis.uzivatele",
+          "lpis.dily"
+        ]
+      },
+      {
+        "description": "Parcela sousedí s komunikací společnou hranicí téměř 200 m, takže je k ní přístup.",
+        "fact_refs": [
+          "pristup.sousedni_komunikace"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN (ochrana, plomby, BPEJ z KN, LV)",
+        "why_it_matters": "Bez nich nevíme o plombách ani o zvláštní ochraně vedené v katastru.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit dotaz znovu, nebo vyžádat LV z Nahlížení do KN."
+      },
+      {
+        "what": "Vlastník, spoluvlastnické podíly, břemena, zástavy a pachtovní smlouva",
+        "why_it_matters": "Určují, jestli lze půdu koupit a za jakých podmínek (pacht družstva).",
+        "how_to_obtain": "List vlastnictví a dotaz na vlastníka. Smlouvu s družstvem si vyžádat po oslovení."
+      },
+      {
+        "what": "Územní plán obce Hrušovany u Brna",
+        "why_it_matters": "Pozemek je u zástavby a bez ÚP nelze posoudit případný jiný potenciál ani omezení.",
+        "how_to_obtain": "Územní plán na webu obce nebo na stavebním úřadě."
+      },
+      {
+        "what": "Ochranné pásmo a správce vodního toku",
+        "why_it_matters": "Může omezit využitelnou plochu podél koryta.",
+        "how_to_obtain": "Dotaz na správce toku (Povodí Moravy) a vodoprávní úřad."
+      }
+    ],
+    "verdict": "ZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Vyžádat LV a ověřit vlastníka, spoluvlastnické podíly, břemena a zástavy.",
+      "Zjistit, zda má družstvo smlouvu o pachtu: podmínky, doba a výše pachtovného.",
+      "Zkontrolovat v katastrální mapě skutečný průběh hranice vůči toku a zarostlému pásu, aby bylo jasné, kolik plochy se reálně obdělává.",
+      "Ověřit u správce toku, zda tu platí ochranný pruh nebo jiné omezení.",
+      "Doplnit data z API KN (plomby, ochrana) a prověřit územní plán."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:06:12+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 33.3,
+    "cost_usd_equiv": 0.06254979999999999,
+    "num_turns": 3,
+    "image": true
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "parcel": "Břežany II (614955) – 1490",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Parcela 1490 je ostatní plocha se způsobem využití silnice: úzký pruh (~13 m × 1,7 km) mezi poli, na ortofotu cesta spojující dvě části obce. Není to zemědělská ani lesní půda, takže je mimo profil Viagem. Verdikt NEZAJEM.",
+    "parcel_category": "ostatni_plocha",
+    "actual_use_observed": "Ortofoto potvrzuje úzkou silnici/cestu vedoucí mezi poli k obci, což odpovídá katastru. LPIS eviduje 60 % parcely v půdních blocích orné půdy, pravděpodobně jde o nepřesné okraje bloků nebo zaorané části, což stojí za povšimnutí, ale nemění charakter parcely.",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 1,
+        "rationale": "Ostatní plocha, silnice. BPEJ se neuplatňuje, pozemek je neprodukční.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Pruh široký 12,7 m a dlouhý 1,7 km, kompaktnost 0,02. Jde o komunikaci, ne samostatně obhospodařovatelný pozemek.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby a ochrana z KN nejsou k dispozici (API KN přeskočeno). Pozemní komunikace bývá ve veřejném vlastnictví, to ale ve vstupu není. Při části LPIS užívané jinými subjekty je stav nejasný.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.zpusob_vyuziti",
+          "lpis.uzivatele"
+        ]
+      },
+      "omezeni": {
+        "value": 4,
+        "rationale": "Mimo ZCHÚ, Natura i záplavy. Nedává se 5, protože jde o veřejnou komunikaci, jejíž dopravní funkce omezuje nakládání.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi",
+          "mapa.zpusob_vyuziti"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Pruh komunikace nemá využití mimo dopravní funkci. Je sice na hraně obce, ale bez praktického potenciálu.",
+        "fact_refs": [
+          "mapa.zpusob_vyuziti",
+          "tvar.efektivni_sirka_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MIMO_PROFIL_SILNICE",
+        "severity": "vysoka",
+        "description": "Parcela je v KN vedena jako ostatní plocha se způsobem využití silnice, tedy nejde o zemědělskou ani lesní půdu. Ortofoto ukazuje funkční cestu.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "UZKY_PRUH",
+        "severity": "stredni",
+        "description": "Pruh široký 12,7 m a dlouhý 1,7 km, velmi protáhlý (kompaktnost 0,02), nesamostatný pro hospodaření.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost"
+        ]
+      },
+      {
+        "code": "ROZPOR_LPIS_KN",
+        "severity": "nizka",
+        "description": "Podle LPIS 60 % parcely zasahuje do půdních bloků orné půdy, přestože KN vede silnici. Může jít o nepřesnost hranic nebo zorávání okrajů cesty.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.dily",
+          "mapa.zpusob_vyuziti"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN (vlastník, plomby, ochrana, LV)",
+        "why_it_matters": "Neověříme, komu silnice patří a zda je zatížená. Verdikt to však nemění, protože parcela je mimo profil.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a zopakovat dotaz, případně vyžádat LV z Nahlížení do KN."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Parcelu dál neřešit, je to silnice mimo investiční profil.",
+      "Pokud by šlo o zájem o sousední orné bloky, posuzovat je samostatně jako vlastní parcely.",
+      "Případný rozpor s LPIS (zorávání okrajů cesty) řešit jen, pokud by se týkal konkrétního nákupu sousedních pozemků."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:03:48+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 32.6,
+    "cost_usd_equiv": 0.0636333,
+    "num_turns": 4,
+    "image": true
+  }
+}

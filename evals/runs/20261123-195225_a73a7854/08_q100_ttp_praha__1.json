@@ -1,0 +1,175 @@
+{
+  "parcel": "Kunratice (728314) – 2371/2",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "AKTIVNI_ZONA_ZAPLAV",
+      "severity": "vysoka",
+      "message": "61.5 % parcely leží v aktivní zóně záplavového území.",
+      "fact_refs": [
+        "zaplavy.aktivni_zona_pct"
+      ],
+      "verdict_cap": "PROVERIT"
+    }
+  ],
+  "assessment": {
+    "summary": "Parcela vedená jako TTP (0,77 ha, třída ochrany II, 78 bodů), ale na ortofotu to není louka: část je zarostlá dřevinami, část skládka/manipulační plocha u průmyslového areálu, vedle dálnice/silnice. 61,5 % leží v aktivní zóně záplav a parcela není v LPIS. Verdikt PROVERIT (strop dle tvrdého flagu), spíš s nízkou šancí na smysluplný nákup.",
+    "parcel_category": "trvaly_travni_porost",
+    "actual_use_observed": "Podle ortofota není travní porost. Západní část tvoří zarostlý porost dřevin, střední a severní část skládkové/manipulační plochy s kontejnery a materiálem u průmyslového areálu. Na severu ji ohraničuje silnice, na jihu je zpevněná plocha. V LPIS se neobhospodařuje.",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 4,
+        "rationale": "Podle BPEJ je půda třídy II a 78 bodů, což by odpovídalo 5. Skutečný stav (dřeviny, skládka) a absence v LPIS to ale snižují, proto 4.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 2,
+        "rationale": "Výměra 0,77 ha je malá, tvar je protáhlý a členitý (kompaktnost 0,19). Přístup ze silnice je. Parcela není v LPIS a fakticky je zarostlá a zčásti využívaná jako skládka.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "pristup.komunikace",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 2,
+        "rationale": "Data z API KN chybí, takže plomby ani ochrana nejsou známé. Na ortofotu je patrné cizí využití parcely (skládka), což může znamenat nájem nebo neoprávněný zábor. Vlastnictví a břemena ve vstupu nejsou.",
+        "fact_refs": [
+          "ortofoto",
+          "lpis.uzivatele"
+        ]
+      },
+      "omezeni": {
+        "value": 1,
+        "rationale": "61,5 % parcely leží v aktivní zóně záplavového území. Natura ani ZCHÚ se parcely netýkají.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.nejhorsi",
+          "ochrana.natura_evl",
+          "ochrana.mzchu"
+        ]
+      },
+      "upside": {
+        "value": 2,
+        "rationale": "Parcela sousedí s průmyslovým areálem a silnicí, což by mohlo mít potenciál. Aktivní zóna záplav stavební využití prakticky vylučuje a územní plán chybí.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "zaplavy.aktivni_zona_pct",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "AKTIVNI_ZONA_ZAPLAV",
+        "severity": "vysoka",
+        "description": "61,5 % parcely leží v aktivní zóně záplavového území. Platí tam přísná omezení (zákaz staveb a změn terénu, omezení skládek) a zasažení Q5 je 57 %.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.q5_pct",
+          "zaplavy.q100_pct"
+        ]
+      },
+      {
+        "code": "ROZPOR_KN_ORTOFOTO",
+        "severity": "vysoka",
+        "description": "Katastr vede TTP, ale na ortofotu je dřevinný porost a skládka/manipulační plocha navazující na průmyslový areál. Druh pozemku neodpovídá skutečnosti a hrozí zábor třetí osobou nebo nelegální skládka.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "MIMO_LPIS",
+        "severity": "stredni",
+        "description": "Parcela není v LPIS, nikdo ji nehospodaří, takže nemá výnos z pachtu ani dotační nárok. Zároveň může jít o ztrátu statusu zemědělské půdy (zarůstání).",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.dily",
+          "lpis.uzivatele"
+        ]
+      },
+      {
+        "code": "CHYBI_API_KN",
+        "severity": "stredni",
+        "description": "Údaje z API KN (plomby, ochrana, LV) nejsou k dispozici, takže právní stav je neověřený.",
+        "fact_refs": [
+          "mapa.existuje"
+        ]
+      },
+      {
+        "code": "TVAR_MALA_VYMERA",
+        "severity": "nizka",
+        "description": "Parcela je protáhlá a členitá o výměře 0,77 ha, takže se špatně obdělává.",
+        "fact_refs": [
+          "tvar.kompaktnost",
+          "mapa.vymera_m2",
+          "tvar.delka_m"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Kvalitní půda podle BPEJ (třída II, 78 bodů) by po úklidu a odstranění náletů mohla být využitelná jako TTP. Aktivní zóna záplav ale povoluje jen trvalý travní porost.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer"
+        ]
+      },
+      {
+        "description": "Sousední průmyslový areál a přístup ze silnice mohou vytvořit zájem třetích stran o odkup nebo pronájem.",
+        "fact_refs": [
+          "pristup.sousedni_komunikace",
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Vlastník, spoluvlastnické podíly, plomby, věcná břemena, zástavy a nájemní vztahy (údaje z KN)",
+        "why_it_matters": "Na parcele probíhá cizí činnost (skládka) a bez LV nelze určit, kdo ji užívá a na jakém právním základě.",
+        "how_to_obtain": "Výpis z LV (nahlížení do KN nebo dálkový přístup), doplnit CUZK_API_KEY."
+      },
+      {
+        "what": "Územní plán a stav záplavové zóny",
+        "why_it_matters": "Určuje, jaké je povolené využití (PZ, ochrana, dopravní plochy) a jaká omezení v aktivní zóně platí.",
+        "how_to_obtain": "Územní plán hl. m. Prahy (mapový portál), vyjádření vodoprávního úřadu a Povodí Vltavy."
+      },
+      {
+        "what": "Skutečný stav parcely v terénu a původ skládky",
+        "why_it_matters": "Pokud jde o nepovolenou skládku, hrozí odpovědnost vlastníka za odstranění odpadu.",
+        "how_to_obtain": "Místní šetření, aktuální ortofoto, dotaz na odbor životního prostředí MČ Praha-Kunratice / Praha-Újezd."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "nizka",
+    "next_steps": [
+      "Stáhnout LV a zjistit vlastníka, plomby, břemena a zástavy.",
+      "Ověřit na místě nebo na aktuálním snímku, kdo užívá skládku a na jakém právním základě.",
+      "Zjistit u vodoprávního úřadu omezení v aktivní zóně a hranici zóny proti parcele.",
+      "Dotázat se na územní plán a na případný požadavek odstranění odpadu.",
+      "Při neurčeném využití a rizicích odpadu odmítnout, jinak nabídka jen výrazně pod úřední cenou 14,6 Kč/m²."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T18:55:29+00:00",
+    "prompt_version": "a73a7854",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 24.1,
+    "cost_usd_equiv": 0.039170199999999995,
+    "num_turns": 3,
+    "image": true
+  }
+}

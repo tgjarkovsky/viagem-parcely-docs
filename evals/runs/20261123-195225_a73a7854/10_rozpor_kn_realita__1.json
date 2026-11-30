@@ -1,0 +1,154 @@
+{
+  "parcel": "Břežany II (614955) – 1500",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Orná půda třídy ochrany I (87 bodů, 0,9 ha) na okraji obce u zemědělského areálu, s přístupem ze silnice. Na ortofotu ale vypadá jako neobdělávaná, řídce zarostlá plocha a v LPIS není, takže KN (orná půda) a skutečnost se zčásti rozcházejí. Kvalitní půda bez přírodních omezení stojí za prověření, ale nejdřív je třeba ověřit skutečný stav, plomby, vlastníka a případný pacht.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Podle ortofota řídce zarostlá, suchá nezoraná plocha (úhor, ruderál nebo extenzivní pastvina) bez viditelných brázd. Na SZ sousedí se zemědělským areálem a zástavbou obce, na JV je pás stromů a křovin. Budova na parcele není. V LPIS parcela není.",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 5,
+        "rationale": "Třída ochrany I, 87 bodů, 100 % výměry. Aktuálně se ale zjevně neobdělává.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Tvar je kompaktní, šířka 73 m a přístup ze silnice i ostatní komunikace. Výměra 0,9 ha je pod 2 ha a parcela není v LPIS.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "tvar.efektivni_sirka_m",
+          "pristup.komunikace",
+          "lpis.pokryti_pct"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Běžná parcela KN, ale API KN neodpovědělo, takže plomby a ochrana z KN nejsou známy. Rozpor KN s ortofotem a chybějící LPIS dále snižují jistotu.",
+        "fact_refs": [
+          "mapa.existuje",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Mimo ZCHÚ, Natura 2000 i záplavová území. Eroze z LPIS není k dispozici, protože parcela v LPIS není.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 3,
+        "rationale": "Parcela leží na hraně obce u zemědělského areálu a zástavby. Bez územního plánu nelze nic doložit.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "ROZPOR_KN_REALITA",
+        "severity": "stredni",
+        "description": "V KN je orná půda, na ortofotu je ale neobdělávaná, řídce zarostlá plocha. Parcela není v LPIS, tedy nikdo nežádá dotace. Může jít o dlouhodobý úhor nebo o jiné skutečné využití (pastva, zázemí areálu). Nelze vyloučit ani neformální užívání.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "lpis.pokryti_pct",
+          "lpis.dily",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "CHYBI_API_KN",
+        "severity": "stredni",
+        "description": "API KN nebylo dotazováno, takže nejsou známy plomby, ochrana z KN ani údaje z LV.",
+        "fact_refs": [
+          "mapa.existuje"
+        ]
+      },
+      {
+        "code": "MALA_VYMERA",
+        "severity": "nizka",
+        "description": "Výměra kolem 0,9 ha je pro samostatné hospodaření malá. Přístup z komunikace tento problém zmírňuje.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "pristup.komunikace"
+        ]
+      },
+      {
+        "code": "BLIZKOST_AREALU",
+        "severity": "nizka",
+        "description": "Parcela sousedí se zemědělským areálem a zástavbou. Přilehlý areál může parcelu fakticky užívat, což ovlivní volné nakládání.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Půda třídy ochrany I s 87 body je špičková produkční půda. Po ověření stavu ji lze zapojit do LPIS nebo pachtu.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer"
+        ]
+      },
+      {
+        "description": "Poloha na hraně obce u zástavby a areálu dává případný potenciál nad zemědělské využití, to ale závisí na územním plánu. Třída ochrany I naopak případné odnětí z ZPF ztíží.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "bpej.nejvyssi_trida"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Vlastník, spoluvlastnické podíly, plomby, věcná břemena a zástavy (LV)",
+        "why_it_matters": "Určuje, zda lze parcelu vykoupit a s jakými zátěžemi.",
+        "how_to_obtain": "Výpis z LV z katastru (nahlížení do KN) a doplnění dotazu přes API KN s klíčem CUZK_API_KEY."
+      },
+      {
+        "what": "Skutečné využití a případný neformální pacht nebo užívání sousedním areálem",
+        "why_it_matters": "Parcela není v LPIS, ale na ortofotu je částečně udržovaná. Může jít o jiné užívání, než uvádí KN.",
+        "how_to_obtain": "Terénní ohledání a dotaz u vlastníka, popřípadě u sousedního zemědělského areálu."
+      },
+      {
+        "what": "Územní plán obce",
+        "why_it_matters": "Parcela leží na okraji zástavby, takže případné zahrnutí do zastavitelných ploch by změnilo hodnotu.",
+        "how_to_obtain": "Web obce nebo stavebního úřadu, případně ÚAP."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Stáhnout výpis z LV: vlastník, podíly, plomby, břemena, zástavy.",
+      "Terénně zkontrolovat skutečné využití a stav porostu, ověřit možné užívání areálem.",
+      "Zjistit, kdo parcelu užívá nebo zda je propachtovaná (dotaz u vlastníka).",
+      "Ověřit v územním plánu obce funkční využití parcely.",
+      "Zopakovat posouzení s klíčem k API KN (plomby, ochrana)."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T18:56:13+00:00",
+    "prompt_version": "a73a7854",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 44.5,
+    "cost_usd_equiv": 0.0824749,
+    "num_turns": 4,
+    "image": true
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "parcel": "Suhrovice (667064) – 190/1",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "VZCHU_ZONA_I",
+      "severity": "vysoka",
+      "message": "I. zóna VZCHÚ: CHKO Český ráj – zóna I.",
+      "fact_refs": [
+        "ochrana.vzchu_zona"
+      ],
+      "verdict_cap": "PROVERIT"
+    }
+  ],
+  "assessment": {
+    "summary": "Parcela 190/1 (0,88 ha) je v katastru vedená jako trvalý travní porost, ale na ortofotu je zarostlá dřevinami uprostřed lesního komplexu a není v LPIS. Leží celá v CHKO Český ráj (98,8 % v I. zóně) a v EVL Drhleny, BPEJ třída V (19 bodů). Je malá, málo produkční a silně omezená. Verdikt PROVERIT je strop daný tvrdým flagem, s nízkou prioritou.",
+    "parcel_category": "trvaly_travni_porost",
+    "actual_use_observed": "Ortofoto ukazuje zapojený dřevinný porost (náletové dřeviny, vlhčí údolní zarostlá plocha) uprostřed lesního komplexu. Travní porost ani obhospodařování nejsou patrné. V LPIS parcela není. Sousedí se zamokřenou plochou a lesními pozemky.",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Třída ochrany V, 19 bodů, tedy nejslabší zemědělská půda. Na ortofotu je navíc zarostlá dřevinami a není obhospodařovaná.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Kompaktní tvar a přístup z ostatní komunikace, ale výměra je pod 1 ha, parcela není v LPIS a je zarostlá. Obnova pastvy či kosení by v I. zóně CHKO vyžadovala souhlas orgánu ochrany přírody.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "pristup.komunikace",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby a typ evidence nejsou známé, protože chybí API KN. Druh pozemku v KN se nekryje se skutečností a parcela leží v I. zóně CHKO a v EVL.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "ochrana.vzchu_zona",
+          "ochrana.natura_evl",
+          "ortofoto"
+        ]
+      },
+      "omezeni": {
+        "value": 1,
+        "rationale": "98,8 % parcely leží v I. zóně CHKO Český ráj a celá v EVL Drhleny. Záplavy se parcely netýkají, ale ochrana je nejpřísnější možná.",
+        "fact_refs": [
+          "ochrana.vzchu_zona",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela je v lese, daleko od zástavby, v I. zóně CHKO. Jiné využití než ochranářské hospodaření je nereálné.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ochrana.vzchu_zona",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "VZCHU_ZONA_I",
+        "severity": "vysoka",
+        "description": "98,8 % výměry leží v I. zóně CHKO Český ráj. Hospodaření i jakékoli zásahy jsou přísně omezeny a vyžadují souhlas orgánu ochrany přírody.",
+        "fact_refs": [
+          "ochrana.vzchu_zona"
+        ]
+      },
+      {
+        "code": "NATURA_EVL",
+        "severity": "stredni",
+        "description": "Celá parcela je v EVL Drhleny. Zásahy mohou podléhat posouzení vlivu na předmět ochrany.",
+        "fact_refs": [
+          "ochrana.natura_evl"
+        ]
+      },
+      {
+        "code": "ROZPOR_KN_ORTOFOTO",
+        "severity": "stredni",
+        "description": "V KN je trvalý travní porost, ale ortofoto ukazuje zapojený dřevinný porost, spíše les či mokřad. Skutečný stav se rozchází s evidencí, což může znamenat potřebu změny druhu pozemku nebo problém s dotacemi.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "MIMO_LPIS",
+        "severity": "stredni",
+        "description": "Parcela není v LPIS, nikdo ji neobhospodařuje. Nepřinese pachtovní výnos ani dotace a je zarostlá.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.uzivatele"
+        ]
+      },
+      {
+        "code": "SLABA_BONITA",
+        "severity": "stredni",
+        "description": "Třída ochrany V, 19 bodů. Úřední cena je jen 1,62 Kč/m² (není tržní cena).",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "bpej.cena_kc_m2_vazeny_prumer"
+        ]
+      },
+      {
+        "code": "MALA_VYMERA",
+        "severity": "nizka",
+        "description": "Výměra 0,88 ha je pod 2 ha a parcela je obklopena lesem a zamokřenou plochou.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Přístup z ostatní komunikace (společná hranice cca 91 m) a kompaktní tvar. Při vhodné ceně by mohla jít o drobný doplněk k okolním lesním pozemkům.",
+        "fact_refs": [
+          "pristup.sousedni_komunikace",
+          "tvar.kompaktnost"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN: plomby, ochrana, způsob využití, typ evidence, list vlastnictví",
+        "why_it_matters": "Bez nich nelze potvrdit právní čistotu ani skutečné určení parcely.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a opakovat dotaz, případně výpis z KN (list vlastnictví) z nahlížení do KN."
+      },
+      {
+        "what": "Vlastník, spoluvlastnické podíly, věcná břemena, zástavy a případný pacht",
+        "why_it_matters": "Určují, zda lze parcelu vůbec koupit a za jakých podmínek.",
+        "how_to_obtain": "List vlastnictví z katastru nemovitostí, osloveni vlastníka."
+      },
+      {
+        "what": "Podmínky ochrany v I. zóně CHKO a v EVL (plán péče, předmět ochrany)",
+        "why_it_matters": "Rozhodují, co lze na parcele dělat a zda má investice smysl.",
+        "how_to_obtain": "Dotaz na správu CHKO Český ráj a AOPK, plán péče o CHKO a EVL Drhleny."
+      },
+      {
+        "what": "Skutečný stav a využití parcely (travní porost, les, mokřad)",
+        "why_it_matters": "Rozpor mezi KN a ortofotem ovlivňuje hodnotu i povinnosti vlastníka.",
+        "how_to_obtain": "Terénní ohledání, starší ortofota a dotaz na stavební úřad / katastr ohledně změny druhu pozemku."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "nizka",
+    "next_steps": [
+      "Doplnit data z API KN (plomby, ochrana, druh pozemku) a stáhnout list vlastnictví.",
+      "Zjistit u správy CHKO Český ráj, co je v I. zóně na této parcele povoleno.",
+      "Ověřit skutečný stav parcely terénním ohledáním nebo starším ortofotem a porovnat ho s evidencí jako TTP.",
+      "Zjistit vlastníka, případné spoluvlastníky, břemena a pacht, pak zvážit oslovení vlastníka s nízkou cenou.",
+      "Při malé výměře a třídě V zvážit, zda parcela vůbec odpovídá profilu Viagem."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T18:53:42+00:00",
+    "prompt_version": "a73a7854",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 48.6,
+    "cost_usd_equiv": 0.1079648,
+    "num_turns": 4,
+    "image": true
+  }
+}

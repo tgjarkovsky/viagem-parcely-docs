@@ -1,0 +1,193 @@
+{
+  "parcel": "Sklené u Žďáru nad Sázavou (748251) – 216/1",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "VZCHU_ZONA_I",
+      "severity": "vysoka",
+      "message": "I. zóna VZCHÚ: CHKO Žďárské vrchy – zóna III.",
+      "fact_refs": [
+        "ochrana.vzchu_zona"
+      ],
+      "verdict_cap": "PROVERIT"
+    },
+    {
+      "code": "VZCHU_ZONA_I",
+      "severity": "vysoka",
+      "message": "I. zóna VZCHÚ: CHKO Žďárské vrchy – zóna II.",
+      "fact_refs": [
+        "ochrana.vzchu_zona"
+      ],
+      "verdict_cap": "PROVERIT"
+    },
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Jde o 9,09 ha souvislého travního porostu v CHKO Žďárské vrchy. Půda je slabá (81 % výměry třída V, v průměru 15 bodů), ale skutečně se seče. Verdikt je PROVERIT kvůli tvrdému flagu VZCHU_ZONA_I (strop PROVERIT). Flag je ale v rozporu s fakty: ta uvádějí jen zónu II (28 %) a III (72 %), žádnou I. zónu. Před oslovením vlastníka je potřeba ověřit skutečné zónování CHKO.",
+    "parcel_category": "trvaly_travni_porost",
+    "actual_use_observed": "Na ortofotu je souvislá sečená louka (patrné řádky po sečení) se dvěma solitérními stromy. Na severu a severovýchodě parcela hraničí s lesem, který zasahuje jen do okraje. LPIS eviduje 87 % parcely, hlavně jako TTP, s fyzickou osobou jako uživatelem.",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Třída ochrany V na 81,5 % výměry, vážený průměr jen 15 bodů. Třída III je na 18 %.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Výměra 9 ha, kompaktní tvar, šířka 152 m a 87 % v LPIS. Parcela ale nesousedí s žádnou komunikací, což je jeden problém.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.efektivni_sirka_m",
+          "lpis.pokryti_pct",
+          "pristup.komunikace",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Běžná KN parcela bez budovy, ale API KN je nedostupné, takže plomby a ochrana z KN nejsou známy. Parcela leží v CHKO.",
+        "fact_refs": [
+          "mapa.budova",
+          "zdroj.api_kn",
+          "ochrana.vzchu"
+        ]
+      },
+      "omezeni": {
+        "value": 3,
+        "rationale": "Celá parcela leží v CHKO (zóna II a III), Natura, MZCHÚ i záplavy se jí netýkají. Hlavní dílec LPIS je silně erozně ohrožený. Tvrdý flag mluví o I. zóně, která ve faktech není.",
+        "fact_refs": [
+          "ochrana.vzchu_zona",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela leží mezi lesy a loukami, daleko od zástavby a v CHKO. Využití je jen zemědělské.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ochrana.vzchu",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "VZCHU_ZONA_FLAG",
+        "severity": "vysoka",
+        "description": "Tvrdé pravidlo hlásí I. zónu VZCHÚ, ale fakta uvádějí CHKO Žďárské vrchy zónu III (72 %) a II (28 %). Flag pravděpodobně vychází z podřetězce názvu zóny. Dokud se to neověří, platí strop PROVERIT. Zóna II a III by zemědělské hospodaření na louce obvykle neomezovaly, ale musí se to potvrdit.",
+        "fact_refs": [
+          "ochrana.vzchu_zona"
+        ]
+      },
+      {
+        "code": "CHKO",
+        "severity": "stredni",
+        "description": "Celá parcela leží v CHKO Žďárské vrchy. Režim CHKO může omezovat změnu kultury, hnojení, zalesnění nebo stavby.",
+        "fact_refs": [
+          "ochrana.vzchu"
+        ]
+      },
+      {
+        "code": "SLABA_PUDA",
+        "severity": "stredni",
+        "description": "81,5 % výměry je ve třídě ochrany V a vážený průměr je 15 bodů. Úřední cena je kolem 1,45 Kč/m² (to není tržní cena). Půda je pro investici málo produkční.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer",
+          "bpej.cena_kc_m2_vazeny_prumer"
+        ]
+      },
+      {
+        "code": "EROZE_SEO",
+        "severity": "nizka",
+        "description": "Hlavní dílec LPIS, který pokrývá 86 % parcely, je silně erozně ohrožený (SEO). U trvalého travního porostu je to omezení spíše formální.",
+        "fact_refs": [
+          "lpis.dily"
+        ]
+      },
+      {
+        "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+        "severity": "nizka",
+        "description": "Parcela podle katastru nesousedí s komunikací, přístup vede přes sousední pozemky. Při samostatném prodeji nebo změně uživatele může být přístup právně nejistý.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "pristup.sousedni_komunikace"
+        ]
+      },
+      {
+        "code": "ROZDIL_KULTUR_KN_LPIS",
+        "severity": "nizka",
+        "description": "KN eviduje TTP, ale malé části LPIS vedou jako orná půda. Jde o běžný rozdíl, který verdikt nemění.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "lpis.dily"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Obhospodařuje ji fyzická osoba, takže je pravděpodobně propachtovaná. To může dát investorovi pachtovní výnos, ale omezí to volné nakládání s pozemkem.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "lpis.pokryti_pct"
+        ]
+      },
+      {
+        "description": "Parcela je souvislá a velká (9 ha) a sousedí s dalšími loukami a poli, takže je zajímavá pro hospodáře z okolí. Možná je vhodná i pro dotace v CHKO.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN (ochrana, BPEJ z KN, plomby, LV)",
+        "why_it_matters": "Bez nich nevíme o plombách ani o zvláštní ochraně z KN. Také nelze doložit, jak se parcela eviduje.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit dotaz znovu, případně vyžádat výpis z LV."
+      },
+      {
+        "what": "Skutečné zónování CHKO Žďárské vrchy na parcele",
+        "why_it_matters": "Tvrdý flag hlásí I. zónu, fakta jen II a III. I. zóna by znamenala přísné omezení hospodaření.",
+        "how_to_obtain": "Ověřit ve vrstvě zonace AOPK nebo na správě CHKO Žďárské vrchy a upravit pravidlo, pokud flag vznikl chybou."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Ověřit zónování CHKO na parcele u AOPK nebo správy CHKO Žďárské vrchy a vyjasnit rozpor s flagem VZCHU_ZONA_I.",
+      "Doplnit data z API KN (plomby, ochrana, LV) a zjistit vlastníky a spoluvlastnické podíly.",
+      "Zjistit, zda uživatel z LPIS (fyzická osoba) hospodaří na základě pachtovní smlouvy, a na jak dlouho.",
+      "Ověřit právní přístup k parcele přes sousední pozemky, protože nesousedí s komunikací.",
+      "Zvážit, zda je výměra 9 ha s převahou třídy V při požadované ceně pro investici zajímavá."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:08:46+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 50.0,
+    "cost_usd_equiv": 0.1227376,
+    "num_turns": 4,
+    "image": true
+  }
+}

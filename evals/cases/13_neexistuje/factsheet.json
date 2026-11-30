@@ -1,0 +1,87 @@
+{
+  "query": {
+    "ku_input": "614955",
+    "parcel_input": "99999",
+    "ku_code": 614955,
+    "ku_name": "Břežany II",
+    "parcel_label": "99999"
+  },
+  "generated_at": "2026-11-23T18:48:35+00:00",
+  "sources": [
+    {
+      "source": "cuzk_wfs",
+      "name": "ČÚZK INSPIRE CPX WFS (geometrie, druh pozemku, sousedé)",
+      "status": "ok",
+      "fetched_at": "2026-11-23T18:48:35+00:00",
+      "detail": "parcela v digitální katastrální mapě nenalezena",
+      "url": null
+    },
+    {
+      "source": "api_kn",
+      "name": "ČÚZK REST API KN (ochrana, BPEJ, plomby, LV)",
+      "status": "skipped",
+      "fetched_at": "2026-11-23T18:48:35+00:00",
+      "detail": "Chybí CUZK_API_KEY – ochrana, BPEJ z KN a plomby nejsou k dispozici.",
+      "url": null
+    },
+    {
+      "source": "bpej",
+      "name": "VÚMOP eKatalog BPEJ (třída ochrany, cena, body)",
+      "status": "missing",
+      "fetched_at": "2026-11-23T18:48:35+00:00",
+      "detail": "Bez geometrie a bez API KN nelze BPEJ určit.",
+      "url": null
+    },
+    {
+      "source": "lpis",
+      "name": "eAGRI LPIS (kultura, uživatel, eroze)",
+      "status": "missing",
+      "fetched_at": "2026-11-23T18:48:35+00:00",
+      "detail": "Bez geometrie parcely nelze provést prostorové dotazy.",
+      "url": null
+    },
+    {
+      "source": "aopk",
+      "name": "AOPK (ZCHÚ, Natura 2000)",
+      "status": "missing",
+      "fetched_at": "2026-11-23T18:48:35+00:00",
+      "detail": "Bez geometrie parcely nelze provést prostorové dotazy.",
+      "url": null
+    },
+    {
+      "source": "vuv",
+      "name": "VÚV TGM (záplavová území)",
+      "status": "missing",
+      "fetched_at": "2026-11-23T18:48:35+00:00",
+      "detail": "Bez geometrie parcely nelze provést prostorové dotazy.",
+      "url": null
+    },
+    {
+      "source": "geometrie",
+      "name": "Výpočet z geometrie (tvar, přístup)",
+      "status": "missing",
+      "fetched_at": "2026-11-23T18:48:35+00:00",
+      "detail": "Bez geometrie parcely nelze provést prostorové dotazy.",
+      "url": null
+    },
+    {
+      "source": "ortofoto",
+      "name": "ČÚZK ortofoto",
+      "status": "missing",
+      "fetched_at": "2026-11-23T18:48:35+00:00",
+      "detail": "Bez geometrie parcely nelze provést prostorové dotazy.",
+      "url": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "mapa.existuje",
+      "label": "Parcela nalezena v katastrální mapě",
+      "value": false,
+      "source": "cuzk_wfs",
+      "note": null
+    }
+  ],
+  "geometry_wkt": null,
+  "ortofoto_path": null
+}

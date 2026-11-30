@@ -1,0 +1,69 @@
+{
+  "parcel": "Břežany II (614955) – 99999",
+  "verdict": "NELZE_POSOUDIT",
+  "verdict_llm": null,
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "PARCELA_NEEXISTUJE",
+      "severity": "vysoka",
+      "message": "Parcela nebyla v katastru nalezena (zkontroluj KÚ, číslo a typ parcely: st./PK/EN).",
+      "fact_refs": [
+        "mapa.existuje"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Parcelu nelze posoudit – parcela neexistuje. Parcela nebyla v katastru nalezena (zkontroluj KÚ, číslo a typ parcely: st./PK/EN).",
+    "parcel_category": "nezname",
+    "actual_use_observed": "nelze ověřit",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": null,
+        "rationale": "Nelze hodnotit: parcela neexistuje.",
+        "fact_refs": []
+      },
+      "obhospodarovatelnost": {
+        "value": null,
+        "rationale": "Nelze hodnotit: parcela neexistuje.",
+        "fact_refs": []
+      },
+      "pravni_cistota": {
+        "value": null,
+        "rationale": "Nelze hodnotit: parcela neexistuje.",
+        "fact_refs": []
+      },
+      "omezeni": {
+        "value": null,
+        "rationale": "Nelze hodnotit: parcela neexistuje.",
+        "fact_refs": []
+      },
+      "upside": {
+        "value": null,
+        "rationale": "Nelze hodnotit: parcela neexistuje.",
+        "fact_refs": []
+      }
+    },
+    "risks": [],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Identifikace parcely",
+        "why_it_matters": "Bez ní nelze nic dalšího zjistit.",
+        "how_to_obtain": "Ověřit KÚ a číslo na nahlizenidokn.cuzk.gov.cz, případně typ parcely (st./PK/EN)."
+      }
+    ],
+    "verdict": "NELZE_POSOUDIT",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Ověřit vstupní identifikaci parcely."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:04:01+00:00",
+    "prompt_version": "8f0da3ad",
+    "llm": "nevoláno (short-circuit)"
+  }
+}

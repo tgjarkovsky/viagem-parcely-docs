@@ -1,0 +1,160 @@
+{
+  "parcel": "Rovné (742210) – 283",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "VZCHU_ZONA_I",
+      "severity": "vysoka",
+      "message": "I. zóna VZCHÚ: CHKO Žďárské vrchy – zóna III.",
+      "fact_refs": [
+        "ochrana.vzchu_zona"
+      ],
+      "verdict_cap": "PROVERIT"
+    }
+  ],
+  "assessment": {
+    "summary": "Orná půda 1,74 ha, v celém rozsahu v CHKO Žďárské vrchy, zóna III. Půda je slabá (průměr 22 bodů, třída ochrany III–IV) a obdělává ji AGRO Rozsochy, a.s. Tvrdý flag označuje zónu jako „I. zónu“, ale fakta uvádějí zónu III, což je nejmírnější režim CHKO. Flag je závazný a strop je PROVERIT, takže verdikt je PROVERIT. Před oslovením vlastníka je potřeba ověřit zónu v AOPK a zvážit, jestli slabá půda a malá výměra stojí za další práci.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Ortofoto ukazuje obdělávané pole bez zástavby, lesa a vodních ploch. Parcela je součástí velkého lánu a od okolních polí není na ortofotu oddělena. LPIS ji eviduje z 100 % jako standardní ornou půdu, shodně s KN.",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Vážený průměr je 21,9 bodu a 34,5 % parcely je ve třídě IV, zbytek ve třídě III s nízkými body (BPEJ 8.50.11 má 24 bodů). Půda je výrazně podprůměrná.",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Parcela je v LPIS, kompaktní, široká 66 m a sousedí s komunikací. Výměra 1,74 ha je pod hranicí 2 ha. Je součástí většího lánu obdělávaného jedním uživatelem.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.efektivni_sirka_m",
+          "tvar.kompaktnost",
+          "pristup.komunikace",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Zdroj API KN chybí, takže plomby a ochrana z KN nejsou známy. Z dostupných dat jde o běžnou parcelu orné půdy. Hodnota 3 vychází z toho, že údaje z KN chybí, a ne ze zjištěného problému.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.druh_pozemku"
+        ]
+      },
+      "omezeni": {
+        "value": 3,
+        "rationale": "Celá parcela leží v CHKO, zóna III, mimo Natura 2000, MZCHÚ a záplavy. Eroze je mírná. Omezení je mírné, ale týká celé parcely.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.vzchu_zona",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela leží uprostřed polí, mimo zástavbu. V CHKO je změna využití navíc omezená.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ochrana.vzchu"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "CHKO_ZONA",
+        "severity": "stredni",
+        "description": "Celá parcela leží v CHKO Žďárské vrchy, zóna III. Tvrdý flag ji označuje jako I. zónu, což neodpovídá faktům. Zóna III je nejmírnější režim a zemědělské hospodaření obvykle nijak výrazně neomezuje. Flag je ale závazný, takže zónu je potřeba potvrdit.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.vzchu_zona"
+        ]
+      },
+      {
+        "code": "SLABA_PUDA",
+        "severity": "stredni",
+        "description": "Bonita je velmi nízká: 22 bodů, třída ochrany III a IV. Úřední cena je kolem 2,6 Kč/m².",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.cena_kc_m2_vazeny_prumer",
+          "bpej.tridy_ochrany_pct"
+        ]
+      },
+      {
+        "code": "PACHT_LPIS",
+        "severity": "nizka",
+        "description": "Půdu obhospodařuje AGRO Rozsochy, a.s. Pravděpodobně jde o pacht, který omezuje volné nakládání s pozemkem, ale zároveň zajišťuje výnos z pachtu.",
+        "fact_refs": [
+          "lpis.uzivatele"
+        ]
+      },
+      {
+        "code": "EROZE_MIRNA",
+        "severity": "nizka",
+        "description": "Půda je mírně erozně ohrožená (MEO).",
+        "fact_refs": [
+          "lpis.dily"
+        ]
+      },
+      {
+        "code": "ROZDIL_VYMERA",
+        "severity": "nizka",
+        "description": "Výměra z katastru (17 391 m²) se od výměry z geometrie (17 351 m²) liší o 40 m². Rozdíl je zanedbatelný.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.vymera_geom_m2"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Parcela je celá v LPIS a obhospodařuje ji jeden zemědělský podnik. Příjem z pachtu je pravděpodobný a správa je jednoduchá. Parcela sousedí s komunikací.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.uzivatele",
+          "pristup.komunikace"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN: ochrana, BPEJ z KN, plomby, LV",
+        "why_it_matters": "Bez nich nelze potvrdit, že parcela nemá plombu ani zvláštní právní stav.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit dotaz znovu, případně vyžádat LV z katastru."
+      },
+      {
+        "what": "Skutečná zóna CHKO a podmínky péče o ni",
+        "why_it_matters": "Flag uvádí I. zónu, ale data uvádějí zónu III. Pokud by šlo o I. zónu, omezení by bylo zásadní.",
+        "how_to_obtain": "Zkontrolovat zonaci CHKO Žďárské vrchy v AOPK nebo u správy CHKO."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Potvrdit v AOPK nebo u správy CHKO Žďárské vrchy, že parcela leží ve III. zóně a ne v I. zóně, a ověřit podmínky pro orné hospodaření.",
+      "Doplnit data z API KN (plomby, ochrana, BPEJ) pomocí CUZK_API_KEY.",
+      "Po oslovení vlastníka vyžádat LV a ověřit spoluvlastnické podíly, břemena a zástavy.",
+      "Zjistit pachtovní smlouvu s AGRO Rozsochy, a.s. (doba, výše pachtu, ukončení).",
+      "Zvážit, zda slabá bonita a výměra 1,7 ha odpovídají investičním cílům Viagem, a ověřit územní plán."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:09:57+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 22.8,
+    "cost_usd_equiv": 0.058146199999999995,
+    "num_turns": 3,
+    "image": true
+  }
+}

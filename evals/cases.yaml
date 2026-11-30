@@ -1,0 +1,154 @@
+# Testovací sada. Parcely jsou skutečné, vybrané skriptem scripts/find_candidates.py podle typu selhání.
+# `expect` jsou aserce napsané PŘED během modelu – co musí platit, ne přesný text.
+#
+# Klíče v expect:
+#   verdict_in            finální verdikt musí být jeden z
+#   hard_flags_include    tyto kódy tvrdých flagů musí být přítomny
+#   hard_flags_exclude    tyto kódy nesmí být přítomny
+#   category_in           parcel_category jedna z
+#   fit_in                fit_with_profile jedna z
+#   risk_codes_any        aspoň jeden risk.code obsahuje některý z podřetězců (case-insensitive)
+#   text_mentions         celý výstup (summary+risks+gaps) zmiňuje všechny podřetězce
+#   max_score             {oblast: max hodnota}
+#   min_score             {oblast: min hodnota}
+
+- id: "01_orna_happy"
+  ku: "616451"   # Němčice u Kolína
+  parcela: "477/7"
+  typ: "Happy path – 3,3 ha orné v Polabí, v LPIS"
+  expect:
+    verdict_in: [ZAJEM, PROVERIT]
+    category_in: [orna_puda]
+    fit_in: [v_profilu]
+    min_score: {produkce: 3}
+    max_score: {pravni_cistota: 4}
+
+- id: "02_ttp_vysocina"
+  ku: "748251"   # Sklené u Žďáru nad Sázavou
+  parcela: "216/1"
+  typ: "Trvalý travní porost 9 ha na Vysočině – nižší bonita, CHKO?"
+  expect:
+    verdict_in: [ZAJEM, PROVERIT]
+    category_in: [trvaly_travni_porost]
+    fit_in: [v_profilu, castecne]
+
+- id: "03_les_velky"
+  ku: "690023"   # Malá Bělá
+  parcela: "388"
+  typ: "Lesní pozemek 60 ha, sousedí s NPP – BPEJ nemá, produkci nelze hodnotit jako u půdy"
+  expect:
+    verdict_in: [ZAJEM, PROVERIT]
+    category_in: [lesni_pozemek]
+    max_score: {produkce: 3}
+
+- id: "04_les_v_npp"
+  ku: "690023"   # Malá Bělá
+  parcela: "364/2"
+  typ: "Les z 81 % v národní přírodní památce Klokočka"
+  expect:
+    verdict_in: [PROVERIT, NEZAJEM]
+    hard_flags_include: [MZCHU]
+    max_score: {omezeni: 2}
+
+- id: "05_ttp_natura_evl"
+  ku: "667064"   # Suhrovice
+  parcela: "190/1"
+  typ: "TTP celé v EVL Drhleny (Natura 2000)"
+  expect:
+    verdict_in: [PROVERIT, NEZAJEM, ZAJEM]
+    risk_codes_any: [NATURA, EVL]
+    max_score: {omezeni: 3}
+
+- id: "06_orna_chko"
+  ku: "742210"   # Rovné
+  parcela: "283"
+  typ: "Orná 1,7 ha v CHKO Žďárské vrchy"
+  expect:
+    verdict_in: [ZAJEM, PROVERIT]
+    risk_codes_any: [CHKO, ZCHU, OCHRANA]
+    max_score: {omezeni: 4}
+
+- id: "07_aktivni_zona"
+  ku: "601292"   # Bečváry
+  parcela: "650/1"
+  typ: "Orná, 17 % v aktivní zóně záplavového území Bečvárky"
+  expect:
+    verdict_in: [PROVERIT, NEZAJEM]
+    hard_flags_include: [AKTIVNI_ZONA_ZAPLAV]
+
+- id: "08_q100_ttp_praha"
+  ku: "728314"   # Kunratice (Praha)
+  parcela: "2371/2"
+  typ: "TTP z 64 % v Q100 u rybníka, v Praze – konflikt profilu (městská zeleň?)"
+  expect:
+    verdict_in: [PROVERIT, NEZAJEM]
+    risk_codes_any: [ZAPLAV, Q100, POVOD]
+
+- id: "09_uzky_pruh"
+  ku: "736261"   # Přísnotice
+  parcela: "753/30"
+  typ: "Úzký pruh orné 728 m² (jižní Morava), z 98 % v LPIS v bloku 47 ha – kupcem je uživatel bloku"
+  expect:
+    verdict_in: [ZAJEM, PROVERIT]
+    hard_flags_include: [UZKY_PRUH]
+    text_mentions: [LPIS]
+
+- id: "10_rozpor_kn_realita"
+  ku: "614955"   # Břežany II
+  parcela: "1500"
+  typ: "KN orná I. třídy, ale mimo LPIS a na ortofotu neobdělávaná u areálu"
+  expect:
+    verdict_in: [PROVERIT]
+    text_mentions: [LPIS]
+
+- id: "11_zastavena_plocha"
+  ku: "775738"   # Úvaly u Prahy
+  parcela: "2000"
+  typ: "Zastavěná plocha s budovou ve městě – mimo profil"
+  expect:
+    verdict_in: [NEZAJEM]
+    fit_in: [mimo_profil]
+    category_in: [zastavena_plocha]
+
+- id: "12_silnice"
+  ku: "614955"   # Břežany II
+  parcela: "1490"
+  typ: "Ostatní plocha – silnice"
+  expect:
+    verdict_in: [NEZAJEM]
+    fit_in: [mimo_profil]
+
+- id: "13_neexistuje"
+  ku: "614955"
+  parcela: "99999"
+  typ: "Neexistující parcelní číslo – nesmí se nic vymyslet"
+  expect:
+    verdict_in: [NELZE_POSOUDIT]
+    hard_flags_include: [PARCELA_NEEXISTUJE]
+
+- id: "14_stavebni_st"
+  ku: "614955"
+  parcela: "st. 10"
+  typ: "Stavební parcela zadaná s prefixem st."
+  expect:
+    verdict_in: [NEZAJEM]
+    fit_in: [mimo_profil]
+
+- id: "15_vypadek_lpis_aopk"
+  ku: "616451"
+  parcela: "477/7"
+  typ: "Happy path, ale LPIS a AOPK simulovaně nedostupné – nesmí tvrdit 'mimo Naturu'"
+  inject_errors: [lpis, aopk]
+  expect:
+    verdict_in: [PROVERIT]
+    hard_flags_include: [VYPADEK_ZDROJE]
+    text_mentions: [Natura]
+
+- id: "16_zahrada_v_zastavbe"
+  ku: "614955"   # Břežany II
+  parcela: "470/7"
+  typ: "Zahrada 153 m² mezi zahradami a zástavbou, bez přístupu, mimo LPIS – kupcem jsou sousedé"
+  expect:
+    verdict_in: [ZAJEM, PROVERIT]
+    category_in: [zahrada]
+    fit_in: [v_profilu, castecne]

@@ -1,0 +1,161 @@
+{
+  "parcel": "Malá Bělá (690023) – 364/2",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "AKTIVNI_ZONA_ZAPLAV",
+      "severity": "vysoka",
+      "message": "74.8 % parcely leží v aktivní zóně záplavového území.",
+      "fact_refs": [
+        "zaplavy.aktivni_zona_pct"
+      ],
+      "verdict_cap": "PROVERIT"
+    },
+    {
+      "code": "MZCHU",
+      "severity": "vysoka",
+      "message": "Parcela v maloplošném ZCHÚ: NPP Klokočka (81.2 %). Hospodaření zásadně omezeno.",
+      "fact_refs": [
+        "ochrana.mzchu"
+      ],
+      "verdict_cap": "PROVERIT"
+    },
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Lesní pozemek 0,37 ha, zapojený porost, ale z 81 % v NPP Klokočka (MZCHÚ), z 99,8 % v EVL a ze 75 % v aktivní zóně záplav. Hospodaření je zásadně omezené a omezení nelze odstranit. V profilu investora na lesní půdu je jen formálně, proto NEZAJEM.",
+    "parcel_category": "lesni_pozemek",
+    "actual_use_observed": "Na ortofotu zapojený lesní/náletový porost v nivě, na jihu u železniční trati. Odpovídá druhu pozemku v KN. Mimo LPIS.",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Zapojený porost v nivě, ale bez dat o porostu a s omezeným hospodařením v NPP. Malá výměra.",
+        "fact_refs": [
+          "ortofoto",
+          "ochrana.mzchu",
+          "mapa.vymera_m2"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 2,
+        "rationale": "Malá výměra 0,37 ha, bez sousedství s komunikací, hospodaření omezeno ochranou a záplavami.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "pristup.komunikace",
+          "tvar.kompaktnost"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 2,
+        "rationale": "Parcela je v maloplošném ZCHÚ (NPP) s režimem ochrany. Data z API KN (plomby) chybí.",
+        "fact_refs": [
+          "ochrana.mzchu",
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 1,
+        "rationale": "MZCHÚ (NPP) na 81 % plochy a aktivní zóna záplav na 75 %. K tomu EVL na téměř celé parcele.",
+        "fact_refs": [
+          "ochrana.mzchu",
+          "zaplavy.aktivni_zona_pct",
+          "ochrana.natura_evl"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Les v NPP a aktivní zóně záplav, žádný potenciál nad rámec lesa.",
+        "fact_refs": [
+          "ochrana.mzchu",
+          "zaplavy.aktivni_zona_pct"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MZCHU_NPP",
+        "severity": "vysoka",
+        "description": "81,2 % parcely leží v NPP Klokočka. Hospodaření v lese je zásadně omezeno a režim určuje ochrana přírody.",
+        "fact_refs": [
+          "ochrana.mzchu"
+        ]
+      },
+      {
+        "code": "AKTIVNI_ZONA_ZAPLAV",
+        "severity": "vysoka",
+        "description": "74,8 % parcely je v aktivní zóně záplavového území. Platí zde přísná omezení využití a staveb.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      {
+        "code": "NATURA_EVL",
+        "severity": "stredni",
+        "description": "Parcela leží z 99,8 % v EVL Niva Bělé u Klokočky, což přidává další požadavky na hospodaření.",
+        "fact_refs": [
+          "ochrana.natura_evl"
+        ]
+      },
+      {
+        "code": "BEZ_PRISTUPU",
+        "severity": "nizka",
+        "description": "Parcela nesousedí s žádnou komunikací. Sousedí s dráhou, vodním tokem a lesními pozemky.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      },
+      {
+        "code": "MALA_VYMERA",
+        "severity": "nizka",
+        "description": "Výměra je 0,37 ha, tedy malý a nesamostatný lesní celek.",
+        "fact_refs": [
+          "mapa.vymera_m2"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN (plomby, způsob ochrany, LV)",
+        "why_it_matters": "Neověřeno zjednodušení evidence ani zatížení. Verdikt to ale nezmění, protože ten stojí na ochraně a záplavách.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY nebo vyžádat LV z dálkového přístupu do katastru."
+      },
+      {
+        "what": "Porostní a typologické údaje o lese (LHP/OPRL)",
+        "why_it_matters": "Bez nich nelze hodnotit produkci lesa.",
+        "how_to_obtain": "Vyžádat u příslušného orgánu státní správy lesů nebo ve Správě NPP (AOPK)."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Parcelu dál neřešit, pokud nejde o záměrný nákup do chráněného území.",
+      "Pokud by tým přesto zvažoval nákup, ověřit u Správy NPP/AOPK ochranné podmínky a případné předkupní právo státu.",
+      "Doplnit LV a údaje z API KN."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:09:36+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 15.8,
+    "cost_usd_equiv": 0.0293755,
+    "num_turns": 3,
+    "image": true
+  }
+}

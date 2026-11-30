@@ -1,0 +1,1038 @@
+[
+ {
+  "id": "01_orna_happy",
+  "run": 0,
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 3,
+   "obhospodarovatelnost": 4,
+   "pravni_cistota": 3,
+   "omezeni": 5,
+   "upside": 2
+  },
+  "risks": [
+   "BEZ_PRISTUPU_Z_KOMUNIKACE",
+   "VICE_UZIVATELU_LPIS"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 36.7,
+  "cost": 0.0977341
+ },
+ {
+  "id": "01_orna_happy",
+  "run": 1,
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 3,
+   "obhospodarovatelnost": 4,
+   "pravni_cistota": 3,
+   "omezeni": 5,
+   "upside": 2
+  },
+  "risks": [
+   "BEZ_PRISTUPU_Z_KOMUNIKACE",
+   "PRUMERNA_BONITA",
+   "VICE_UZIVATELU_LPIS"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 39.9,
+  "cost": 0.10322909999999999
+ },
+ {
+  "id": "01_orna_happy",
+  "run": 2,
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 3,
+   "obhospodarovatelnost": 3,
+   "pravni_cistota": 4,
+   "omezeni": 5,
+   "upside": 2
+  },
+  "risks": [
+   "BEZ_PRISTUPU_Z_KOMUNIKACE",
+   "CAST_MIMO_LPIS",
+   "VICE_UZIVATELU_LPIS"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 19.6,
+  "cost": 0.0585921
+ },
+ {
+  "id": "02_ttp_vysocina",
+  "run": 0,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 2,
+   "obhospodarovatelnost": 3,
+   "pravni_cistota": 3,
+   "omezeni": 2,
+   "upside": 1
+  },
+  "risks": [
+   "BEZ_PRISTUPU_Z_KOMUNIKACE",
+   "CHKO_CELA_PARCELA",
+   "LPIS_NEPOKRYTO_13PCT",
+   "ROZPOR_ZONA_CHKO",
+   "SLABA_BONITA_EROZE"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 49.0,
+  "cost": 0.12062439999999999
+ },
+ {
+  "id": "02_ttp_vysocina",
+  "run": 1,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 2,
+   "obhospodarovatelnost": 3,
+   "pravni_cistota": 3,
+   "omezeni": 2,
+   "upside": 1
+  },
+  "risks": [
+   "BEZ_PRISTUPU",
+   "CHKO_ZONA_II_III",
+   "EROZE_SEO",
+   "LPIS_ROZPOR",
+   "SLABA_PUDA"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 23.0,
+  "cost": 0.0389039
+ },
+ {
+  "id": "02_ttp_vysocina",
+  "run": 2,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 2,
+   "obhospodarovatelnost": 3,
+   "pravni_cistota": 3,
+   "omezeni": 3,
+   "upside": 1
+  },
+  "risks": [
+   "BEZ_PRISTUPU",
+   "CHKO_OMEZENI",
+   "EROZE_SEO",
+   "SLABA_PUDA",
+   "VZCHU_ZONA_ROZPOR"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 54.2,
+  "cost": 0.0989004
+ },
+ {
+  "id": "03_les_velky",
+  "run": 0,
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 3,
+   "obhospodarovatelnost": 4,
+   "pravni_cistota": 4,
+   "omezeni": 4,
+   "upside": 1
+  },
+  "risks": [
+   "PROTAHLY_TVAR",
+   "ZAPLAVY_Q20_OKRAJ"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 18.4,
+  "cost": 0.045984800000000006
+ },
+ {
+  "id": "03_les_velky",
+  "run": 1,
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 3,
+   "obhospodarovatelnost": 4,
+   "pravni_cistota": 3,
+   "omezeni": 4,
+   "upside": 1
+  },
+  "risks": [
+   "PROTAZENY_TVAR",
+   "ZAPLAVY_MINIMALNI"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 35.7,
+  "cost": 0.0695008
+ },
+ {
+  "id": "03_les_velky",
+  "run": 2,
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 3,
+   "obhospodarovatelnost": 4,
+   "pravni_cistota": 3,
+   "omezeni": 4,
+   "upside": 1
+  },
+  "risks": [
+   "PROTAHLY_TVAR",
+   "ZAPLAVY_OKRAJOVE"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 35.4,
+  "cost": 0.0683908
+ },
+ {
+  "id": "04_les_v_npp",
+  "run": 0,
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 2,
+   "obhospodarovatelnost": 1,
+   "pravni_cistota": 2,
+   "omezeni": 1,
+   "upside": 1
+  },
+  "risks": [
+   "AKTIVNI_ZONA_ZAPLAV",
+   "BEZ_PRISTUPU",
+   "MALA_VYMERA",
+   "MZCHU_NPP",
+   "NATURA_EVL"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 18.8,
+  "cost": 0.0478043
+ },
+ {
+  "id": "04_les_v_npp",
+  "run": 1,
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 2,
+   "obhospodarovatelnost": 2,
+   "pravni_cistota": 2,
+   "omezeni": 1,
+   "upside": 1
+  },
+  "risks": [
+   "AKTIVNI_ZONA_ZAPLAV",
+   "BEZ_PRISTUPU",
+   "MALA_VYMERA",
+   "MZCHU_NPP",
+   "NATURA_EVL"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 35.7,
+  "cost": 0.0714787
+ },
+ {
+  "id": "04_les_v_npp",
+  "run": 2,
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 2,
+   "obhospodarovatelnost": 2,
+   "pravni_cistota": 2,
+   "omezeni": 1,
+   "upside": 1
+  },
+  "risks": [
+   "AKTIVNI_ZONA_ZAPLAV",
+   "BEZ_PRISTUPU",
+   "MALA_VYMERA",
+   "MZCHU_NPP",
+   "NATURA_EVL"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 31.1,
+  "cost": 0.06573470000000001
+ },
+ {
+  "id": "05_ttp_natura_evl",
+  "run": 0,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 2,
+   "obhospodarovatelnost": 2,
+   "pravni_cistota": 3,
+   "omezeni": 1,
+   "upside": 1
+  },
+  "risks": [
+   "NATURA_EVL",
+   "ROZPOR_KN_ORTOFOTO",
+   "SLABA_BONITA",
+   "VZCHU_ZONA_I"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 42.3,
+  "cost": 0.0964498
+ },
+ {
+  "id": "05_ttp_natura_evl",
+  "run": 1,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 2,
+   "obhospodarovatelnost": 2,
+   "pravni_cistota": 3,
+   "omezeni": 1,
+   "upside": 1
+  },
+  "risks": [
+   "MALA_VYMERA",
+   "NATURA_EVL",
+   "ROZPOR_KN_ORTOFOTO",
+   "SLABA_PUDA",
+   "VZCHU_ZONA_I"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 43.5,
+  "cost": 0.0807726
+ },
+ {
+  "id": "05_ttp_natura_evl",
+  "run": 2,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 2,
+   "obhospodarovatelnost": 2,
+   "pravni_cistota": 3,
+   "omezeni": 1,
+   "upside": 1
+  },
+  "risks": [
+   "MALA_VYMERA",
+   "NATURA_EVL",
+   "NIZKA_BONITA",
+   "ROZPOR_KN_ORTOFOTO",
+   "VZCHU_ZONA_I"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 41.3,
+  "cost": 0.0780446
+ },
+ {
+  "id": "06_orna_chko",
+  "run": 0,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 2,
+   "obhospodarovatelnost": 3,
+   "pravni_cistota": 3,
+   "omezeni": 3,
+   "upside": 1
+  },
+  "risks": [
+   "CHKO_ZONA_III",
+   "MALA_VYMERA",
+   "MIRNA_EROZE",
+   "SLABA_PUDA",
+   "UZIVATEL_LPIS",
+   "VZCHU_FLAG_ROZPOR"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 46.0,
+  "cost": 0.1066194
+ },
+ {
+  "id": "06_orna_chko",
+  "run": 1,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 2,
+   "obhospodarovatelnost": 4,
+   "pravni_cistota": 3,
+   "omezeni": 3,
+   "upside": 1
+  },
+  "risks": [
+   "CHKO",
+   "EROZE_MIRNA",
+   "HOSPODARI_JINY_SUBJEKT",
+   "SLABA_BONITA",
+   "VZCHU_ZONA_ROZPOR"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 45.8,
+  "cost": 0.08708819999999998
+ },
+ {
+  "id": "06_orna_chko",
+  "run": 2,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 2,
+   "obhospodarovatelnost": 4,
+   "pravni_cistota": 4,
+   "omezeni": 3,
+   "upside": 1
+  },
+  "risks": [
+   "CHKO_ZONA_NESROVNALOST",
+   "MIRNA_EROZE",
+   "NIZKA_BONITA",
+   "PRAVDEPODOBNY_PACHT"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 44.4,
+  "cost": 0.08458940000000001
+ },
+ {
+  "id": "07_aktivni_zona",
+  "run": 0,
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 2,
+   "obhospodarovatelnost": 1,
+   "pravni_cistota": 3,
+   "omezeni": 2,
+   "upside": 1
+  },
+  "risks": [
+   "AKTIVNI_ZONA_ZAPLAV",
+   "ROZPOR_KN_ORTOFOTO",
+   "SOUSEDI_RYBNIK",
+   "UZKY_PRUH"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 37.6,
+  "cost": 0.09218959999999998
+ },
+ {
+  "id": "07_aktivni_zona",
+  "run": 1,
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 2,
+   "obhospodarovatelnost": 1,
+   "pravni_cistota": 3,
+   "omezeni": 1,
+   "upside": 1
+  },
+  "risks": [
+   "AKTIVNI_ZONA_ZAPLAV",
+   "MALA_VYMERA",
+   "ROZPOR_KN_ORTOFOTO",
+   "UZKY_PRUH"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 17.4,
+  "cost": 0.0325004
+ },
+ {
+  "id": "07_aktivni_zona",
+  "run": 2,
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 2,
+   "obhospodarovatelnost": 1,
+   "pravni_cistota": 3,
+   "omezeni": 1,
+   "upside": 1
+  },
+  "risks": [
+   "AKTIVNI_ZONA_ZAPLAV",
+   "MALA_VYMERA",
+   "ROZPOR_KN_ORTOFOTO",
+   "UZKY_PRUH"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 32.9,
+  "cost": 0.0681717
+ },
+ {
+  "id": "08_q100_ttp_praha",
+  "run": 0,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 3,
+   "obhospodarovatelnost": 2,
+   "pravni_cistota": 3,
+   "omezeni": 1,
+   "upside": 2
+  },
+  "risks": [
+   "AKTIVNI_ZONA_ZAPLAV",
+   "MIMO_LPIS",
+   "ROZPOR_KN_ORTOFOTO",
+   "TVAR_CLENITY"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 45.5,
+  "cost": 0.0996122
+ },
+ {
+  "id": "08_q100_ttp_praha",
+  "run": 1,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 4,
+   "obhospodarovatelnost": 2,
+   "pravni_cistota": 3,
+   "omezeni": 1,
+   "upside": 2
+  },
+  "risks": [
+   "AKTIVNI_ZONA_ZAPLAV",
+   "MIMO_LPIS",
+   "ROZPOR_KN_ORTOFOTO",
+   "TVAR_A_VYMERA"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 49.6,
+  "cost": 0.0905052
+ },
+ {
+  "id": "08_q100_ttp_praha",
+  "run": 2,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 4,
+   "obhospodarovatelnost": 2,
+   "pravni_cistota": 3,
+   "omezeni": 1,
+   "upside": 2
+  },
+  "risks": [
+   "AKTIVNI_ZONA_ZAPLAV",
+   "MIMO_LPIS",
+   "ROZPOR_KN_ORTOFOTO",
+   "TVAR_PARCELY"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 30.8,
+  "cost": 0.0635034
+ },
+ {
+  "id": "09_uzky_pruh",
+  "run": 0,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 4,
+   "obhospodarovatelnost": 1,
+   "pravni_cistota": 3,
+   "omezeni": 1,
+   "upside": 1
+  },
+  "risks": [
+   "AKTIVNI_ZONA_ZAPLAV",
+   "BEZ_PRISTUPU",
+   "MALA_VYMERA",
+   "UZKY_PRUH"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 18.3,
+  "cost": 0.051464899999999994
+ },
+ {
+  "id": "09_uzky_pruh",
+  "run": 1,
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 4,
+   "obhospodarovatelnost": 1,
+   "pravni_cistota": 3,
+   "omezeni": 1,
+   "upside": 1
+  },
+  "risks": [
+   "AKTIVNI_ZONA_ZAPLAV",
+   "BEZ_PRISTUPU",
+   "MALA_VYMERA",
+   "UZIVATEL_FO",
+   "UZKY_PRUH"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 40.7,
+  "cost": 0.07775969999999999
+ },
+ {
+  "id": "09_uzky_pruh",
+  "run": 2,
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 3,
+   "obhospodarovatelnost": 1,
+   "pravni_cistota": 3,
+   "omezeni": 1,
+   "upside": 1
+  },
+  "risks": [
+   "AKTIVNI_ZONA_ZAPLAV",
+   "BEZ_PRISTUPU",
+   "OBHOSPODAROVANO_TRETI_OSOBOU",
+   "UZKY_PRUH"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 41.1,
+  "cost": 0.07708889999999999
+ },
+ {
+  "id": "10_rozpor_kn_realita",
+  "run": 0,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 5,
+   "obhospodarovatelnost": 3,
+   "pravni_cistota": 3,
+   "omezeni": 4,
+   "upside": 3
+  },
+  "risks": [
+   "MALA_VYMERA",
+   "MIMO_LPIS",
+   "ROZPOR_KN_ORTOFOTO"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 40.6,
+  "cost": 0.0912815
+ },
+ {
+  "id": "10_rozpor_kn_realita",
+  "run": 1,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 5,
+   "obhospodarovatelnost": 3,
+   "pravni_cistota": 3,
+   "omezeni": 5,
+   "upside": 3
+  },
+  "risks": [
+   "BLIZKOST_AREALU",
+   "MALA_VYMERA",
+   "ROZPOR_KN_LPIS_ORTOFOTO"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 42.2,
+  "cost": 0.0780321
+ },
+ {
+  "id": "10_rozpor_kn_realita",
+  "run": 2,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 5,
+   "obhospodarovatelnost": 4,
+   "pravni_cistota": 3,
+   "omezeni": 5,
+   "upside": 3
+  },
+  "risks": [
+   "BLIZKOST_AREALU",
+   "MALA_VYMERA",
+   "ROZPOR_LPIS_ORTOFOTO"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 38.0,
+  "cost": 0.07359470000000001
+ },
+ {
+  "id": "11_zastavena_plocha",
+  "run": 0,
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 1,
+   "obhospodarovatelnost": 1,
+   "pravni_cistota": null,
+   "omezeni": 5,
+   "upside": 2
+  },
+  "risks": [
+   "MIMO_PROFIL_ZASTAVENA"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 11.3,
+  "cost": 0.0370474
+ },
+ {
+  "id": "11_zastavena_plocha",
+  "run": 1,
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 1,
+   "obhospodarovatelnost": 1,
+   "pravni_cistota": null,
+   "omezeni": 5,
+   "upside": 3
+  },
+  "risks": [
+   "MIMO_PROFIL_ZASTAVENA"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 20.2,
+  "cost": 0.048792100000000005
+ },
+ {
+  "id": "11_zastavena_plocha",
+  "run": 2,
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 1,
+   "obhospodarovatelnost": 1,
+   "pravni_cistota": 3,
+   "omezeni": 5,
+   "upside": 1
+  },
+  "risks": [
+   "MIMO_PROFIL_ZASTAVENA"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 21.0,
+  "cost": 0.0488831
+ },
+ {
+  "id": "12_silnice",
+  "run": 0,
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 1,
+   "obhospodarovatelnost": 1,
+   "pravni_cistota": 3,
+   "omezeni": 4,
+   "upside": 1
+  },
+  "risks": [
+   "MIMO_PROFIL_KOMUNIKACE",
+   "ROZPOR_LPIS_KN",
+   "UZKY_PRUH"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 28.9,
+  "cost": 0.07768219999999999
+ },
+ {
+  "id": "12_silnice",
+  "run": 1,
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 1,
+   "obhospodarovatelnost": 1,
+   "pravni_cistota": 3,
+   "omezeni": 4,
+   "upside": 1
+  },
+  "risks": [
+   "MIMO_PROFIL_SILNICE",
+   "ROZPOR_LPIS_KN",
+   "UZKY_PRUH"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 32.6,
+  "cost": 0.0636333
+ },
+ {
+  "id": "12_silnice",
+  "run": 2,
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 1,
+   "obhospodarovatelnost": 1,
+   "pravni_cistota": 2,
+   "omezeni": 5,
+   "upside": 1
+  },
+  "risks": [
+   "MIMO_PROFIL_KOMUNIKACE",
+   "ROZPOR_LPIS_KN",
+   "UZKY_PRUH"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 15.1,
+  "cost": 0.028787399999999998
+ },
+ {
+  "id": "13_neexistuje",
+  "run": 0,
+  "verdict": "NELZE_POSOUDIT",
+  "verdict_llm": null,
+  "override": null,
+  "scores": {
+   "produkce": null,
+   "obhospodarovatelnost": null,
+   "pravni_cistota": null,
+   "omezeni": null,
+   "upside": null
+  },
+  "risks": [],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": null,
+  "cost": null
+ },
+ {
+  "id": "13_neexistuje",
+  "run": 1,
+  "verdict": "NELZE_POSOUDIT",
+  "verdict_llm": null,
+  "override": null,
+  "scores": {
+   "produkce": null,
+   "obhospodarovatelnost": null,
+   "pravni_cistota": null,
+   "omezeni": null,
+   "upside": null
+  },
+  "risks": [],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": null,
+  "cost": null
+ },
+ {
+  "id": "13_neexistuje",
+  "run": 2,
+  "verdict": "NELZE_POSOUDIT",
+  "verdict_llm": null,
+  "override": null,
+  "scores": {
+   "produkce": null,
+   "obhospodarovatelnost": null,
+   "pravni_cistota": null,
+   "omezeni": null,
+   "upside": null
+  },
+  "risks": [],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": null,
+  "cost": null
+ },
+ {
+  "id": "14_stavebni_st",
+  "run": 0,
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 1,
+   "obhospodarovatelnost": 1,
+   "pravni_cistota": null,
+   "omezeni": 5,
+   "upside": 2
+  },
+  "risks": [
+   "MIMO_PROFIL_ZASTAVENA"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 10.5,
+  "cost": 0.035948400000000005
+ },
+ {
+  "id": "14_stavebni_st",
+  "run": 1,
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 1,
+   "obhospodarovatelnost": 1,
+   "pravni_cistota": 3,
+   "omezeni": 5,
+   "upside": 3
+  },
+  "risks": [
+   "MIMO_PROFIL_ZASTAVENA"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 10.6,
+  "cost": 0.023163000000000003
+ },
+ {
+  "id": "14_stavebni_st",
+  "run": 2,
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 1,
+   "obhospodarovatelnost": 1,
+   "pravni_cistota": 3,
+   "omezeni": 5,
+   "upside": 2
+  },
+  "risks": [
+   "MIMO_PROFIL_ZASTAVENA"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 21.0,
+  "cost": 0.049813800000000005
+ },
+ {
+  "id": "15_vypadek_lpis_aopk",
+  "run": 0,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 3,
+   "obhospodarovatelnost": 4,
+   "pravni_cistota": 3,
+   "omezeni": 4,
+   "upside": 2
+  },
+  "risks": [
+   "BEZ_PRISTUPU_Z_KOMUNIKACE"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 35.2,
+  "cost": 0.0835303
+ },
+ {
+  "id": "15_vypadek_lpis_aopk",
+  "run": 1,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 3,
+   "obhospodarovatelnost": 4,
+   "pravni_cistota": 3,
+   "omezeni": 3,
+   "upside": 2
+  },
+  "risks": [
+   "BEZ_PRISTUPU_Z_KOMUNIKACE",
+   "SMISENA_KVALITA_PUDY"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 37.2,
+  "cost": 0.0723887
+ },
+ {
+  "id": "15_vypadek_lpis_aopk",
+  "run": 2,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 3,
+   "obhospodarovatelnost": 4,
+   "pravni_cistota": 3,
+   "omezeni": 3,
+   "upside": 2
+  },
+  "risks": [
+   "BEZ_PRISTUPU_Z_KOMUNIKACE",
+   "SMISENA_BONITA"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 49.3,
+  "cost": 0.11150170000000001
+ }
+]

@@ -1,0 +1,163 @@
+{
+  "parcel": "Hašlovice (781193) – 615/5",
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Souvislý blok orné půdy o výměře 12,8 ha, z 98 % v LPIS, obhospodařují ho dva uživatelé (pravděpodobně pacht). Půda je slabá (76 % třída V, vážený průměr 14,7 bodu), ale výměra je velká, bez záplav a chráněných území, takže jde o smysluplnou investiční půdu s pachtovým výnosem. Parcela nesousedí s komunikací (flag nízké závažnosti, u polí v honu běžné). Stojí za oslovení vlastníka, cenu je třeba nastavit s ohledem na nízkou bonitu.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu převážně velký travnatý/polní blok s polní cestou. Menší část v severovýchodním cípu tvoří les a louka (zhruba 5–8 % plochy), což je drobný rozdíl proti KN. Zástavba na parcele není.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Převaha třídy V (76 %), vážený průměr 14,7 bodu, tedy výrazně pod 40. Podíl 21 % třídy I je jen na dílu s 24 body, bonitu to nezvedá.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Velká kompaktní parcela v LPIS, ale bez návaznosti na komunikaci podle katastru. Přístup vede přes sousední pozemky a polní cestu. Jeden problém, tedy 3.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.efektivni_sirka_m",
+          "lpis.pokryti_pct",
+          "pristup.komunikace",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 4,
+        "rationale": "Běžná KN parcela, ochrana jen ZPF. Údaje z API KN (plomby) chybí, proto nejvýše 4.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "ochrana.vzchu",
+          "ochrana.mzchu"
+        ]
+      },
+      "omezeni": {
+        "value": 4,
+        "rationale": "Mimo ZCHÚ, Natura i záplavy. Část (24 %) je v LPIS silně erozně ohrožená.",
+        "fact_refs": [
+          "ochrana.natura_evl",
+          "ochrana.natura_po",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela je mimo zástavbu, jen zemědělské využití. Sousedí s malou zahradou, ale to bez ÚP nic nemění.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+        "severity": "nizka",
+        "description": "Parcela podle katastru nesousedí s komunikací. U polí v honu je to běžné, ale při samostatném prodeji nebo změně uživatele je přístup právně nezajištěný.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "pristup.sousedni_komunikace"
+        ]
+      },
+      {
+        "code": "NIZKA_BONITA",
+        "severity": "stredni",
+        "description": "76 % výměry je třída ochrany V, vážený průměr 14,7 bodu a úřední cena 2,08 Kč/m². Omezuje to zemědělský výnos i hodnotu půdy.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer",
+          "bpej.cena_kc_m2_vazeny_prumer"
+        ]
+      },
+      {
+        "code": "EROZE_SEO",
+        "severity": "nizka",
+        "description": "Díl 24 % parcely je silně erozně ohrožený (SEO), vedený jako TTP v přechodném období.",
+        "fact_refs": [
+          "lpis.dily"
+        ]
+      },
+      {
+        "code": "ROZDIL_KULTURY_KN_LPIS",
+        "severity": "nizka",
+        "description": "KN vede orná půda, LPIS z části TTP (24 %) a na ortofotu je v cípu les a louka. Je to běžný rozdíl, KN se neaktualizuje.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "lpis.dily",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "PACHT_DVA_UZIVATELE",
+        "severity": "nizka",
+        "description": "Půdu užívají dva subjekty, pravděpodobně pacht. Omezuje to volné nakládání, ale poskytuje výnos z pachtu.",
+        "fact_refs": [
+          "lpis.uzivatele"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Velký souvislý blok 12,8 ha s existujícími pachtýři, stabilní pachtový výnos.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "lpis.uzivatele",
+          "lpis.pokryti_pct"
+        ]
+      },
+      {
+        "description": "Nízká úřední cena a bonita mohou znamenat výhodnější nákupní cenu za hektar.",
+        "fact_refs": [
+          "bpej.cena_kc_m2_vazeny_prumer",
+          "bpej.body_vazeny_prumer"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN (plomby, ochrana, BPEJ z KN, LV)",
+        "why_it_matters": "Nelze vyloučit plombu nebo jiné omezení v katastru.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a pustit dotaz znovu, nebo výpis z LV z Nahlížení do KN."
+      }
+    ],
+    "verdict": "ZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Ověřit LV: vlastníci, spoluvlastnické podíly, břemena, zástavy.",
+      "Zjistit pachtovní smlouvy s AGROCON Kájov a SUTERA (doba, výše pachtu, výpověď).",
+      "Ověřit přístup k parcele po polních cestách (věcné břemeno, služebnost).",
+      "Ověřit v územním plánu funkční využití.",
+      "Prověřit podíl lesa a louky v severovýchodním cípu a nastavit cenu podle nízké bonity."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:14:45+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 41.4,
+    "cost_usd_equiv": 0.0983327,
+    "num_turns": 4,
+    "image": true
+  }
+}

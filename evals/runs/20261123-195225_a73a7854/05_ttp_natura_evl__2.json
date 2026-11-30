@@ -1,0 +1,176 @@
+{
+  "parcel": "Suhrovice (667064) – 190/1",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "VZCHU_ZONA_I",
+      "severity": "vysoka",
+      "message": "I. zóna VZCHÚ: CHKO Český ráj – zóna I.",
+      "fact_refs": [
+        "ochrana.vzchu_zona"
+      ],
+      "verdict_cap": "PROVERIT"
+    }
+  ],
+  "assessment": {
+    "summary": "Parcela 190/1 (0,88 ha) je v katastru trvalý travní porost, ale na ortofotu je zarostlá křovinami a náletovými dřevinami v lesním údolí a v LPIS není. Leží z 98,8 % v I. zóně CHKO Český ráj a celá v EVL Drhleny, má třídu ochrany V a 19 bodů. Zemědělsky se nevyužívá a omezení jsou velmi přísná, proto jen PROVERIT (strop dle tvrdého flagu) s nízkou prioritou.",
+    "parcel_category": "trvaly_travni_porost",
+    "actual_use_observed": "Na ortofotu je souvislý zarostlý porost keřů a náletových dřevin v zalesněném údolí, uprostřed patrně vlhčí pás. Neodpovídá obhospodařovanému TTP. V LPIS parcela není.",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Třída ochrany V, 19 bodů, úřední cena 1,62 Kč/m². Porost je na snímku zarostlý nálety.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "bpej.cena_kc_m2_vazeny_prumer",
+          "ortofoto"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 2,
+        "rationale": "Tvar je kompaktní a parcela sousedí s komunikací, ale má jen 0,88 ha, není v LPIS a je zarostlá. Obnova TTP by byla v I. zóně CHKO těžko schůdná.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "pristup.komunikace",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Bez plomby nelze potvrdit, protože API KN chybí. Druh pozemku se liší od skutečnosti a ochrana je silná (CHKO I. zóna, EVL).",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "ochrana.vzchu_zona",
+          "ochrana.natura_evl"
+        ]
+      },
+      "omezeni": {
+        "value": 1,
+        "rationale": "98,8 % parcely leží v I. zóně CHKO Český ráj a celá v EVL Drhleny. Záplavy ji neohrožují.",
+        "fact_refs": [
+          "ochrana.vzchu_zona",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela je v lesním komplexu mimo zástavbu a v I. zóně CHKO. Jiné využití než zemědělské nebo lesní je nepravděpodobné.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ochrana.vzchu_zona"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "CHKO_ZONA_I",
+        "severity": "vysoka",
+        "description": "98,8 % výměry leží v I. zóně CHKO Český ráj, kde platí nejpřísnější režim. Hospodaření, obnova travního porostu, zalesnění i stavby jsou omezené a podléhají souhlasu orgánu ochrany přírody.",
+        "fact_refs": [
+          "ochrana.vzchu_zona",
+          "ochrana.vzchu"
+        ]
+      },
+      {
+        "code": "NATURA_EVL",
+        "severity": "stredni",
+        "description": "Celá parcela je v EVL Drhleny. Zásahy do porostu mohou vyžadovat posouzení vlivu na lokalitu.",
+        "fact_refs": [
+          "ochrana.natura_evl"
+        ]
+      },
+      {
+        "code": "ROZPOR_KN_ORTOFOTO",
+        "severity": "stredni",
+        "description": "V katastru je TTP, ale na ortofotu je zarostlý porost dřevin a parcela není v LPIS. Skutečný stav neodpovídá druhu pozemku a může jít o samovolně zalesněnou plochu.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "lpis.pokryti_pct",
+          "lpis.dily",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "NIZKA_BONITA",
+        "severity": "stredni",
+        "description": "Třída ochrany V, 19 bodů. Zemědělský výnos je minimální.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer"
+        ]
+      },
+      {
+        "code": "MALA_VYMERA",
+        "severity": "nizka",
+        "description": "Výměra 0,88 ha je pod hranicí smysluplného samostatného hospodaření.",
+        "fact_refs": [
+          "mapa.vymera_m2"
+        ]
+      },
+      {
+        "code": "CHYBI_API_KN",
+        "severity": "nizka",
+        "description": "Údaje z API KN (ochrana ZPF/PUPFL, plomby, LV) nejsou k dispozici.",
+        "fact_refs": [
+          "mapa.existuje"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Parcela sousedí s ostatní komunikací (společná hranice 90,6 m), takže je přístupná, pokud je komunikace průjezdná. Může dávat smysl jako doplněk většího celku v okolí.",
+        "fact_refs": [
+          "pristup.sousedni_komunikace"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Vlastník, spoluvlastnické podíly, zástavy a věcná břemena (LV)",
+        "why_it_matters": "Bez nich nelze posoudit, zda lze parcelu koupit a zda je volná.",
+        "how_to_obtain": "Výpis z katastru nemovitostí (LV) přes Nahlížení do KN nebo API KN s klíčem."
+      },
+      {
+        "what": "Plomby a ochrana z KN (způsob ochrany, ZPF/PUPFL)",
+        "why_it_matters": "Neověřená evidence a skutečný stav (nálet) mohou ovlivnit možnost změny druhu pozemku.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a zopakovat dotaz, nebo ověřit v Nahlížení do KN."
+      },
+      {
+        "what": "Podmínky ochrany (plán péče CHKO, zonace, předmět ochrany EVL)",
+        "why_it_matters": "Určují, zda lze pozemek jakkoli užívat nebo obnovovat.",
+        "how_to_obtain": "Dotaz na správu CHKO Český ráj a plán péče o EVL Drhleny (AOPK)."
+      },
+      {
+        "what": "Územní plán a případné pachtovní smlouvy",
+        "why_it_matters": "Ověření, že nejsou jiná omezení nebo nájemce.",
+        "how_to_obtain": "Web obce Suhrovice / stavební úřad; dotaz u vlastníka."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Doplnit CUZK_API_KEY a ověřit plomby, ochranu a LV, případně Nahlížení do KN.",
+      "Obrátit se na správu CHKO Český ráj: co je v I. zóně na parcele povoleno a jaký je plán péče.",
+      "Ověřit v terénu nebo na aktuálním snímku, zda jde o nálet nebo les, a zda je druh pozemku TTP správně.",
+      "Rozhodnout, jestli má smysl řešit parcelu o 0,88 ha s třídou V a přísným režimem. Doporučuji nízkou prioritu, pokud nejde o součást většího balíku.",
+      "Při dalším zájmu zjistit vlastníka a případný pacht."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T18:54:02+00:00",
+    "prompt_version": "a73a7854",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 47.0,
+    "cost_usd_equiv": 0.0873604,
+    "num_turns": 4,
+    "image": true
+  }
+}

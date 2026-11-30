@@ -1,0 +1,182 @@
+{
+  "parcel": "Rovné (742210) – 283",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "VZCHU_ZONA_I",
+      "severity": "vysoka",
+      "message": "I. zóna VZCHÚ: CHKO Žďárské vrchy – zóna III.",
+      "fact_refs": [
+        "ochrana.vzchu_zona"
+      ],
+      "verdict_cap": "PROVERIT"
+    }
+  ],
+  "assessment": {
+    "summary": "Orná půda 1,74 ha uprostřed většího lánu, celá v CHKO Žďárské vrchy (zóna III). Obhospodařuje ji AGRO Rozsochy, a.s., takže je pravděpodobně propachtovaná. Půda je slabá (vážený průměr cca 22 bodů, třída III a IV). Tvar a přístup jsou dobré. Verdikt PROVERIT: tvrdý flag ho omezuje a chybí údaje o pachtu, vlastnictví a režimu CHKO.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu je souvislý lán orné půdy se stopami po orbě a technologickými jízdami. Parcela leží uprostřed lánu a v terénu není oddělená. Zástavba ani les tu nejsou, což odpovídá KN i LPIS (standardní orná půda).",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Vážený průměr je jen cca 22 bodů (65 % třída III, 35 % třída IV). Body jsou hluboko pod 40, proto 2.",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 4,
+        "rationale": "Parcela je kompaktní, široká cca 66 m, sousedí s komunikací a je celá v LPIS. Výměra 1,74 ha je těsně pod 2 ha. Na ortofotu je součástí většího lánu, který obdělává jeden uživatel.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.efektivni_sirka_m",
+          "tvar.uzky_pruh",
+          "pristup.komunikace",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Jde o běžnou KN parcelu. Plomby a ochrana z API KN ale nejsou k dispozici. Navíc je tu CHKO a pravděpodobný pacht.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "ochrana.vzchu_zona",
+          "lpis.uzivatele"
+        ]
+      },
+      "omezeni": {
+        "value": 3,
+        "rationale": "Celá parcela leží v CHKO, zóna III. Je mimo Natura 2000, MZCHÚ i záplavy a eroze je jen mírná.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.vzchu_zona",
+          "ochrana.natura_evl",
+          "ochrana.natura_po",
+          "ochrana.mzchu",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela leží uprostřed polí, daleko od zástavby, a je v CHKO. Využití je jen zemědělské.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ochrana.vzchu",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "CHKO_ZONA_III",
+        "severity": "stredni",
+        "description": "Celá parcela je v CHKO Žďárské vrchy, zóna III. Tvrdý flag ji vede jako VZCHÚ a omezuje verdikt na PROVERIT. Zóna III je zpravidla mírnější režim a běžné hospodaření na orné půdě umožňuje, ale případné další omezení (stavby, změna kultury) je třeba ověřit.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.vzchu_zona"
+        ]
+      },
+      {
+        "code": "PACHT_UZIVATEL",
+        "severity": "stredni",
+        "description": "Půdu obhospodařuje AGRO Rozsochy, a.s. Vlastníkem je nejspíš někdo jiný, takže je pravděpodobně propachtovaná. Pacht dává výnos, ale omezuje volné nakládání a podmínky smlouvy nejsou známé.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "lpis.pokryti_pct"
+        ]
+      },
+      {
+        "code": "NIZKA_BONITA",
+        "severity": "stredni",
+        "description": "Půda je slabá, cca 22 bodů, třída III a IV, úřední cena cca 2,63 Kč/m². Půda tak bude mít omezený výnos i nižší hodnotu.",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.cena_kc_m2_vazeny_prumer",
+          "bpej.tridy_ochrany_pct"
+        ]
+      },
+      {
+        "code": "CHYBI_API_KN",
+        "severity": "nizka",
+        "description": "API KN nebylo dotázáno, takže chybí plomby, ochrana z KN a informace z LV. Nelze vyloučit řízení, které by dispozici omezilo.",
+        "fact_refs": [
+          "mapa.druh_pozemku"
+        ]
+      },
+      {
+        "code": "MALA_VYMERA",
+        "severity": "nizka",
+        "description": "Výměra 1,74 ha je těsně pod 2 ha. Parcela v terénu nemá hranici a zapadá do lánu, takže se hodí hlavně pro pronájem stávajícímu uživateli.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "ortofoto"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Pacht stávajícímu zemědělci (AGRO Rozsochy) dává stabilní příjem bez nutnosti hospodařit. Parcela je součástí většího lánu, o který má uživatel zájem.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "lpis.dily"
+        ]
+      },
+      {
+        "description": "Parcelu lze případně prodat nebo spojit se sousedními pozemky ve stejném lánu a vytvořit větší celek. Kompaktní tvar a přístup z komunikace to usnadňují.",
+        "fact_refs": [
+          "tvar.kompaktnost",
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Vlastník, spoluvlastnické podíly, věcná břemena a zástavy (LV)",
+        "why_it_matters": "Bez nich nelze říct, kdo a za jakých podmínek může prodat, a jestli je parcela zatížená.",
+        "how_to_obtain": "Výpis z LV na nahlížení do KN, nebo doplnit CUZK_API_KEY."
+      },
+      {
+        "what": "Pachtovní smlouva s AGRO Rozsochy, a.s. (doba, výpovědní lhůta, výše pachtovného)",
+        "why_it_matters": "Určuje výnos a to, jak rychle se dá s půdou volně nakládat. Také předkupní práva.",
+        "how_to_obtain": "Zeptat se vlastníka a případně pachtýře."
+      },
+      {
+        "what": "Plomby a řízení v KN (API KN nebylo dotázáno)",
+        "why_it_matters": "Probíhající zápis nebo řízení by mohlo zablokovat převod.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a opakovat dotaz, nebo nahlédnout do KN."
+      },
+      {
+        "what": "Podmínky zóny III CHKO Žďárské vrchy a územní plán obce Rovné",
+        "why_it_matters": "Určuje, co je na pozemku dovoleno mimo běžné zemědělství, a případný další potenciál.",
+        "how_to_obtain": "Dotaz na správu CHKO Žďárské vrchy a na stavební úřad nebo web obce."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Získat výpis z LV (vlastník, podíly, břemena, zástavy) a prověřit plomby v KN.",
+      "Zjistit u vlastníka podmínky pachtu s AGRO Rozsochy a. s., zejména dobu a pachtovné.",
+      "Zeptat se správy CHKO Žďárské vrchy na omezení v zóně III pro tento pozemek.",
+      "Posoudit, jestli slabá půda (cca 22 bodů) a výměra 1,74 ha odpovídají cenovým představám, a to vůči aktuálním tržním cenám v okolí.",
+      "Pokud vše vyjde, oslovit vlastníka s nabídkou výkupu."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T18:54:30+00:00",
+    "prompt_version": "a73a7854",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 48.1,
+    "cost_usd_equiv": 0.08883640000000001,
+    "num_turns": 4,
+    "image": true
+  }
+}

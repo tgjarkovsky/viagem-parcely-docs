@@ -1,0 +1,157 @@
+{
+  "parcel": "Břežany II (614955) – 1500",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Orná půda 0,9 ha, kompaktní tvar, přímo u silnice, bonita I. třídy ochrany (87 bodů). Mimo LPIS a na ortofotu nevypadá obdělávaně (ladem/ruderál) vedle zemědělského areálu na kraji obce. Půda je kvalitní, proto PROVERIT: je třeba ověřit skutečné využití, právní stav a to, zda se nejedná o součást areálu nebo o pozemek vyňatý ze ZPF.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu je parcela porostlá řídkou, suchou ruderální vegetací nebo je ladem. Nejsou patrné brázdy ani plodina, na rozdíl od okolních polí. Přiléhá k zemědělskému areálu (dlouhé budovy) a zástavbě obce na severovýchodě. Na parcele samotné není vidět budova. Jihovýchodní okraj lemuje pás stromů a křovin u silnice.",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 5,
+        "rationale": "Třída ochrany I a 87 bodů, tedy špičková bonita. Skutečné využití je ale nejisté, protože parcela není obdělávaná.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Tvar je kompaktní, šířka 73 m a přístup z komunikace je dobrý. Výměra je ale jen 0,9 ha (pod 2 ha) a parcela není v LPIS.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "tvar.efektivni_sirka_m",
+          "pristup.komunikace",
+          "lpis.pokryti_pct"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "V registrech není ochrana ani plomba, ale API KN chybí, takže plomby, ochrana a způsob využití nejsou ověřené. Navíc je zde rozpor mezi KN (orná půda) a realitou (neobdělávaná plocha u areálu).",
+        "fact_refs": [
+          "mapa.zpusob_vyuziti",
+          "mapa.budova",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Parcela je mimo ZCHÚ, Natura 2000 i záplavová území.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 3,
+        "rationale": "Parcela leží na hraně obce u zemědělského areálu a zástavby, ale územní plán není k dispozici.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MIMO_LPIS_NEOBDELAVANO",
+        "severity": "stredni",
+        "description": "Parcela není v LPIS (0 % pokrytí) a nikdo ji nehlásí. Na ortofotu nevypadá obdělávaně. To může znamenat ladem ležící pozemek, ruderalizaci nebo jiné využití. Chybí výnos z pachtu a plocha může být zarostlá nebo nevyhovující pro dotace.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.uzivatele",
+          "lpis.dily",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "ROZPOR_KN_REALITA",
+        "severity": "stredni",
+        "description": "KN vede ornou půdu, ale na ortofotu je plocha jiná než okolní obdělávaná pole, sousedí se zemědělským areálem a je možné, že ji někdo fakticky využívá jako součást areálu (manipulační či skladovací plocha, výběh). Využití nelze ověřit.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "CHYBI_API_KN",
+        "severity": "stredni",
+        "description": "Bez API KN nejsou známé plomby, ochrana a způsob využití z KN. Nelze vyloučit řízení probíhající na parcele.",
+        "fact_refs": [
+          "mapa.zpusob_vyuziti"
+        ]
+      },
+      {
+        "code": "MALA_VYMERA",
+        "severity": "nizka",
+        "description": "Výměra 0,9 ha je pro samostatné obhospodařování malá.",
+        "fact_refs": [
+          "mapa.vymera_m2"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Půda I. třídy ochrany s 87 body je špičkové bonity a po zprovoznění je dobře obdělavatelná. Přístup je ze dvou komunikací.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "pristup.komunikace"
+        ]
+      },
+      {
+        "description": "Sousedství zemědělského areálu a obce může být zajímavé pro vlastníka areálu jako zájemce o odkup nebo pacht. Případný potenciál nad zemědělské využití je nutné ověřit v územním plánu. Pozemek I. třídy ochrany se ale vyjímá ze ZPF jen výjimečně.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "bpej.nejvyssi_trida",
+          "ortofoto"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Vlastník, podíly, zástavy, věcná břemena a plomby z LV",
+        "why_it_matters": "Určuje, zda lze parcelu vykoupit a zda není zatížena. Vlastník může být zároveň provozovatelem sousedního areálu.",
+        "how_to_obtain": "Výpis z LV přes API KN (doplnit CUZK_API_KEY) nebo z Nahlížení do KN."
+      },
+      {
+        "what": "Skutečné využití a případná smlouva o užívání (pacht, výpůjčka)",
+        "why_it_matters": "Parcela není v LPIS a vypadá neobdělávaně. Může ji užívat někdo mimo evidenci nebo sousední areál.",
+        "how_to_obtain": "Místní šetření, dotaz u vlastníka a kontrola aktuálního ortofota či historických snímků."
+      },
+      {
+        "what": "Územní plán obce Břežany II",
+        "why_it_matters": "Parcela leží na hraně zástavby a plán může určit, zda je plocha určena k zástavbě, nebo zůstane zemědělská.",
+        "how_to_obtain": "Úřad obce, stavební úřad nebo web obce (geoportál ÚP)."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Doplnit CUZK_API_KEY a stáhnout LV (vlastník, podíly, plomby, zástavy, břemena).",
+      "Zjistit, kdo plochu skutečně užívá a proč není v LPIS (terénní ohledání nebo dotaz u vlastníka).",
+      "Ověřit, zda sousední areál na parcelu fakticky nezasahuje (sklad, výběh, zpevněná plocha).",
+      "Prověřit územní plán obce a stav pozemku ve vztahu ke ZPF.",
+      "Pokud bude čistý právní stav a využití, oslovit vlastníka."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T18:56:04+00:00",
+    "prompt_version": "a73a7854",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 23.6,
+    "cost_usd_equiv": 0.0541991,
+    "num_turns": 3,
+    "image": true
+  }
+}

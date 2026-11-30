@@ -1,0 +1,176 @@
+{
+  "parcel": "Rovné (742210) – 283",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "VZCHU_ZONA_I",
+      "severity": "vysoka",
+      "message": "I. zóna VZCHÚ: CHKO Žďárské vrchy – zóna III.",
+      "fact_refs": [
+        "ochrana.vzchu_zona"
+      ],
+      "verdict_cap": "PROVERIT"
+    }
+  ],
+  "assessment": {
+    "summary": "Orná půda 1,74 ha v CHKO Žďárské vrchy (zóna III), celá v LPIS, obdělává ji AGRO Rozsochy (pravděpodobně pacht). Půda je slabá (třída III a IV, ~22 bodů). Tvrdý flag mluví o „I. zóně“, ale data uvádějí zónu III, tedy nejmírnější. Flag je pravděpodobně chybný, ale strop PROVERIT je závazný. Před oslovením vlastníka stačí potvrdit zónu CHKO a že se na parcelu nevztahují zvláštní omezení.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Ortofoto ukazuje obdělávanou ornou půdu (strniště) uvnitř velkého lánu, bez zástavby a bez dřevin. Odpovídá KN i LPIS (standardní orná půda, 100 % v LPIS). Parcela je souvislá, nepravidelný tvar s výběžkem.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Vážený průměr jen ~22 bodů (BPEJ 8.50.11 třída III, 8.34.41 třída IV). Podle rubriky body pod 40 dávají 2.",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Parcela je kompaktní, široká 66 m, sousedí s komunikací a je celá v LPIS. Problémem je výměra 1,74 ha, tedy pod 2 ha.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.efektivni_sirka_m",
+          "tvar.uzky_pruh",
+          "pristup.komunikace",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Jde o běžnou KN parcelu, ale API KN není k dispozici, takže plomby a ochrana z KN nejsou ověřené. Navíc je v CHKO.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.druh_pozemku",
+          "ochrana.vzchu"
+        ]
+      },
+      "omezeni": {
+        "value": 3,
+        "rationale": "Parcela je celá v CHKO, zóna III (podle dat nejmírnější zóna). Natura ani záplavy se jí netýkají a eroze je jen mírná.",
+        "fact_refs": [
+          "ochrana.vzchu_zona",
+          "ochrana.natura_evl",
+          "ochrana.natura_po",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela leží v poli mimo zástavbu, uvnitř CHKO. Nic nenaznačuje potenciál nad rámec zemědělského využití.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ochrana.vzchu",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "VZCHU_FLAG_ROZPOR",
+        "severity": "vysoka",
+        "description": "Tvrdý flag hlásí „I. zónu VZCHÚ“, ale zdrojová data uvádějí CHKO Žďárské vrchy zónu III. Zjevný rozpor mezi flagem a daty. Flag je závazný a omezuje verdikt na PROVERIT, dokud se zóna neověří.",
+        "fact_refs": [
+          "ochrana.vzchu_zona",
+          "ochrana.vzchu"
+        ]
+      },
+      {
+        "code": "CHKO_ZONA_III",
+        "severity": "nizka",
+        "description": "Parcela je celá v CHKO, zóna III. Hospodaření a změny využití podléhají režimu CHKO, v zóně III je ale režim nejmírnější.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.vzchu_zona"
+        ]
+      },
+      {
+        "code": "SLABA_PUDA",
+        "severity": "stredni",
+        "description": "Půda je málo výnosná (~22 bodů, třída III a IV), což omezuje výnos z pachtu i hodnotu.",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct"
+        ]
+      },
+      {
+        "code": "MALA_VYMERA",
+        "severity": "nizka",
+        "description": "Výměra 1,74 ha je pod 2 ha. Parcela je ale součástí většího půdního bloku, který obdělává jeden uživatel.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "lpis.dily"
+        ]
+      },
+      {
+        "code": "UZIVATEL_LPIS",
+        "severity": "nizka",
+        "description": "Půdu obhospodařuje AGRO Rozsochy, a.s. Pravděpodobně jde o pacht, který omezuje volné nakládání a zároveň dává výnos z pachtu.",
+        "fact_refs": [
+          "lpis.uzivatele"
+        ]
+      },
+      {
+        "code": "MIRNA_EROZE",
+        "severity": "nizka",
+        "description": "Díly půdních bloků jsou mírně erozně ohrožené.",
+        "fact_refs": [
+          "lpis.dily"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Stabilní výnos z pachtu, protože půdu už obhospodařuje zemědělský podnik a parcela je celá v LPIS. Dá se doplnit i jako součást většího lánu.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "lpis.pokryti_pct"
+        ]
+      },
+      {
+        "description": "Parcela sousedí s ostatní komunikací (společná hranice 114 m) a má kompaktní tvar o šířce 66 m.",
+        "fact_refs": [
+          "pristup.sousedni_komunikace",
+          "tvar.efektivni_sirka_m"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN: plomby, ochrana, BPEJ z KN, LV",
+        "why_it_matters": "Bez nich se nedá vyloučit plomba nebo zvláštní ochrana. Zdroj byl přeskočen.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit dotaz znovu. Případně vyžádat LV z Nahlížení do KN."
+      },
+      {
+        "what": "Skutečná zóna CHKO a konkrétní podmínky ochrany",
+        "why_it_matters": "Flag říká zónu I, data zónu III. Zóna I by hospodaření výrazně omezila.",
+        "how_to_obtain": "Ověřit ve vrstvě zonace CHKO u AOPK nebo na správě CHKO Žďárské vrchy."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Ověřit zonaci CHKO u AOPK nebo správy CHKO Žďárské vrchy a vyjasnit rozpor mezi flagem (zóna I) a daty (zóna III).",
+      "Pokud je zóna III, oslovit vlastníka. Půda je v profilu, i když je slabší.",
+      "Doplnit CUZK_API_KEY a zkontrolovat plomby a ochranu v KN.",
+      "Po oslovení ověřit LV, břemena, pachtovní smlouvu s AGRO Rozsochy a územní plán.",
+      "Zjistit, jestli jsou v okolí k dispozici sousední parcely ve stejném lánu, aby vznikl větší celek."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:00:56+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 46.0,
+    "cost_usd_equiv": 0.1066194,
+    "num_turns": 4,
+    "image": true
+  }
+}

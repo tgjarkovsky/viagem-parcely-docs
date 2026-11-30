@@ -1,0 +1,312 @@
+{
+  "query": {
+    "ku_input": "690023",
+    "parcel_input": "388",
+    "ku_code": 690023,
+    "ku_name": "Malá Bělá",
+    "parcel_label": "388"
+  },
+  "generated_at": "2026-11-23T18:48:10+00:00",
+  "sources": [
+    {
+      "source": "cuzk_wfs",
+      "name": "ČÚZK INSPIRE CPX WFS (geometrie, druh pozemku, sousedé)",
+      "status": "ok",
+      "fetched_at": "2026-11-23T18:48:11+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "api_kn",
+      "name": "ČÚZK REST API KN (ochrana, BPEJ, plomby, LV)",
+      "status": "skipped",
+      "fetched_at": "2026-11-23T18:48:11+00:00",
+      "detail": "Chybí CUZK_API_KEY – ochrana, BPEJ z KN a plomby nejsou k dispozici.",
+      "url": null
+    },
+    {
+      "source": "bpej",
+      "name": "VÚMOP eKatalog BPEJ (třída ochrany, cena, body)",
+      "status": "ok",
+      "fetched_at": "2026-11-23T18:48:11+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "lpis",
+      "name": "eAGRI LPIS (kultura, uživatel, eroze)",
+      "status": "ok",
+      "fetched_at": "2026-11-23T18:48:11+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "aopk",
+      "name": "AOPK (ZCHÚ, Natura 2000)",
+      "status": "ok",
+      "fetched_at": "2026-11-23T18:48:11+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "vuv",
+      "name": "VÚV TGM (záplavová území)",
+      "status": "ok",
+      "fetched_at": "2026-11-23T18:48:11+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "geometrie",
+      "name": "Výpočet z geometrie (tvar, přístup)",
+      "status": "ok",
+      "fetched_at": "2026-11-23T18:48:11+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "ortofoto",
+      "name": "ČÚZK ortofoto",
+      "status": "ok",
+      "fetched_at": "2026-11-23T18:48:11+00:00",
+      "detail": "/Users/tomasguthjarkovsky/ClaudeProjekty/viagem-parcely/evals/cases/03_les_velky/ortofoto.png",
+      "url": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "mapa.existuje",
+      "label": "Parcela nalezena v katastrální mapě",
+      "value": true,
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "mapa.vymera_m2",
+      "label": "Výměra (m²)",
+      "value": 606694.0,
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "mapa.druh_pozemku",
+      "label": "Druh pozemku",
+      "value": "Lesní pozemek",
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "mapa.zpusob_vyuziti",
+      "label": "Způsob využití",
+      "value": "neuveden",
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "mapa.budova",
+      "label": "Na parcele je budova",
+      "value": false,
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "bpej.kody",
+      "label": "BPEJ",
+      "value": "neuplatňuje se (druh pozemku: Lesní pozemek)",
+      "source": "bpej",
+      "note": null
+    },
+    {
+      "id": "lpis.pokryti_pct",
+      "label": "Podíl parcely evidovaný v LPIS (obhospodařovaný)",
+      "value": 0,
+      "source": "lpis",
+      "note": null
+    },
+    {
+      "id": "lpis.uzivatele",
+      "label": "Uživatelé dílů půdních bloků (typ / název PO)",
+      "value": "žádný",
+      "source": "lpis",
+      "note": "Uživatel v LPIS ≠ vlastník. Pokud vlastník nehospodaří sám, jde typicky o pacht."
+    },
+    {
+      "id": "lpis.dily",
+      "label": "Díly půdních bloků zasahující parcelu",
+      "value": "žádné",
+      "source": "lpis",
+      "note": null
+    },
+    {
+      "id": "ochrana.vzchu",
+      "label": "Velkoplošné ZCHÚ (NP, CHKO)",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "ochrana.vzchu_zona",
+      "label": "Zóna VZCHÚ",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "ochrana.mzchu",
+      "label": "Maloplošné ZCHÚ (NPR, PR, NPP, PP)",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "ochrana.mzchu_op",
+      "label": "Ochranné pásmo MZCHÚ",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "ochrana.natura_po",
+      "label": "Natura 2000 – ptačí oblast",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "ochrana.natura_evl",
+      "label": "Natura 2000 – evropsky významná lokalita",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "zaplavy.nejhorsi",
+      "label": "Nejrizikovější zasažené záplavové pásmo",
+      "value": "Záplavové území Q20",
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "zaplavy.aktivni_zona_pct",
+      "label": "Aktivní zóna záplavového území – podíl parcely (%)",
+      "value": 0,
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "zaplavy.q5_pct",
+      "label": "Záplavové území Q5 – podíl parcely (%)",
+      "value": 0.0,
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "zaplavy.q20_pct",
+      "label": "Záplavové území Q20 – podíl parcely (%)",
+      "value": 0.1,
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "zaplavy.q100_pct",
+      "label": "Záplavové území Q100 – podíl parcely (%)",
+      "value": 0.1,
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "zaplavy.q500_pct",
+      "label": "Záplavové území Q500 – podíl parcely (%)",
+      "value": 0.3,
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "tvar.vymera_geom_m2",
+      "label": "Výměra z geometrie (m²)",
+      "value": 607850,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "tvar.kompaktnost",
+      "label": "Kompaktnost tvaru (1 = kruh, <0.3 = protáhlý/členitý)",
+      "value": 0.2,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "tvar.efektivni_sirka_m",
+      "label": "Efektivní šířka parcely (m)",
+      "value": 225.4,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "tvar.delka_m",
+      "label": "Délka (delší strana opsaného obdélníku, m)",
+      "value": 2696.3,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "tvar.uzky_pruh",
+      "label": "Úzký pruh (efektivní šířka < 20 m)",
+      "value": false,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "tvar.casti",
+      "label": "Počet samostatných částí geometrie",
+      "value": 1,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "pristup.komunikace",
+      "label": "Sousedí s parcelou komunikace (silnice / ostatní komunikace)",
+      "value": true,
+      "source": "cuzk_wfs",
+      "note": "Odvozeno z katastru. Nezaručuje fyzickou sjízdnost ani veřejný přístup (komunikace může být soukromá)."
+    },
+    {
+      "id": "pristup.sousedni_komunikace",
+      "label": "Sousední komunikace",
+      "value": [
+        {
+          "parcela": "441",
+          "vyuziti": "Silnice",
+          "spolecna_hranice_m": 620.4
+        },
+        {
+          "parcela": "437",
+          "vyuziti": "Ostatní komunikace",
+          "spolecna_hranice_m": 1399.1
+        },
+        {
+          "parcela": "438",
+          "vyuziti": "Ostatní komunikace",
+          "spolecna_hranice_m": 793.4
+        }
+      ],
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "okoli.sousede_dle_vyuziti_m",
+      "label": "Délka společné hranice se sousedy dle využití (m)",
+      "value": {
+        "Dráha": 781.8,
+        "Silnice": 620.4,
+        "Ostatní komunikace": 2192.5,
+        "Jiná plocha": 146.2,
+        "Lesní pozemek": 2390.8
+      },
+      "source": "cuzk_wfs",
+      "note": null
+    }
+  ],
+  "geometry_wkt": "POLYGON ((-703404.77 -1002187.08, -703306.94 -1002245.25, -703249.01 -1002275.79, -703171.31 -1002288.6, -703113.04 -1002309.34, -703004.32 -1002378.91, -702892.75 -1002449.2, -702740.7 -1002508.54, -702598.98 -1002563.08, -702567.15 -1002572.22, -702537.89 -1002578.66, -702573.13 -1002562.33, -702582.75 -1002557.92, -702536.31 -1002486.68, -702527.41 -1002492.71, -702585.36 -1002419.5, -702679.7 -1002325.12, -702732.94 -1002262.99, -702766.95 -1002218.02, -702787.95 -1002153.22, -702808.96 -1002047.89, -702810.39 -1001969.89, -702825.17 -1001867.98, -702833.68 -1001823.8, -702861.51 -1001769.27, -702952.33 -1001685.5, -703042.06 -1001603.36, -703064.37 -1001566.77, -703092.24 -1001444.42, -703120.25 -1001321.41, -703140.61 -1001217.98, -703258.59 -1001060.05, -703314.83 -1000955.91, -703369.12 -1000915.07, -703461.11 -1000875.06, -703487.47 -1000868.59, -703509.69 -1000849.08, -703593.14 -1000791.19, -703709.41 -1000708.98, -703779.04 -1000648.7, -703880.11 -1000562.16, -703971.15 -1000483.12, -704021.81 -1000433.64, -704046.14 -1000390.31, -704087.43 -1000322.61, -704063.72 -1000437.61, -703983.38 -1000519.29, -703903.07 -1000600.94, -703794.7 -1000710.24, -703689.46 -1000818.3, -703597.57 -1000910.95, -703507.25 -1001002.02, -703414.25 -1001096.88, -703321.39 -1001191.59, -703274.79 -1001251.14, -703265.11 -1001272.5, -703260.79 -1001284.23, -703251.78 -1001289.83, -703250.82 -1001298.98, -703283.16 -1001492.87, -703308.42 -1001649.61, -703328.12 -1001762.11, -703362.85 -1001958.31, -703394.06 -1002143.08, -703404.77 -1002187.08))",
+  "ortofoto_path": "evals/cases/03_les_velky/ortofoto.png"
+}

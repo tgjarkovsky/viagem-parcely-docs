@@ -1,0 +1,395 @@
+{
+  "query": {
+    "ku_input": "666238",
+    "parcel_input": "5103",
+    "ku_code": 666238,
+    "ku_name": "Klíčov u Mrákova",
+    "parcel_label": "5103"
+  },
+  "generated_at": "2026-11-23T19:06:04+00:00",
+  "sources": [
+    {
+      "source": "cuzk_wfs",
+      "name": "ČÚZK INSPIRE CPX WFS (geometrie, druh pozemku, sousedé)",
+      "status": "ok",
+      "fetched_at": "2026-11-23T19:06:06+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "api_kn",
+      "name": "ČÚZK REST API KN (ochrana, BPEJ, plomby, LV)",
+      "status": "skipped",
+      "fetched_at": "2026-11-23T19:06:06+00:00",
+      "detail": "Chybí CUZK_API_KEY – ochrana, BPEJ z KN a plomby nejsou k dispozici.",
+      "url": null
+    },
+    {
+      "source": "bpej",
+      "name": "VÚMOP eKatalog BPEJ (třída ochrany, cena, body)",
+      "status": "ok",
+      "fetched_at": "2026-11-23T19:06:06+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "lpis",
+      "name": "eAGRI LPIS (kultura, uživatel, eroze)",
+      "status": "ok",
+      "fetched_at": "2026-11-23T19:06:06+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "aopk",
+      "name": "AOPK (ZCHÚ, Natura 2000)",
+      "status": "ok",
+      "fetched_at": "2026-11-23T19:06:06+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "vuv",
+      "name": "VÚV TGM (záplavová území)",
+      "status": "ok",
+      "fetched_at": "2026-11-23T19:06:06+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "geometrie",
+      "name": "Výpočet z geometrie (tvar, přístup)",
+      "status": "ok",
+      "fetched_at": "2026-11-23T19:06:06+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "ortofoto",
+      "name": "ČÚZK ortofoto",
+      "status": "ok",
+      "fetched_at": "2026-11-23T19:06:06+00:00",
+      "detail": "/Users/tomasguthjarkovsky/ClaudeProjekty/viagem-parcely/evals/cases/H5/ortofoto.png",
+      "url": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "mapa.existuje",
+      "label": "Parcela nalezena v katastrální mapě",
+      "value": true,
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "mapa.vymera_m2",
+      "label": "Výměra (m²)",
+      "value": 10601.0,
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "mapa.druh_pozemku",
+      "label": "Druh pozemku",
+      "value": "Ostatní plocha",
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "mapa.zpusob_vyuziti",
+      "label": "Způsob využití",
+      "value": "Ostatní komunikace",
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "mapa.budova",
+      "label": "Na parcele je budova",
+      "value": false,
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "bpej.kody",
+      "label": "BPEJ",
+      "value": "neuplatňuje se (druh pozemku: Ostatní plocha)",
+      "source": "bpej",
+      "note": null
+    },
+    {
+      "id": "lpis.pokryti_pct",
+      "label": "Podíl parcely evidovaný v LPIS (obhospodařovaný)",
+      "value": 58.2,
+      "source": "lpis",
+      "note": null
+    },
+    {
+      "id": "lpis.uzivatele",
+      "label": "Uživatelé dílů půdních bloků (typ / název PO)",
+      "value": [
+        "Zemědělské obchodní družstvo Mrákov"
+      ],
+      "source": "lpis",
+      "note": "Uživatel v LPIS ≠ vlastník. Pokud vlastník nehospodaří sám, jde typicky o pacht."
+    },
+    {
+      "id": "lpis.dily",
+      "label": "Díly půdních bloků zasahující parcelu",
+      "value": [
+        {
+          "dpb": "7401/3 850-1100",
+          "kultura": "standardní orná půda",
+          "uzivatel": "Zemědělské obchodní družstvo Mrákov",
+          "rezim": "Konvenční hospodaření",
+          "eroze": "mírně erozně ohrožená (MEO-VR)",
+          "vymera_dpb_ha": 25.57,
+          "prekryv_pct": 0.4,
+          "platny_od": "2022-04-02"
+        },
+        {
+          "dpb": "7401/6 850-1100",
+          "kultura": "standardní orná půda",
+          "uzivatel": "Zemědělské obchodní družstvo Mrákov",
+          "rezim": "Konvenční hospodaření",
+          "eroze": "mírně erozně ohrožená (MEO-VR)",
+          "vymera_dpb_ha": 27.36,
+          "prekryv_pct": 9.6,
+          "platny_od": "2024-03-01"
+        },
+        {
+          "dpb": "7401/7 850-1100",
+          "kultura": "trvalý travní porost",
+          "uzivatel": "Zemědělské obchodní družstvo Mrákov",
+          "rezim": "Konvenční hospodaření",
+          "eroze": "mírně erozně ohrožená (MEO-VR)",
+          "vymera_dpb_ha": 8.54,
+          "prekryv_pct": 23.5,
+          "platny_od": "2022-04-02"
+        },
+        {
+          "dpb": "7503/4 850-1100",
+          "kultura": "standardní orná půda",
+          "uzivatel": "Zemědělské obchodní družstvo Mrákov",
+          "rezim": "Konvenční hospodaření",
+          "eroze": "mírně erozně ohrožená (MEO-NR)",
+          "vymera_dpb_ha": 4.51,
+          "prekryv_pct": 0.6,
+          "platny_od": "2013-04-13"
+        },
+        {
+          "dpb": "7401/8 850-1100",
+          "kultura": "standardní orná půda",
+          "uzivatel": "Zemědělské obchodní družstvo Mrákov",
+          "rezim": "Konvenční hospodaření",
+          "eroze": "mírně erozně ohrožená (MEO-VR)",
+          "vymera_dpb_ha": 35.9,
+          "prekryv_pct": 4.0,
+          "platny_od": "2022-04-02"
+        },
+        {
+          "dpb": "7401/4 850-1100",
+          "kultura": "trvalý travní porost",
+          "uzivatel": "Zemědělské obchodní družstvo Mrákov",
+          "rezim": "Konvenční hospodaření",
+          "eroze": "silně erozně ohrožená (SEO)",
+          "vymera_dpb_ha": 8.84,
+          "prekryv_pct": 20.1,
+          "platny_od": "2023-04-07"
+        }
+      ],
+      "source": "lpis",
+      "note": null
+    },
+    {
+      "id": "ochrana.vzchu",
+      "label": "Velkoplošné ZCHÚ (NP, CHKO)",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "ochrana.vzchu_zona",
+      "label": "Zóna VZCHÚ",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "ochrana.mzchu",
+      "label": "Maloplošné ZCHÚ (NPR, PR, NPP, PP)",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "ochrana.mzchu_op",
+      "label": "Ochranné pásmo MZCHÚ",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "ochrana.natura_po",
+      "label": "Natura 2000 – ptačí oblast",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "ochrana.natura_evl",
+      "label": "Natura 2000 – evropsky významná lokalita",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "zaplavy.nejhorsi",
+      "label": "Nejrizikovější zasažené záplavové pásmo",
+      "value": "mimo záplavová území",
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "zaplavy.aktivni_zona_pct",
+      "label": "Aktivní zóna záplavového území – podíl parcely (%)",
+      "value": 0,
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "zaplavy.q5_pct",
+      "label": "Záplavové území Q5 – podíl parcely (%)",
+      "value": 0,
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "zaplavy.q20_pct",
+      "label": "Záplavové území Q20 – podíl parcely (%)",
+      "value": 0,
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "zaplavy.q100_pct",
+      "label": "Záplavové území Q100 – podíl parcely (%)",
+      "value": 0,
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "zaplavy.q500_pct",
+      "label": "Záplavové území Q500 – podíl parcely (%)",
+      "value": 0,
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "tvar.vymera_geom_m2",
+      "label": "Výměra z geometrie (m²)",
+      "value": 10601,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "tvar.kompaktnost",
+      "label": "Kompaktnost tvaru (1 = kruh, <0.3 = protáhlý/členitý)",
+      "value": 0.02,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "tvar.efektivni_sirka_m",
+      "label": "Efektivní šířka parcely (m)",
+      "value": 8.4,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "tvar.delka_m",
+      "label": "Délka (delší strana opsaného obdélníku, m)",
+      "value": 1256.1,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "tvar.uzky_pruh",
+      "label": "Úzký pruh (efektivní šířka < 20 m)",
+      "value": null,
+      "source": "geometrie",
+      "note": "Hodnotí se jen u zemědělských a lesních pozemků."
+    },
+    {
+      "id": "tvar.casti",
+      "label": "Počet samostatných částí geometrie",
+      "value": 1,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "pristup.komunikace",
+      "label": "Sousedí s parcelou komunikace (silnice / ostatní komunikace)",
+      "value": true,
+      "source": "cuzk_wfs",
+      "note": "Odvozeno z katastru. Nezaručuje fyzickou sjízdnost ani veřejný přístup (komunikace může být soukromá)."
+    },
+    {
+      "id": "pristup.sousedni_komunikace",
+      "label": "Sousední komunikace",
+      "value": [
+        {
+          "parcela": "4791",
+          "vyuziti": "Silnice",
+          "spolecna_hranice_m": 38.8
+        },
+        {
+          "parcela": "4787",
+          "vyuziti": "Ostatní komunikace",
+          "spolecna_hranice_m": 11.7
+        },
+        {
+          "parcela": "4861",
+          "vyuziti": "Ostatní komunikace",
+          "spolecna_hranice_m": 13.7
+        },
+        {
+          "parcela": "5063",
+          "vyuziti": "Ostatní komunikace",
+          "spolecna_hranice_m": 15.4
+        },
+        {
+          "parcela": "5110",
+          "vyuziti": "Ostatní komunikace",
+          "spolecna_hranice_m": 11.0
+        },
+        {
+          "parcela": "5121",
+          "vyuziti": "Ostatní komunikace",
+          "spolecna_hranice_m": 4.0
+        },
+        {
+          "parcela": "5325",
+          "vyuziti": "Ostatní komunikace",
+          "spolecna_hranice_m": 8.5
+        }
+      ],
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "okoli.sousede_dle_vyuziti_m",
+      "label": "Délka společné hranice se sousedy dle využití (m)",
+      "value": {
+        "Silnice": 38.8,
+        "Ostatní komunikace": 64.3,
+        "Neplodná půda": 483.0,
+        "Trvalý travní porost": 809.5,
+        "Orná půda": 1401.2
+      },
+      "source": "cuzk_wfs",
+      "note": null
+    }
+  ],
+  "geometry_wkt": "POLYGON ((-857335.15 -1105357.85, -857335.1 -1105355.2, -857338.28 -1105344.62, -857340.16 -1105338.38, -857342.64 -1105333.3, -857344.36 -1105329.77, -857349.5 -1105321.22, -857366.67 -1105301.97, -857379.37 -1105290.46, -857397.18 -1105276.11, -857406.25 -1105269.03, -857417.6 -1105259.21, -857421.42 -1105255.58, -857430.09 -1105247.35, -857449.14 -1105227.43, -857461.29 -1105211.84, -857468.27 -1105202.55, -857474.14 -1105194.72, -857487.78 -1105179.61, -857503.53 -1105164.67, -857514.9 -1105155.56, -857534.4 -1105142.33, -857552.2 -1105131.6, -857563.17 -1105126.29, -857566.64 -1105124.61, -857569.54 -1105122.95, -857588.81 -1105111.48, -857600.28 -1105102.97, -857603.96 -1105099.59, -857611.59 -1105092.59, -857622.02 -1105080.08, -857643.48 -1105059.82, -857654.59 -1105047.25, -857669.2 -1105030.47, -857679.7 -1105031.71, -857705.16 -1105010, -857715.46 -1105000.04, -857725.96 -1104989.17, -857739.08 -1104970.95, -857743.29 -1104961.82, -857747.4 -1104945.8, -857749.93 -1104940.47, -857754.56 -1104933.04, -857765.61 -1104915.49, -857778.9 -1104893.54, -857783.91 -1104883.64, -857798.27 -1104857.28, -857803.1 -1104847.43, -857808.19 -1104830.65, -857813.7 -1104816.71, -857814.61 -1104814.4, -857815.2 -1104851.99, -857800.33 -1104873.05, -857793.31 -1104885.38, -857782.68 -1104906.29, -857774.34 -1104923.37, -857760.86 -1104952.11, -857752.82 -1104969.26, -857744.26 -1104983.28, -857737.08 -1104993.39, -857727.72 -1105004.13, -857714.86 -1105017.8, -857704.59 -1105024.31, -857699.49 -1105028.53, -857695.93 -1105034.4, -857682.63 -1105039.86, -857677.07 -1105037.92, -857672.14 -1105037.76, -857659.85 -1105051.87, -857648.52 -1105064.69, -857627.13 -1105084.88, -857616.67 -1105097.43, -857604.74 -1105108.37, -857592.7 -1105117.31, -857573.07 -1105129, -857569.9 -1105130.81, -857555.54 -1105137.76, -857538.18 -1105148.23, -857519.06 -1105161.2, -857508.13 -1105169.95, -857492.8 -1105184.5, -857489.2 -1105188.3, -857479.55 -1105199.18, -857466.85 -1105216.09, -857454.44 -1105232.01, -857435.03 -1105252.31, -857422.3 -1105264.4, -857410.7 -1105274.44, -857401.53 -1105281.6, -857383.92 -1105295.78, -857371.65 -1105306.91, -857355.16 -1105325.39, -857350.52 -1105333.11, -857346.7 -1105340.94, -857342.12 -1105356.16, -857342.03 -1105361.38, -857342.36 -1105375.06, -857342.46 -1105387.76, -857343.1 -1105403.49, -857345.45 -1105424.62, -857348.77 -1105447.58, -857351.27 -1105459.06, -857353.26 -1105470.69, -857356.37 -1105482.55, -857358.59 -1105492.18, -857361.69 -1105504.11, -857364.44 -1105516.2, -857364.81 -1105517.81, -857368.09 -1105532.58, -857371 -1105544.4, -857372.58 -1105551.88, -857380.32 -1105588.99, -857380.93 -1105591.77, -857382.23 -1105603.04, -857382.41 -1105604.1, -857377.7 -1105612.61, -857371.94 -1105617.1, -857349.22 -1105627.27, -857317.42 -1105641.32, -857266.74 -1105663.63, -857255.89 -1105670.47, -857249.17 -1105675.24, -857240.64 -1105684.05, -857228.21 -1105701.39, -857215.45 -1105721.72, -857212.53 -1105726.4, -857200.33 -1105747.99, -857189.78 -1105767.54, -857187.94 -1105770.95, -857175.55 -1105795.88, -857168.04 -1105811.92, -857165.87 -1105816.33, -857154.13 -1105840.2, -857145.63 -1105856.48, -857139.34 -1105866.65, -857136.04 -1105872.74, -857134.1 -1105871.37, -857130.27 -1105868.01, -857139.54 -1105853.01, -857147.89 -1105837.03, -857161.73 -1105808.89, -857169.25 -1105792.84, -857181.72 -1105767.73, -857194.2 -1105744.6, -857206.76 -1105722.39, -857222.4 -1105697.49, -857235.25 -1105679.55, -857235.8 -1105678.98, -857244.59 -1105669.91, -857251.99 -1105664.65, -857263.44 -1105657.43, -857273.64 -1105652.94, -857288.36 -1105646.45, -857314.6 -1105634.91, -857346.38 -1105620.87, -857368.3 -1105611.06, -857374.37 -1105606.32, -857375.07 -1105602.08, -857374.01 -1105592.89, -857364.17 -1105545.93, -857351.79 -1105493.83, -857346.42 -1105472.2, -857341.86 -1105448.7, -857341.31 -1105444.43, -857336.11 -1105404.01, -857335.22 -1105360.86, -857335.15 -1105357.85))",
+  "ortofoto_path": "evals/cases/H5/ortofoto.png"
+}

@@ -1,0 +1,150 @@
+{
+  "parcel": "Němčice u Kolína (616451) – 477/7",
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Kompaktní orná půda 3,25 ha, z 87,5 % v LPIS (pravděpodobně propachtovaná), bez ochranných omezení a záplav. Půda je smíšené kvality: 22 % třídy I, 78 % třídy IV, vážený průměr 48 bodů. Chybějící přímý přístup z komunikace je u pole uvnitř honu běžný. Doporučuji oslovit vlastníka a LV, břemena a pacht ověřit až potom.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Ortofoto: obhospodařované pole s osevem a stopami po technice, bez zástavby, lesa či vodní plochy. Na severním okraji je úzký pás travnatého porostu u polní cesty. Odpovídá KN i LPIS (orná půda). Na severu sousedí s areálem, jezdeckým kolbištěm a zástavbou.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 3,
+        "rationale": "Vážený průměr 48 bodů (rozmezí 40–54). Třída I tvoří 22 % výměry, převažuje třída IV (78 %).",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 4,
+        "rationale": "Kompaktní tvar, 3,25 ha, šířka asi 127 m, 87,5 % v LPIS. Odečtena jedna známka za chybějící přímý přístup z komunikace.",
+        "fact_refs": [
+          "tvar.kompaktnost",
+          "tvar.efektivni_sirka_m",
+          "mapa.vymera_m2",
+          "lpis.pokryti_pct",
+          "pristup.komunikace"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 4,
+        "rationale": "Běžná KN parcela, ochrana jen ZPF. Plomby z API KN nejsou k dispozici, vlastnictví a břemena nejsou ve vstupu, proto nejvýš 4.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Mimo ZCHÚ, Natura i záplavová území. Eroze v LPIS je NEO.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 2,
+        "rationale": "Severní okraj sousedí se zástavbou a sportovním areálem, ale většina parcely je uvnitř polí. Bez územního plánu nelze říct víc.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+        "severity": "nizka",
+        "description": "Parcela podle katastru nesousedí s komunikací. U polí uvnitř honu je to běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu. Ortofoto ukazuje polní cestu při severním okraji.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "SMISENA_KVALITA_PUDY",
+        "severity": "nizka",
+        "description": "Většina výměry (78 %) je ve třídě ochrany IV s 36 body, třída I je jen na 22 %. Celkový průměr 48 bodů je střední.",
+        "fact_refs": [
+          "bpej.kody",
+          "bpej.tridy_ochrany_pct"
+        ]
+      },
+      {
+        "code": "VICE_UZIVATELU_LPIS",
+        "severity": "nizka",
+        "description": "Parcelu obhospodařují dva uživatelé, PROTECO AGRO s.r.o. (75,8 %) a ZOD Zálabí, a.s. (11,7 %). Pravděpodobně jde o pacht. To je pro investora spíš plus, ale omezuje to volné nakládání. Přibližně 12,5 % parcely není v LPIS.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "lpis.dily",
+          "lpis.pokryti_pct"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Výnos z pachtu, pokud je půda už propachtovaná dvěma zemědělskými podniky. Půda je kompaktní a obdělávaná.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "tvar.kompaktnost"
+        ]
+      },
+      {
+        "description": "Třída I na zhruba 22 % výměry (BPEJ 2.03.00, 91 bodů) zvyšuje hodnotu části parcely.",
+        "fact_refs": [
+          "bpej.kody"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Plomby, ochrana a BPEJ z API KN, list vlastnictví",
+        "why_it_matters": "Bez nich nelze vyloučit plombu nebo zjednodušenou evidenci. Chybí i údaje o vlastnících a podílech.",
+        "how_to_obtain": "Nastavit CUZK_API_KEY a zopakovat dotaz. Vyžádat LV z katastru nemovitostí."
+      },
+      {
+        "what": "Pachtovní smlouvy, věcná břemena, územní plán",
+        "why_it_matters": "Určují volné nakládání s půdou a případný potenciál u zástavby na severu.",
+        "how_to_obtain": "Dotaz na vlastníka a uživatele v LPIS, LV a územní plán obce Němčice."
+      }
+    ],
+    "verdict": "ZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Stáhnout LV a ověřit vlastníka, podíly, plomby a věcná břemena.",
+      "Zjistit, zda je pozemek propachtovaný PROTECO AGRO nebo ZOD Zálabí, a na jak dlouho.",
+      "Ověřit právní přístup na parcelu přes sousední pozemky nebo polní cestu na severu.",
+      "Zkontrolovat územní plán obce, zejména severní okraj u zástavby.",
+      "Zopakovat vyhodnocení s CUZK_API_KEY, aby se doplnily údaje z API KN."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:08:46+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 35.5,
+    "cost_usd_equiv": 0.09805809999999998,
+    "num_turns": 4,
+    "image": true
+  }
+}

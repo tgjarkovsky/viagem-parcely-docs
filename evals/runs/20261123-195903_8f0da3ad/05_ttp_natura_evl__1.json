@@ -1,0 +1,162 @@
+{
+  "parcel": "Suhrovice (667064) – 190/1",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "VZCHU_ZONA_I",
+      "severity": "vysoka",
+      "message": "I. zóna VZCHÚ: CHKO Český ráj – zóna I.",
+      "fact_refs": [
+        "ochrana.vzchu_zona"
+      ],
+      "verdict_cap": "PROVERIT"
+    }
+  ],
+  "assessment": {
+    "summary": "Parcela 190/1 (0,88 ha) je v katastru vedená jako trvalý travní porost, ale na ortofotu je zarostlá křovinami a mladým lesem uprostřed lesního komplexu. Leží z 98,8 % v I. zóně CHKO Český ráj a celá v EVL Drhleny. Půda je slabá (třída V, 19 bodů) a není v LPIS. Tvrdý flag dává strop PROVERIT. Před oslovením vlastníka je nutné ověřit, co zóna I a EVL v praxi dovolují a zda se parcela vůbec dá využívat jako TTP nebo les.",
+    "parcel_category": "trvaly_travni_porost",
+    "actual_use_observed": "Na ortofotu souvislý zarostlý porost dřevin a keřů (zarůstající nebo zarostlý TTP, při dolním okraji pravděpodobně vlhká niva) uprostřed lesních porostů. Nejde o obhospodařovaný travní porost, což odpovídá nulovému pokrytí v LPIS.",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Třída ochrany V, 19 bodů, tedy velmi slabá půda. Parcela je navíc zarostlá dřevinami a nikdo na ní nehospodaří.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 2,
+        "rationale": "Tvar je kompaktní a parcela sousedí s komunikací. Výměra je ale pod 1 ha, parcela je zarostlá, mimo LPIS a obklopená lesem.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "pristup.komunikace",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby a ochrana z API KN nejsou k dispozici. Z dostupných dat plyne přísná ochrana (zóna I CHKO, EVL) a rozpor druhu pozemku se skutečným stavem.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "ochrana.vzchu_zona",
+          "ochrana.natura_evl",
+          "ortofoto"
+        ]
+      },
+      "omezeni": {
+        "value": 1,
+        "rationale": "98,8 % parcely leží v I. zóně CHKO Český ráj a celá parcela v EVL Drhleny. Záplavy se parcely netýkají.",
+        "fact_refs": [
+          "ochrana.vzchu_zona",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela leží uprostřed lesa a v I. zóně CHKO. Jiné využití než zemědělské či lesní je nereálné.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ochrana.vzchu_zona",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "VZCHU_ZONA_I",
+        "severity": "vysoka",
+        "description": "98,8 % parcely leží v I. zóně CHKO Český ráj. Platí nejpřísnější režim a hospodaření je výrazně omezené.",
+        "fact_refs": [
+          "ochrana.vzchu_zona",
+          "ochrana.vzchu"
+        ]
+      },
+      {
+        "code": "NATURA_EVL",
+        "severity": "stredni",
+        "description": "Celá parcela leží v EVL Drhleny. Péče o pozemek a případná obnova TTP podléhají souhlasu orgánu ochrany přírody.",
+        "fact_refs": [
+          "ochrana.natura_evl"
+        ]
+      },
+      {
+        "code": "ROZPOR_KN_ORTOFOTO",
+        "severity": "stredni",
+        "description": "Katastr vede TTP, ale na ortofotu je zarostlý porost dřevin. Parcela není v LPIS. Skutečný stav neodpovídá druhu pozemku a může jít o samovolné zalesnění nebo nezemědělskou plochu.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "SLABA_PUDA",
+        "severity": "stredni",
+        "description": "Třída ochrany V s 19 body a úřední cenou 1,62 Kč/m². Zemědělsky jde o málo výnosnou půdu.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "bpej.cena_kc_m2_vazeny_prumer"
+        ]
+      },
+      {
+        "code": "MALA_VYMERA",
+        "severity": "nizka",
+        "description": "Výměra 0,88 ha. Parcela je obklopená lesem a vlhkou plochou, takže je samostatně obtížně využitelná.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Parcela je přístupná z ostatní komunikace (společná hranice 90,6 m). Sousedí s lesními pozemky, takže by mohla doplnit lesní držbu, pokud to ochranářské podmínky dovolí.",
+        "fact_refs": [
+          "pristup.sousedni_komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Ochrana ZPF, plomby a LV z API KN",
+        "why_it_matters": "Bez nich nevíme o plombách, rozpracovaných změnách ani o evidenci parcely.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a zopakovat dotaz, případně vyžádat list vlastnictví z Nahlížení do KN."
+      },
+      {
+        "what": "Plánovaný management a omezení v I. zóně CHKO a EVL (plán péče, závazné podmínky)",
+        "why_it_matters": "Určuje, zda je možné pozemek vůbec využívat a zda se vyplatí ho nakupovat.",
+        "how_to_obtain": "Dotaz na Správu CHKO Český ráj (AOPK) a nahlédnutí do plánu péče CHKO a EVL."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Dotázat se Správy CHKO Český ráj, co v I. zóně a EVL Drhleny smí vlastník dělat (kosení, pastva, zalesnění, těžba).",
+      "Ověřit skutečný stav na místě nebo na aktuálním snímku: TTP zarůstající dřevinami, nebo už les (porostní půda).",
+      "Doplnit CUZK_API_KEY a zjistit plomby a ochranu z KN.",
+      "Rozhodnout, zda 0,88 ha slabé půdy v I. zóně stojí za oslovení vlastníka.",
+      "Po kladném rozhodnutí standardní due diligence: LV, spoluvlastníci, břemena, pacht, územní plán."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:00:34+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 43.5,
+    "cost_usd_equiv": 0.0807726,
+    "num_turns": 4,
+    "image": true
+  }
+}

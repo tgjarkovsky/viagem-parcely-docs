@@ -1,0 +1,197 @@
+{
+  "parcel": "Sklené u Žďáru nad Sázavou (748251) – 216/1",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "VZCHU_ZONA_I",
+      "severity": "vysoka",
+      "message": "I. zóna VZCHÚ: CHKO Žďárské vrchy – zóna III.",
+      "fact_refs": [
+        "ochrana.vzchu_zona"
+      ],
+      "verdict_cap": "PROVERIT"
+    },
+    {
+      "code": "VZCHU_ZONA_I",
+      "severity": "vysoka",
+      "message": "I. zóna VZCHÚ: CHKO Žďárské vrchy – zóna II.",
+      "fact_refs": [
+        "ochrana.vzchu_zona"
+      ],
+      "verdict_cap": "PROVERIT"
+    },
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Souvislý travní porost o výměře 9,09 ha uvnitř CHKO Žďárské vrchy, na snímku sečený, obhospodařovaný jednou fyzickou osobou (pravděpodobně pacht). Půda je slabá (81 % třída V, průměr 15 bodů) a parcela podle katastru nesousedí s komunikací. Verdikt je PROVERIT kvůli stropu tvrdého flagu: flag hlásí „I. zónu“ CHKO, ale fakta uvádějí jen zóny II a III. Je potřeba ověřit, jaká zóna tu opravdu je. Pokud se I. zóna nepotvrdí, jde o běžný cíl k oslovení vlastníka.",
+    "parcel_category": "trvaly_travni_porost",
+    "actual_use_observed": "Na ortofotu je souvislá sečená louka (pruhy po seči) se dvěma solitérními stromy. Na severu a východě hraničí s jehličnatým lesem. Zástavba tu není. Odpovídá KN (TTP) i LPIS, kde díl 6901/15 (TTP) pokrývá 86 % parcely.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Vážený průměr 15 bodů, 81,5 % výměry je třída ochrany V. Třída III tvoří 18 %, II jen 0,1 %. Jde o podhorskou louku.",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Parcela má 9 ha, je jednolitá, široká přes 150 m a v LPIS je z 87 %. Jeden problém: podle katastru nesousedí s komunikací, přístup vede přes sousední pozemky.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.efektivni_sirka_m",
+          "tvar.casti",
+          "lpis.pokryti_pct",
+          "pristup.komunikace",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "API KN neběželo, takže plomby a typ evidence neznáme. Ochrana ZPF a CHKO je běžná a parcela je v mapě jako řádná parcela. Hodnocení je záměrně opatrné.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.existuje",
+          "ochrana.vzchu"
+        ]
+      },
+      "omezeni": {
+        "value": 3,
+        "rationale": "Celá parcela leží v CHKO Žďárské vrchy, zóna III (72 %) a zóna II (28 %). Natura 2000, MZCHÚ ani záplavy se jí nedotýkají. Hlavní díl LPIS je silně erozně ohrožený (SEO).",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.vzchu_zona",
+          "ochrana.natura_evl",
+          "ochrana.natura_po",
+          "ochrana.mzchu",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela je mimo zástavbu, uprostřed luk a lesů v CHKO. Jiné využití než zemědělské se nenabízí.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ochrana.vzchu",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "VZCHU_ZONA_ROZPOR",
+        "severity": "vysoka",
+        "description": "Tvrdý flag označuje parcelu jako I. zónu VZCHÚ, ale zdrojová data uvádějí zóny CHKO II (28 %) a III (72 %). Flag a data se rozcházejí. Pokud by šlo o I. zónu, režim by byl výrazně přísnější. Flag je závazný a drží strop PROVERIT.",
+        "fact_refs": [
+          "ochrana.vzchu_zona",
+          "ochrana.vzchu"
+        ]
+      },
+      {
+        "code": "CHKO_OMEZENI",
+        "severity": "stredni",
+        "description": "Celá parcela leží v CHKO Žďárské vrchy, zóny II a III. To omezuje způsob hospodaření a případné zásahy do krajiny a staveb.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.vzchu_zona"
+        ]
+      },
+      {
+        "code": "SLABA_PUDA",
+        "severity": "stredni",
+        "description": "81,5 % výměry je třída ochrany V a vážený průměr je 15 bodů. Úřední cena je kolem 1,45 Kč/m². Výnosový potenciál je nízký.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer",
+          "bpej.cena_kc_m2_vazeny_prumer"
+        ]
+      },
+      {
+        "code": "BEZ_PRISTUPU",
+        "severity": "nizka",
+        "description": "Parcela podle katastru nesousedí s žádnou komunikací. Přístup vede přes sousední pozemky, což je právně nezajištěné. Na ortofotu je okolí luk a lesa.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "pristup.sousedni_komunikace",
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "EROZE_SEO",
+        "severity": "nizka",
+        "description": "Hlavní díl LPIS (86 % parcely) je veden jako silně erozně ohrožený. Na travním porostu je to menší problém, ale omezuje případnou změnu kultury.",
+        "fact_refs": [
+          "lpis.dily"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Parcela je již obhospodařována jinou osobou než vlastníkem (pravděpodobně pacht), což může dávat stabilní výnos z pachtu. Je to nutné ověřit.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "lpis.pokryti_pct"
+        ]
+      },
+      {
+        "description": "Souvislých 9 ha louky v jednom celku je velká výměra pro Vysočinu. Sousedí s dalšími pozemky TTP a orné půdy i s lesem, takže je možné dokupování.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.casti",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Skutečná zóna CHKO na parcele (I., II. nebo III.) a podmínky péče",
+        "why_it_matters": "Flag hlásí I. zónu, data uvádějí II a III. Od toho se odvíjí, zda je parcela vůbec využitelná.",
+        "how_to_obtain": "Ověřit u AOPK / správy CHKO Žďárské vrchy v zonaci, případně v nařízení o CHKO a v plánu péče."
+      },
+      {
+        "what": "Údaje z API KN: plomby, typ evidence, ochrana, BPEJ z KN",
+        "why_it_matters": "Bez nich nevíme o plombách ani o zjednodušené evidenci.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit dotaz znovu, nebo ověřit na nahlizenidokn.cuzk.cz."
+      },
+      {
+        "what": "Fyzický přístup na parcelu",
+        "why_it_matters": "Podle katastru nesousedí s komunikací a přístup vede přes cizí pozemky.",
+        "how_to_obtain": "Prohlídka v terénu, mapa polních cest, ověření služebnosti přístupu na LV sousedů."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Ověřit u správy CHKO Žďárské vrchy, v jaké zóně parcela leží a zda se neshoduje flag „I. zóna“ s daty (zóny II a III).",
+      "Doplnit API KN (klíč) a zjistit plomby, typ evidence a ochranu.",
+      "Stáhnout LV: vlastníci, podíly, věcná břemena, zástavy, případně služebnost přístupu.",
+      "Zjistit u vlastníka, zda je parcela propachtovaná fyzické osobě z LPIS, na jak dlouho a za kolik.",
+      "Prověřit územní plán a režim CHKO pro případné zásahy. Ověřit, proč je v LPIS jen 87 % parcely."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T18:59:40+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 54.2,
+    "cost_usd_equiv": 0.0989004,
+    "num_turns": 4,
+    "image": true
+  }
+}

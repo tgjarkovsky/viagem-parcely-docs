@@ -1,0 +1,30 @@
+- id: H1
+  ku: '648833'
+  parcela: 1800/3
+  typ: Hold-out náhodná parcela (Hrušovany u Brna, Orná půda, 11914 m²)
+  expect: {}
+- id: H2
+  ku: '607975'
+  parcela: 2759/61
+  typ: Hold-out náhodná parcela (Boršice u Blatnice, Orná půda, 1310 m²)
+  expect: {}
+- id: H3
+  ku: '688118'
+  parcela: 546/1
+  typ: Hold-out náhodná parcela (Luboměř, Trvalý travní porost, 13603 m²)
+  expect: {}
+- id: H4
+  ku: '672068'
+  parcela: '5824'
+  typ: Hold-out náhodná parcela (Kožlany, Orná půda, 16387 m²)
+  expect: {}
+- id: H5
+  ku: '666238'
+  parcela: '5103'
+  typ: Hold-out náhodná parcela (Klíčov u Mrákova, Ostatní plocha, 10601 m²)
+  expect: {}
+- id: H6
+  ku: '781193'
+  parcela: 615/5
+  typ: Hold-out náhodná parcela (Hašlovice, Orná půda, 127999 m²)
+  expect: {}

@@ -1,0 +1,95 @@
+{
+  "parcel": "Břežany II (614955) – st. 10",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Jde o stavební parcelu (zastavěná plocha a nádvoří, 372 m²) s budovou uprostřed souvislé zástavby obce. Nejde o zemědělskou ani lesní půdu, tedy mimo investiční profil Viagem. Verdikt je NEZAJEM.",
+    "parcel_category": "zastavena_plocha",
+    "actual_use_observed": "Na ortofotu je budova se střechou (zřejmě se solárními panely) v zástavbě obce u silnice. Odpovídá katastru. V LPIS parcela není.",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 1,
+        "rationale": "Zastavěná plocha, neprodukční. BPEJ se neuplatňuje.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Malá parcela s budovou, mimo LPIS, bez zemědělského využití.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "mapa.budova",
+          "lpis.pokryti_pct"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Běžná parcela bez zjištěných omezení ochrany. API KN (plomby, ochrana) nebylo dostupné a vlastnictví ve vstupu není.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "ochrana.vzchu",
+          "ochrana.natura_evl"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Mimo ZCHÚ, Natura 2000 i záplavová území.",
+        "fact_refs": [
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 3,
+        "rationale": "Parcela je uvnitř zástavby obce a sousedí se silnicí. Bez územního plánu nelze říct víc.",
+        "fact_refs": [
+          "pristup.sousedni_komunikace",
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MIMO_PROFIL",
+        "severity": "vysoka",
+        "description": "Zastavěná plocha s budovou není zemědělská ani lesní půda. Nespadá do investičního zaměření Viagem.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.budova",
+          "ortofoto"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Data z API KN (plomby, ochrana, LV)",
+        "why_it_matters": "Pro tento verdikt nejsou rozhodující, protože parcela je mimo profil.",
+        "how_to_obtain": "Nastavit CUZK_API_KEY nebo zjistit LV přes nahlížení do katastru."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Parcelu dále neřešit, nejde o zemědělskou ani lesní půdu.",
+      "Pokud by Viagem zajímaly i nemovitosti v zástavbě, vyhodnotit ji samostatně jako budovu s pozemkem, nikoli jako půdu."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:11:57+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 11.3,
+    "cost_usd_equiv": 0.023203400000000002,
+    "num_turns": 3,
+    "image": true
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "parcel": "Suhrovice (667064) – 190/1",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "VZCHU_ZONA_I",
+      "severity": "vysoka",
+      "message": "I. zóna VZCHÚ: CHKO Český ráj – zóna I.",
+      "fact_refs": [
+        "ochrana.vzchu_zona"
+      ],
+      "verdict_cap": "PROVERIT"
+    }
+  ],
+  "assessment": {
+    "summary": "Parcela vedená jako TTP (0,88 ha) je ve skutečnosti zarostlá dřevinami (náletový les a křoviny) uprostřed lesního komplexu. Z 98,8 % leží v I. zóně CHKO Český ráj a celá v EVL Drhleny. Půda je třídy V (19 bodů) a v LPIS ji nikdo nehospodaří. Verdikt je PROVERIT (strop tvrdého flagu I. zóna VZCHÚ). Před oslovením vlastníka je potřeba zjistit, zda omezení I. zóny a EVL nebrání jakémukoli využití, a rozhodnout, zda se parcela vyplatí jako lesní nebo ochranářský pozemek.",
+    "parcel_category": "trvaly_travni_porost",
+    "actual_use_observed": "Na ortofotu je souvislý zapojený porost dřevin (náletový listnatý a smíšený les, křoviny, v jižní části zamokřená vegetace) navazující na okolní lesy. Zemědělské využití není patrné, což odpovídá nulovému pokrytí v LPIS.",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 1,
+        "rationale": "Třída ochrany V, 19 bodů (nejnižší produkční kvalita). Skutečný stav je zarostlý porost bez zemědělské produkce.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "ortofoto"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 2,
+        "rationale": "Tvar je kompaktní a je přístup z komunikace, ale výměra je menší než 1 ha. Parcela je mimo LPIS a zarostlá dřevinami, takže by vyžadovala nákladnou obnovu, a navíc ji omezuje I. zóna CHKO.",
+        "fact_refs": [
+          "tvar.kompaktnost",
+          "mapa.vymera_m2",
+          "pristup.komunikace",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Jde o běžnou parcelu KN, ale I. zóna CHKO a EVL silně omezují nakládání. Údaje o plombách z API KN chybí.",
+        "fact_refs": [
+          "ochrana.vzchu_zona",
+          "ochrana.natura_evl",
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 1,
+        "rationale": "98,8 % výměry leží v I. zóně CHKO Český ráj a celá parcela v EVL Drhleny. Záplavy ani MZCHÚ parcelu nezasahují.",
+        "fact_refs": [
+          "ochrana.vzchu_zona",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela leží uprostřed lesů a v I. zóně CHKO. Potenciál nad rámec stávajícího využití nevidím.",
+        "fact_refs": [
+          "ochrana.vzchu_zona",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "VZCHU_ZONA_I",
+        "severity": "vysoka",
+        "description": "98,8 % parcely leží v I. zóně CHKO Český ráj, kde je hospodaření i nakládání s pozemkem nejpřísněji omezeno.",
+        "fact_refs": [
+          "ochrana.vzchu_zona",
+          "ochrana.vzchu"
+        ]
+      },
+      {
+        "code": "NATURA_EVL",
+        "severity": "stredni",
+        "description": "Celá parcela leží v EVL Drhleny. Platí další omezení vyplývající z předmětu ochrany lokality.",
+        "fact_refs": [
+          "ochrana.natura_evl"
+        ]
+      },
+      {
+        "code": "NEOBHOSPODAROVANO_ZAROSTLE",
+        "severity": "stredni",
+        "description": "KN vede TTP, ale parcela není v LPIS a na ortofotu je zarostlá dřevinami. Je to podstatný rozpor mezi evidencí a skutečností. Půda by se musela vyklučit, což v I. zóně CHKO pravděpodobně nelze.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "NIZKA_BONITA",
+        "severity": "stredni",
+        "description": "Půda je třídy ochrany V s 19 body a úřední cenou 1,62 Kč/m², tedy nejnižší bonita.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "bpej.cena_kc_m2_vazeny_prumer"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Pozemek sousedí s lesními parcelami (cca 183 m společné hranice) a je přístupný z ostatní komunikace. Jako doplněk lesního majetku nebo pro ochranářské účely by mohl dávat smysl, pokud půjde o malou investici.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "pristup.sousedni_komunikace"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Ochrana, plomby a údaje z KN (API KN)",
+        "why_it_matters": "Bez nich nelze vyloučit plomby, zvláštní ochranu ani skutečný druh pozemku v KN.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit dotaz znovu, případně ověřit na LV a v nahlížení do KN."
+      },
+      {
+        "what": "Podmínky I. zóny CHKO a plán péče EVL",
+        "why_it_matters": "Určují, zda je jakékoli hospodaření nebo úprava pozemku povolena, a tím i smysluplnost nákupu.",
+        "how_to_obtain": "Dotaz na Správu CHKO Český ráj (AOPK) a do plánu péče o CHKO a EVL Drhleny."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Dotázat se Správy CHKO Český ráj na režim I. zóny a možnosti hospodaření na parcele.",
+      "Ověřit, zda je pozemek skutečně veden jako TTP, nebo zda by šlo o změnu druhu na les (KN, LV).",
+      "Doplnit data z API KN (plomby, ochrana) po zajištění CUZK_API_KEY.",
+      "Rozhodnout, zda má smysl koupit 0,88 ha půdy třídy V v I. zóně CHKO.",
+      "Po případném oslovení vlastníka provést standardní due diligence (LV, břemena, pacht, ÚP)."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:09:52+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 42.0,
+    "cost_usd_equiv": 0.07959859999999999,
+    "num_turns": 4,
+    "image": true
+  }
+}

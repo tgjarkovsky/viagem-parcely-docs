@@ -1,0 +1,115 @@
+{
+  "parcel": "Klíčov u Mrákova (666238) – 5103",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Parcela 5103 je v katastru ostatní plocha se způsobem využití ostatní komunikace. Je to 1,26 km dlouhý pruh široký asi 8 m, tedy ne zemědělská ani lesní půda, a je mimo profil Viagem. Družstvo ji zčásti zahrnuje do svých půdních bloků, ale tím se z cesty zemědělský pozemek nestává. Verdikt je NEZAJEM.",
+    "parcel_category": "ostatni_plocha",
+    "actual_use_observed": "Na ortofotu je dlouhý úzký pruh (polní cesta) mezi velkými poli orné půdy a TTP. Tvarem odpovídá komunikaci. LPIS eviduje 58,2 % plochy v blocích ZOD Mrákov, pravděpodobně jde o obdělávané okraje nebo sousední bloky zasahující do cesty.",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 1,
+        "rationale": "Ostatní plocha / komunikace, BPEJ se neuplatňuje, jde o neprodukční pozemek.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Pruh dlouhý 1,26 km, efektivní šířka 8,4 m, kompaktnost 0,02. Samostatně nelze hospodařit.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby ani LV nejsou k dispozici, API KN neodpovědělo. Komunikace může být veřejně využívaná, což omezuje nakládání.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.zpusob_vyuziti"
+        ]
+      },
+      "omezeni": {
+        "value": 4,
+        "rationale": "Mimo ZCHÚ, Natura 2000 i záplavová území. Sousední bloky jsou mírně až silně erozně ohrožené.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.natura_evl",
+          "ochrana.natura_po",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Cesta v otevřené krajině, žádný potenciál nad rámec současného využití.",
+        "fact_refs": [
+          "ortofoto",
+          "mapa.zpusob_vyuziti"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MIMO_PROFIL_KOMUNIKACE",
+        "severity": "vysoka",
+        "description": "Pozemek je ostatní komunikace, ne zemědělská ani lesní půda. Pro investici Viagem nemá smysl.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "UZKY_PRUH",
+        "severity": "vysoka",
+        "description": "Délka 1,26 km při šířce 8,4 m. Pozemek je prakticky nesamostatný.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost"
+        ]
+      },
+      {
+        "code": "LPIS_NA_KOMUNIKACI",
+        "severity": "nizka",
+        "description": "Díly LPIS družstva zasahují do 58,2 % parcely, ačkoli je v KN vedena jako komunikace. Pravděpodobně jde o nepřesnost hranic nebo zaorané okraje.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.dily"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN (ochrana, plomby, LV)",
+        "why_it_matters": "Pro verdikt nejsou rozhodující, protože pozemek je mimo profil kvůli druhu a tvaru.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY nebo vyžádat výpis z LV."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Parcelu nesledovat jako nákupní příležitost.",
+      "Pokud by přesto byl zájem, ověřit na LV vlastníka (obec?) a zda jde o veřejně přístupnou účelovou komunikaci."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:14:16+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 29.9,
+    "cost_usd_equiv": 0.0828065,
+    "num_turns": 4,
+    "image": true
+  }
+}

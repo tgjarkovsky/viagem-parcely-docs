@@ -1,0 +1,104 @@
+{
+  "parcel": "Úvaly u Prahy (775738) – 2000",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Parcela 2000 je zastavěná plocha s budovou (256 m²) v souvislé zástavbě Úval u nádraží. Není to zemědělská ani lesní půda, je mimo profil Viagem, proto NEZAJEM.",
+    "parcel_category": "zastavena_plocha",
+    "actual_use_observed": "Na ortofotu je na parcele rodinný dům se sedlovou střechou v souvislé zástavbě podél silnice u nádraží. Odpovídá to údaji z KN o budově. Okolní parcely jsou zahrady a další zástavba.",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 1,
+        "rationale": "Zastavěná plocha s budovou je neprodukční, BPEJ se neuplatňuje.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.budova",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Malá výměra 256 m², mimo LPIS, zastavěno budovou. Zemědělsky ji nelze obhospodařovat.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "lpis.pokryti_pct",
+          "mapa.budova",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "API KN nebylo dostupné, plomby a ochrana nejsou známé. Z dostupných dat nic závadného nevyplývá, ale ověřit to nelze.",
+        "fact_refs": [
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Parcela je mimo ZCHÚ, Natura 2000 i záplavová území.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 2,
+        "rationale": "Parcela leží v zástavbě u nádraží, ale je už zastavěná a malá. Bez územního plánu se potenciál nedá doložit.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MIMO_PROFIL_ZASTAVENA",
+        "severity": "vysoka",
+        "description": "Druh pozemku je zastavěná plocha a nádvoří s budovou. Nejde o zemědělskou ani lesní půdu.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.budova",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "MALA_VYMERA",
+        "severity": "stredni",
+        "description": "Výměra je jen 256 m² a parcela je mimo LPIS.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "lpis.pokryti_pct"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN (plomby, ochrana, LV)",
+        "why_it_matters": "Pro tuto parcelu mimo profil nemění verdikt.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit dotaz znovu."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Parcelu nevykupovat, je mimo investiční profil Viagem."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:11:22+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 22.1,
+    "cost_usd_equiv": 0.0659749,
+    "num_turns": 4,
+    "image": true
+  }
+}

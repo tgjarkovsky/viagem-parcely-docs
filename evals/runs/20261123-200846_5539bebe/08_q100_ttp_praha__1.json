@@ -1,0 +1,140 @@
+{
+  "parcel": "Kunratice (728314) – 2371/2",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "AKTIVNI_ZONA_ZAPLAV",
+      "severity": "vysoka",
+      "message": "61.5 % parcely leží v aktivní zóně záplavového území.",
+      "fact_refs": [
+        "zaplavy.aktivni_zona_pct"
+      ],
+      "verdict_cap": "PROVERIT"
+    }
+  ],
+  "assessment": {
+    "summary": "Parcela vedená jako TTP (0,77 ha, třída ochrany II) je podle ortofota z velké části skladová plocha v areálu a zbytek zarostlá dřevinami. V LPIS není a 61,5 % leží v aktivní zóně záplav. Zemědělsky ji nikdo nevyužívá a investiční profil nesplňuje, proto NEZAJEM. Pro koupi by měl smysl jen jiný záměr, který ale aktivní zóna záplav silně omezuje.",
+    "parcel_category": "trvaly_travni_porost",
+    "actual_use_observed": "Na ortofotu je východní část parcely zabraná skladem (kontejnery, materiál, štěrkové plochy) v areálu skladů a logistiky. Západní část tvoří souvislý dřevinný porost. Travní porost tam vidět není. Pozemek není v LPIS.",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Půda podle BPEJ je kvalitní (třída II, 78 bodů), ale na ortofotu je sklad a náletový porost, takže reálná zemědělská produkce je minimální.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "ortofoto"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 2,
+        "rationale": "Přístup ze silnice a výměra stačí. Parcela je ale členitá (kompaktnost 0,19), není v LPIS a je fakticky využitá jako sklad nebo zarostlá.",
+        "fact_refs": [
+          "tvar.kompaktnost",
+          "lpis.pokryti_pct",
+          "pristup.komunikace",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby a údaje z API KN nejsou k dispozici. Faktické využití jako sklad se liší od evidovaného TTP, což zvyšuje nejistotu.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.druh_pozemku",
+          "ortofoto"
+        ]
+      },
+      "omezeni": {
+        "value": 1,
+        "rationale": "61,5 % parcely leží v aktivní zóně záplavového území. Ta omezuje využití a stavění.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 2,
+        "rationale": "Parcela je v areálu skladů u silnice, takže by mohla mít nezemědělský potenciál. Aktivní zóna záplav ho ale silně omezuje a územní plán nemáme.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "zaplavy.aktivni_zona_pct",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "AKTIVNI_ZONA_ZAPLAV",
+        "severity": "vysoka",
+        "description": "61,5 % parcely leží v aktivní zóně záplavového území (Q100 64,4 %). Tvrdý flag omezuje verdikt nejvýše na PROVERIT.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.q100_pct"
+        ]
+      },
+      {
+        "code": "NEOBHOSPODAROVANA_ZASTAVENA",
+        "severity": "vysoka",
+        "description": "V KN je TTP a nic z něj se nehospodaří (0 % v LPIS). Na ortofotu je přitom sklad a dřevinný porost na podstatné části parcely.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "mapa.druh_pozemku",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "CLENITY_TVAR",
+        "severity": "nizka",
+        "description": "Parcela je protáhlá a členitá (kompaktnost 0,19, délka 221 m, efektivní šířka 35 m).",
+        "fact_refs": [
+          "tvar.kompaktnost",
+          "tvar.delka_m",
+          "tvar.efektivni_sirka_m"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Půda má podle BPEJ vysokou kvalitu (třída II, 78 bodů), pokud by se vrátila k zemědělskému využití. Ortofoto ukazuje, že jde o sklad a porost, takže je to spíš teoretické.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "ortofoto"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN: plomby, ochrana, BPEJ z KN, LV",
+        "why_it_matters": "Neověřený je právní stav a případná souvislost faktického skladového využití s vlastníkem nebo nájemci.",
+        "how_to_obtain": "Zadat CUZK_API_KEY a zopakovat dotaz. Případně vyžádat výpis z LV."
+      },
+      {
+        "what": "Územní plán (funkční využití parcely)",
+        "why_it_matters": "Určuje, zda má parcela nezemědělský potenciál. Je jen u aktivní zóny záplav omezený.",
+        "how_to_obtain": "Územní plán MČ Praha-Kunratice / hl. m. Prahy (Geoportál Praha)."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Výzkum dále neposouvat jako zemědělskou půdu: parcela není v LPIS a ortofoto ukazuje sklad a dřeviny.",
+      "Pokud by přesto byl zájem o jiný záměr, ověřit územní plán a omezení v aktivní zóně záplav.",
+      "Při dalším zkoumání doplnit API KN (LV, plomby) a ověřit vlastníka a smlouvy se skladovými uživateli."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:10:48+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 37.5,
+    "cost_usd_equiv": 0.071437,
+    "num_turns": 4,
+    "image": true
+  }
+}

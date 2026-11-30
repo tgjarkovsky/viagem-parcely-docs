@@ -1,0 +1,95 @@
+{
+  "parcel": "Břežany II (614955) – st. 10",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Jde o stavební parcelu (zastavěná plocha a nádvoří, 372 m²) s budovou v zástavbě obce. Mimo profil zemědělské a lesní půdy, proto NEZAJEM.",
+    "parcel_category": "zastavena_plocha",
+    "actual_use_observed": "Na ortofotu je v parcele zastavěná budova se střechou u silnice, v souvislé zástavbě obce. Odpovídá katastru (druh pozemku i budova).",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 1,
+        "rationale": "Zastavěná plocha je neprodukční, BPEJ se neuplatňuje.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Malá parcela se stavbou, bez LPIS, není zemědělsky obhospodařovatelná.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "mapa.budova",
+          "lpis.pokryti_pct"
+        ]
+      },
+      "pravni_cistota": {
+        "value": null,
+        "rationale": "API KN nebylo dostupné, plomby a typ evidence neznáme.",
+        "fact_refs": [
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Mimo ZCHÚ, Natura i záplavová území.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 2,
+        "rationale": "Zástavba v intravilánu, ale jde o stavbu mimo investiční profil. Bez ÚP nelze hodnotit.",
+        "fact_refs": [
+          "mapa.budova",
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MIMO_PROFIL_ZASTAVENA",
+        "severity": "vysoka",
+        "description": "Parcela je zastavěná plocha s budovou, nejde o zemědělskou ani lesní půdu.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.budova",
+          "ortofoto"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN (plomby, typ evidence, ochrana)",
+        "why_it_matters": "Pro tuto parcelu nemění verdikt, protože je mimo profil.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a dotaz zopakovat, případně LV z nahlížení do KN."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Parcelu vyřadit z nákupního seznamu zemědělské a lesní půdy.",
+      "Pokud by o budovy byl zájem, řešit je mimo tento profil."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:04:01+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 10.5,
+    "cost_usd_equiv": 0.035948400000000005,
+    "num_turns": 3,
+    "image": true
+  }
+}

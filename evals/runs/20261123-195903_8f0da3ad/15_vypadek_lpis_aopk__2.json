@@ -1,0 +1,145 @@
+{
+  "parcel": "Němčice u Kolína (616451) – 477/7",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    },
+    {
+      "code": "VYPADEK_ZDROJE",
+      "severity": "stredni",
+      "message": "Zdroje nedostupné: lpis, aopk. Vyhodnocení je neúplné.",
+      "fact_refs": [],
+      "verdict_cap": "PROVERIT"
+    }
+  ],
+  "assessment": {
+    "summary": "Kompaktní orná půda 3,25 ha, na ortofotu obdělávané pole shodné s KN. Půda je smíšená: 78 % třída IV (36 b.), 22 % třída I (91 b.), vážený průměr 48 bodů. Verdikt je PROVERIT kvůli výpadku LPIS a AOPK. Chybí hlavně Natura/ZCHÚ, které by mohly verdikt otočit na NEZAJEM, a také LPIS (uživatel, eroze).",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Obdělávané pole s vozovými stopami a souvratěmi, bez zástavby. Na severu navazuje travnatá plocha, při východní hranici jízdárna. Jižně od parcely vede nad sousedními poli vedení VN se sloupem. Stav v LPIS nelze ověřit.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 3,
+        "rationale": "Vážený průměr 48 bodů odpovídá stupni 3. Převažuje třída IV (78 %), ale 22 % parcely je třída I s 91 body.",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 4,
+        "rationale": "Parcela je kompaktní, má 3,25 ha, efektivní šířku 127 m a jednu část. Podle katastru nesousedí s komunikací, přístup vede přes sousední pole. Zda je v LPIS, nevíme.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "tvar.efektivni_sirka_m",
+          "pristup.komunikace",
+          "zdroj.lpis",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Jde o běžnou parcelu KN, druh pozemku orná půda. Plomby a ochrana z API KN jsou nedostupné, takže nelze dát víc. Chybí také zajištěný přístup.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.druh_pozemku",
+          "pristup.komunikace"
+        ]
+      },
+      "omezeni": {
+        "value": 3,
+        "rationale": "Parcela je mimo záplavová území. Natura a ZCHÚ nelze ověřit kvůli výpadku AOPK a eroze chybí kvůli výpadku LPIS. Skóre je proto opatrné.",
+        "fact_refs": [
+          "zaplavy.nejhorsi",
+          "zdroj.aopk",
+          "zdroj.lpis"
+        ]
+      },
+      "upside": {
+        "value": 2,
+        "rationale": "Parcela leží u areálu s jízdárnou a zástavby na severu, ale ne přímo v zástavbě. Bez územního plánu nelze víc doložit.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+        "severity": "nizka",
+        "description": "Parcela podle katastru nesousedí s žádnou komunikací. Přístup vede přes sousední pozemky, u polí v honu je to běžné. Právně jde o pozemek bez zajištěného přístupu.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "pristup.sousedni_komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      },
+      {
+        "code": "SMISENA_BONITA",
+        "severity": "nizka",
+        "description": "Většina parcely (78 %) je třída IV s 36 body, což snižuje produkční hodnotu. Třída I (22 %) znamená přísnější ochranu ZPF při případném odnětí.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.kody"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Přes pětinu parcely tvoří velmi kvalitní půda třídy I (91 b.). Celková výměra 3,25 ha je smysluplná a pole je jednolité.",
+        "fact_refs": [
+          "bpej.kody",
+          "mapa.vymera_m2"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Natura 2000 a ZCHÚ (AOPK nedostupné)",
+        "why_it_matters": "Zásah do I. zóny nebo MZCHÚ by znamenal NEZAJEM. Natura omezuje hospodaření.",
+        "how_to_obtain": "Zopakovat dotaz na AOPK nebo zkontrolovat v mapě na Portálu veřejné správy / nature.cz."
+      },
+      {
+        "what": "LPIS: kultura, uživatel, eroze",
+        "why_it_matters": "Ukáže, kdo půdu obhospodařuje (možný pacht), zda je v LPIS a jak velká je erozní ohroženost.",
+        "how_to_obtain": "Zopakovat dotaz na LPIS nebo se podívat do veřejného LPIS na mapy.gov.cz."
+      },
+      {
+        "what": "Údaje z API KN (ochrana, plomby, LV)",
+        "why_it_matters": "Plomby nebo zvláštní ochrana ovlivňují nakládání s parcelou.",
+        "how_to_obtain": "Nastavit CUZK_API_KEY a zopakovat dotaz, případně vyžádat LV z nahlížení do KN."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "nizka",
+    "next_steps": [
+      "Zopakovat dotaz na AOPK a ověřit, zda parcela není v Natura 2000 nebo ZCHÚ.",
+      "Zopakovat dotaz na LPIS a zjistit uživatele, kulturu a erozi.",
+      "Doplnit API KN (klíč) a ověřit plomby a ochranu.",
+      "Po oslovení ověřit LV, břemena, pacht, přístup přes sousední pozemky a územní plán."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:04:20+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 49.3,
+    "cost_usd_equiv": 0.11150170000000001,
+    "num_turns": 5,
+    "image": true
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "query": {
+    "ku_input": "748251",
+    "parcel_input": "216/1",
+    "ku_code": 748251,
+    "ku_name": "Sklené u Žďáru nad Sázavou",
+    "parcel_label": "216/1"
+  },
+  "generated_at": "2026-11-23T18:48:06+00:00",
+  "sources": [
+    {
+      "source": "cuzk_wfs",
+      "name": "ČÚZK INSPIRE CPX WFS (geometrie, druh pozemku, sousedé)",
+      "status": "ok",
+      "fetched_at": "2026-11-23T18:48:09+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "api_kn",
+      "name": "ČÚZK REST API KN (ochrana, BPEJ, plomby, LV)",
+      "status": "skipped",
+      "fetched_at": "2026-11-23T18:48:09+00:00",
+      "detail": "Chybí CUZK_API_KEY – ochrana, BPEJ z KN a plomby nejsou k dispozici.",
+      "url": null
+    },
+    {
+      "source": "bpej",
+      "name": "VÚMOP eKatalog BPEJ (třída ochrany, cena, body)",
+      "status": "ok",
+      "fetched_at": "2026-11-23T18:48:09+00:00",
+      "detail": "kódy BPEJ z: průnik s mapou BPEJ (eAGRI)",
+      "url": null
+    },
+    {
+      "source": "lpis",
+      "name": "eAGRI LPIS (kultura, uživatel, eroze)",
+      "status": "ok",
+      "fetched_at": "2026-11-23T18:48:09+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "aopk",
+      "name": "AOPK (ZCHÚ, Natura 2000)",
+      "status": "ok",
+      "fetched_at": "2026-11-23T18:48:09+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "vuv",
+      "name": "VÚV TGM (záplavová území)",
+      "status": "ok",
+      "fetched_at": "2026-11-23T18:48:09+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "geometrie",
+      "name": "Výpočet z geometrie (tvar, přístup)",
+      "status": "ok",
+      "fetched_at": "2026-11-23T18:48:09+00:00",
+      "detail": null,
+      "url": null
+    },
+    {
+      "source": "ortofoto",
+      "name": "ČÚZK ortofoto",
+      "status": "ok",
+      "fetched_at": "2026-11-23T18:48:09+00:00",
+      "detail": "/Users/tomasguthjarkovsky/ClaudeProjekty/viagem-parcely/evals/cases/02_ttp_vysocina/ortofoto.png",
+      "url": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "mapa.existuje",
+      "label": "Parcela nalezena v katastrální mapě",
+      "value": true,
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "mapa.vymera_m2",
+      "label": "Výměra (m²)",
+      "value": 90894.0,
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "mapa.druh_pozemku",
+      "label": "Druh pozemku",
+      "value": "Trvalý travní porost",
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "mapa.zpusob_vyuziti",
+      "label": "Způsob využití",
+      "value": "neuveden",
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "mapa.budova",
+      "label": "Na parcele je budova",
+      "value": false,
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "bpej.kody",
+      "label": "BPEJ na parcele (zdroj kódů: průnik s mapou BPEJ (eAGRI))",
+      "value": [
+        {
+          "kod": "9.37.56",
+          "trida_ochrany": "V",
+          "cena_kc_m2": 1.23,
+          "body": 11,
+          "vymera_m2": 41988.6
+        },
+        {
+          "kod": "9.67.01",
+          "trida_ochrany": "V",
+          "cena_kc_m2": 1.28,
+          "body": 15,
+          "vymera_m2": 27360.1
+        },
+        {
+          "kod": "9.50.11",
+          "trida_ochrany": "III",
+          "cena_kc_m2": 2.34,
+          "body": 25,
+          "vymera_m2": 16761.9
+        },
+        {
+          "kod": "9.36.54",
+          "trida_ochrany": "V",
+          "cena_kc_m2": 1.28,
+          "body": 15,
+          "vymera_m2": 4713.6
+        },
+        {
+          "kod": "9.36.04",
+          "trida_ochrany": "II",
+          "cena_kc_m2": 2.25,
+          "body": 20,
+          "vymera_m2": 69.7
+        }
+      ],
+      "source": "bpej",
+      "note": null
+    },
+    {
+      "id": "bpej.tridy_ochrany_pct",
+      "label": "Třídy ochrany ZPF – podíl výměry (%)",
+      "value": {
+        "II": 0.1,
+        "III": 18.4,
+        "V": 81.5
+      },
+      "source": "bpej",
+      "note": null
+    },
+    {
+      "id": "bpej.nejvyssi_trida",
+      "label": "Nejpřísnější třída ochrany ZPF na parcele",
+      "value": "II",
+      "source": "bpej",
+      "note": null
+    },
+    {
+      "id": "bpej.body_vazeny_prumer",
+      "label": "Bodová výnosnost (6–100), vážený průměr",
+      "value": 15.0,
+      "source": "bpej",
+      "note": null
+    },
+    {
+      "id": "bpej.cena_kc_m2_vazeny_prumer",
+      "label": "Základní (úřední) cena půdy dle BPEJ, Kč/m², vážený průměr",
+      "value": 1.45,
+      "source": "bpej",
+      "note": "Úřední cena dle vyhlášky, NE tržní cena. Tržní ceny zemědělské půdy bývají násobně vyšší."
+    },
+    {
+      "id": "lpis.pokryti_pct",
+      "label": "Podíl parcely evidovaný v LPIS (obhospodařovaný)",
+      "value": 87.2,
+      "source": "lpis",
+      "note": null
+    },
+    {
+      "id": "lpis.uzivatele",
+      "label": "Uživatelé dílů půdních bloků (typ / název PO)",
+      "value": [
+        "fyzická osoba"
+      ],
+      "source": "lpis",
+      "note": "Uživatel v LPIS ≠ vlastník. Pokud vlastník nehospodaří sám, jde typicky o pacht."
+    },
+    {
+      "id": "lpis.dily",
+      "label": "Díly půdních bloků zasahující parcelu",
+      "value": [
+        {
+          "dpb": "6901/30 630-1100",
+          "kultura": "trvalý travní porost",
+          "uzivatel": "fyzická osoba",
+          "rezim": "Konvenční hospodaření",
+          "eroze": "erozně neohrožená (NEO)",
+          "vymera_dpb_ha": 1.33,
+          "prekryv_pct": 0.0,
+          "platny_od": "2025-01-31"
+        },
+        {
+          "dpb": "6901/33 630-1100",
+          "kultura": "standardní orná půda",
+          "uzivatel": "fyzická osoba",
+          "rezim": "Konvenční hospodaření",
+          "eroze": "erozně neohrožená (NEO)",
+          "vymera_dpb_ha": 1.73,
+          "prekryv_pct": 0.3,
+          "platny_od": "2025-01-15"
+        },
+        {
+          "dpb": "6901/6 630-1100",
+          "kultura": "standardní orná půda",
+          "uzivatel": "fyzická osoba",
+          "rezim": "Konvenční hospodaření",
+          "eroze": "mírně erozně ohrožená (MEO-NR)",
+          "vymera_dpb_ha": 4.41,
+          "prekryv_pct": 0.5,
+          "platny_od": "2025-01-15"
+        },
+        {
+          "dpb": "6901/15 630-1100",
+          "kultura": "trvalý travní porost",
+          "uzivatel": "fyzická osoba",
+          "rezim": "Konvenční hospodaření",
+          "eroze": "silně erozně ohrožená (SEO)",
+          "vymera_dpb_ha": 9.79,
+          "prekryv_pct": 86.4,
+          "platny_od": "2025-01-15"
+        }
+      ],
+      "source": "lpis",
+      "note": null
+    },
+    {
+      "id": "ochrana.vzchu",
+      "label": "Velkoplošné ZCHÚ (NP, CHKO)",
+      "value": [
+        {
+          "nazev": "CHKO Žďárské vrchy",
+          "prekryv_pct": 100.0,
+          "prekryv_m2": 90893.9
+        }
+      ],
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "ochrana.vzchu_zona",
+      "label": "Zóna VZCHÚ",
+      "value": [
+        {
+          "nazev": "CHKO Žďárské vrchy – zóna III",
+          "prekryv_pct": 71.9,
+          "prekryv_m2": 65311.1
+        },
+        {
+          "nazev": "CHKO Žďárské vrchy – zóna II",
+          "prekryv_pct": 28.1,
+          "prekryv_m2": 25582.8
+        }
+      ],
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "ochrana.mzchu",
+      "label": "Maloplošné ZCHÚ (NPR, PR, NPP, PP)",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "ochrana.mzchu_op",
+      "label": "Ochranné pásmo MZCHÚ",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "ochrana.natura_po",
+      "label": "Natura 2000 – ptačí oblast",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "ochrana.natura_evl",
+      "label": "Natura 2000 – evropsky významná lokalita",
+      "value": "nezasahuje",
+      "source": "aopk",
+      "note": null
+    },
+    {
+      "id": "zaplavy.nejhorsi",
+      "label": "Nejrizikovější zasažené záplavové pásmo",
+      "value": "mimo záplavová území",
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "zaplavy.aktivni_zona_pct",
+      "label": "Aktivní zóna záplavového území – podíl parcely (%)",
+      "value": 0,
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "zaplavy.q5_pct",
+      "label": "Záplavové území Q5 – podíl parcely (%)",
+      "value": 0,
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "zaplavy.q20_pct",
+      "label": "Záplavové území Q20 – podíl parcely (%)",
+      "value": 0,
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "zaplavy.q100_pct",
+      "label": "Záplavové území Q100 – podíl parcely (%)",
+      "value": 0,
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "zaplavy.q500_pct",
+      "label": "Záplavové území Q500 – podíl parcely (%)",
+      "value": 0,
+      "source": "vuv",
+      "note": null
+    },
+    {
+      "id": "tvar.vymera_geom_m2",
+      "label": "Výměra z geometrie (m²)",
+      "value": 90894,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "tvar.kompaktnost",
+      "label": "Kompaktnost tvaru (1 = kruh, <0.3 = protáhlý/členitý)",
+      "value": 0.43,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "tvar.efektivni_sirka_m",
+      "label": "Efektivní šířka parcely (m)",
+      "value": 152.4,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "tvar.delka_m",
+      "label": "Délka (delší strana opsaného obdélníku, m)",
+      "value": 596.4,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "tvar.uzky_pruh",
+      "label": "Úzký pruh (efektivní šířka < 20 m)",
+      "value": false,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "tvar.casti",
+      "label": "Počet samostatných částí geometrie",
+      "value": 1,
+      "source": "geometrie",
+      "note": null
+    },
+    {
+      "id": "pristup.komunikace",
+      "label": "Sousedí s parcelou komunikace (silnice / ostatní komunikace)",
+      "value": false,
+      "source": "cuzk_wfs",
+      "note": "Odvozeno z katastru. Nezaručuje fyzickou sjízdnost ani veřejný přístup (komunikace může být soukromá)."
+    },
+    {
+      "id": "pristup.sousedni_komunikace",
+      "label": "Sousední komunikace",
+      "value": "žádné",
+      "source": "cuzk_wfs",
+      "note": null
+    },
+    {
+      "id": "okoli.sousede_dle_vyuziti_m",
+      "label": "Délka společné hranice se sousedy dle využití (m)",
+      "value": {
+        "Trvalý travní porost": 432.4,
+        "Lesní pozemek": 658.6,
+        "Orná půda": 543.1
+      },
+      "source": "cuzk_wfs",
+      "note": null
+    }
+  ],
+  "geometry_wkt": "POLYGON ((-636374.25 -1109406.03, -636365.31 -1109338.69, -636361.75 -1109311.83, -636357.81 -1109282.09, -636351.4 -1109221.54, -636383.93 -1109178.9, -636385.65 -1109159.53, -636390.49 -1109155.88, -636388.17 -1109122.22, -636404.22 -1109114.37, -636409.7 -1109098.56, -636483.38 -1109080.42, -636589 -1108951.6, -636644.55 -1109002.49, -636708.15 -1109060.34, -636730.64 -1109080.78, -636721.34 -1109154.15, -636544.06 -1109155.58, -636507.53 -1109284.52, -636487.25 -1109531.65, -636386.73 -1109527.94, -636374.25 -1109406.03))",
+  "ortofoto_path": "evals/cases/02_ttp_vysocina/ortofoto.png"
+}

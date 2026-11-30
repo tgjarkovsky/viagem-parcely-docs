@@ -1,0 +1,118 @@
+{
+  "parcel": "Klíčov u Mrákova (666238) – 5103",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Parcela 5103 je úzký pruh dlouhý asi 1,26 km a široký 8,4 m. V katastru je vedená jako ostatní plocha, způsob využití ostatní komunikace. Na ortofotu jde o polní cestu mezi bloky orné půdy a TTP. Je mimo profil zemědělské a lesní půdy a samostatně se nedá obhospodařovat, proto NEZAJEM. Údaj, že 58 % parcely leží v LPIS, pravděpodobně znamená, že družstvo obdělává i část cesty nebo se bloky s cestou překrývají.",
+    "parcel_category": "ostatni_plocha",
+    "actual_use_observed": "Na ortofotu je dlouhý úzký pruh vedoucí po hranici polí, tedy polní cesta. Podél něj je orná půda a travní porost. Žádná zástavba na parcele není. Díly půdních bloků z LPIS (orná půda a TTP, uživatel ZOD Mrákov) zasahují 58 % parcely, cesta tedy pravděpodobně částečně splývá s obdělávanými bloky.",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 1,
+        "rationale": "Ostatní plocha s využitím komunikace, BPEJ se neuplatňuje. Parcela je neprodukční.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Úzký pruh široký 8,4 m a dlouhý 1,26 km s kompaktností 0,02. Samostatně se nedá obhospodařovat, slouží jako cesta.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Běžná KN parcela, ale cesta obvykle slouží k přístupu okolních pozemků. Plomby ani ochrana nejsou k dispozici, protože API KN neodpovědělo.",
+        "fact_refs": [
+          "mapa.zpusob_vyuziti",
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 4,
+        "rationale": "Parcela je mimo ZCHÚ, Natura i záplavová území. Zasahující bloky LPIS jsou mírně až silně erozně ohrožené.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Cesta v poli bez návaznosti na zástavbu. Bez územního plánu nelze doložit jiné využití.",
+        "fact_refs": [
+          "mapa.zpusob_vyuziti",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MIMO_PROFIL_KOMUNIKACE",
+        "severity": "vysoka",
+        "description": "Parcela je ostatní plocha vedená jako ostatní komunikace, tedy polní cesta. Nejde o zemědělskou ani lesní půdu.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "UZKY_PRUH",
+        "severity": "vysoka",
+        "description": "Pruh je široký 8,4 m a dlouhý 1,26 km. Není samostatně obhospodařovatelný a leží mezi cizími pozemky.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost"
+        ]
+      },
+      {
+        "code": "LPIS_PREKRYV_CESTA",
+        "severity": "nizka",
+        "description": "58 % parcely je v LPIS jako orná půda a TTP družstva, ačkoli je v KN komunikace. Pravděpodobně jde o obdělávání nebo překryv bloků a cesty.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.dily",
+          "lpis.uzivatele"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN (ochrana, plomby, LV)",
+        "why_it_matters": "Neověřeno, zda je cesta veřejná nebo má omezení. Verdikt NEZAJEM to ale pravděpodobně nezmění.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a zopakovat dotaz, případně LV z Nahlížení do KN."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Parcelu nevykupovat, je to polní cesta mimo investiční profil.",
+      "Pokud by měl tým zájem o okolní zemědělské parcely, posuzovat je samostatně."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:14:26+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 32.9,
+    "cost_usd_equiv": 0.0690444,
+    "num_turns": 4,
+    "image": true
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "parcel": "Přísnotice (736261) – 753/30",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "AKTIVNI_ZONA_ZAPLAV",
+      "severity": "vysoka",
+      "message": "100.0 % parcely leží v aktivní zóně záplavového území.",
+      "fact_refs": [
+        "zaplavy.aktivni_zona_pct"
+      ],
+      "verdict_cap": "PROVERIT"
+    },
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    },
+    {
+      "code": "UZKY_PRUH",
+      "severity": "stredni",
+      "message": "Úzký pruh (efektivní šířka 3.6 m).",
+      "fact_refs": [
+        "tvar.efektivni_sirka_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Úzký pruh orné půdy (728 m², efektivní šířka 3,6 m, délka ~200 m) uprostřed obdělávaného honu, bez sousedící komunikace a celý v aktivní zóně záplav. Samostatně je prakticky neobhospodařovatelný a nesamostatný, proto NEZAJEM. Pokud by byl součástí většího balíku sousedních pozemků, lze přehodnotit.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu je parcela úzký pruh napříč obdělávaným polem, mezi dlouhými úzkými parcelami po obou stranách. Obdělává se společně se sousedy, což odpovídá LPIS (standardní orná půda). Na jednom konci sousedí s lesem. Budova tam není.",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 3,
+        "rationale": "Vážený průměr 57 bodů by odpovídal 4, ale 76,5 % je třída III a bonitu snižuje to, že pruh nelze samostatně obdělávat. Část (23,5 %) je třída II.",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct",
+          "bpej.nejvyssi_trida"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Šířka 3,6 m, výměra 728 m², žádná sousedící komunikace. Samostatně prakticky nehospodařitelný, použitelný jen spolu se sousedy.",
+        "fact_refs": [
+          "tvar.uzky_pruh",
+          "tvar.efektivni_sirka_m",
+          "mapa.vymera_m2",
+          "pristup.komunikace",
+          "tvar.kompaktnost"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Běžná KN parcela, ale API KN nebylo dostupné (plomby a ochrana neznámé) a chybí zajištěný přístup. Vlastnictví a břemena ve vstupu nejsou.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      },
+      "omezeni": {
+        "value": 1,
+        "rationale": "100 % parcely leží v aktivní zóně záplavového území. ZCHÚ ani Natura nezasahují, eroze je nízká.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.nejhorsi",
+          "ochrana.natura_evl",
+          "ochrana.mzchu"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Pole uvnitř honu, ne u zástavby. Aktivní zóna záplav navíc brání zástavbě.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "zaplavy.aktivni_zona_pct"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "AKTIVNI_ZONA_ZAPLAV",
+        "severity": "vysoka",
+        "description": "Celá parcela leží v aktivní zóně záplavového území, kde platí přísná omezení (zákaz staveb, omezení zásahů do terénu).",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      {
+        "code": "UZKY_PRUH",
+        "severity": "vysoka",
+        "description": "Efektivní šířka 3,6 m při délce ~200 m. Pruh nelze samostatně obdělávat a je využitelný jen spolu se sousedy. Hodnota pro jiného než sousedního hospodáře je minimální.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.uzky_pruh",
+          "tvar.kompaktnost"
+        ]
+      },
+      {
+        "code": "BEZ_PRISTUPU",
+        "severity": "stredni",
+        "description": "Parcela podle katastru nesousedí s žádnou komunikací. Přístup vede jen přes cizí pozemky, což je u polí v honu běžné, ale právně není zajištěn.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "pristup.sousedni_komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      },
+      {
+        "code": "UZIVATEL_FO",
+        "severity": "nizka",
+        "description": "Parcelu v LPIS užívá fyzická osoba, pravděpodobně jde o pacht nebo hospodaření souseda. Bez dalších údajů nevíme, zda je pacht smluvně podložený. Pokrytí LPIS je 98,4 %.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "lpis.pokryti_pct"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Pruh je zemědělsky využitelný jako součást honu a hospodařící soused o něj může mít zájem (pacht nebo odprodej). Pro Viagem je to ale spíš okrajová položka, zajímavá jen v balíku s navazujícími pozemky.",
+        "fact_refs": [
+          "lpis.dily",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Vlastník, spoluvlastnické podíly, plomby, zástavy, věcná břemena a ochrana z KN (API KN nebylo dostupné)",
+        "why_it_matters": "Bez nich nelze posoudit právní čistotu. Podíly a břemena mohou prodej znemožnit.",
+        "how_to_obtain": "Výpis z LV z katastru nemovitostí (nahlížení do KN) nebo doplnění CUZK_API_KEY."
+      },
+      {
+        "what": "Pachtovní vztah s uživatelem v LPIS",
+        "why_it_matters": "Určuje, zda parcela přináší výnos z pachtu a jak volně lze s ní nakládat.",
+        "how_to_obtain": "Dotaz na vlastníka, případně na uživatele zapsaného v LPIS."
+      },
+      {
+        "what": "Vlastnictví okolních pozemků",
+        "why_it_matters": "Pruh má smysl jen jako součást většího celku, případně pro sousedního hospodáře.",
+        "how_to_obtain": "Výpisy z KN k sousedním parcelám, které ve výřezu na ortofotu soused s pruhem."
+      },
+      {
+        "what": "Územní plán a vodoprávní omezení v aktivní zóně",
+        "why_it_matters": "Upřesní možnosti využití. Aktivní zóna zástavbu v zásadě vylučuje.",
+        "how_to_obtain": "Územní plán obce Přísnotice a vyjádření vodoprávního úřadu."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Samostatný výkup neřešit.",
+      "Pokud je pruh součástí nabídky většího balíku sousedních parcel, přehodnotit jako příslušenství celku.",
+      "Při dalším zájmu ověřit LV (vlastník, podíly, plomby, břemena).",
+      "Zjistit vztah uživatele v LPIS k vlastníkovi a existenci pachtu."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T18:55:54+00:00",
+    "prompt_version": "a73a7854",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 43.6,
+    "cost_usd_equiv": 0.0798791,
+    "num_turns": 4,
+    "image": true
+  }
+}

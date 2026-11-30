@@ -1,0 +1,182 @@
+{
+  "parcel": "Němčice u Kolína (616451) – 477/7",
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Kompaktní orná půda 3,25 ha, bez ochranných omezení a záplav, obhospodařovaná dvěma uživateli (pravděpodobně pacht). Asi 22 % výměry je půda I. třídy (91 bodů), zbytek slabší IV. třída (36 bodů), průměr 48 bodů. Parcela nesousedí s komunikací a API KN chybělo, proto doporučuji ověřit přístup, pachty a vlastníka. Jinak je to dobrý kandidát k oslovení vlastníka.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Většina parcely je obdělávaná orná půda s viditelnými stopami po technice. Nejsevernější úzký pás u horní hranice je travnatý a vypadá neobdělávaně, což odpovídá 87,5% pokrytí v LPIS. Na parcele není budova. V okolí jsou pole, jezdecký areál s kolbištěm a zástavba. Jižně od parcely vede nadzemní vedení.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 3,
+        "rationale": "Vážený průměr 48 bodů spadá do pásma 40–54. Smíšená parcela: 22 % třída I (91 b.) a 78 % třída IV (36 b.).",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 4,
+        "rationale": "Kompaktní parcela 3,25 ha, šířka asi 127 m, jedna část, převážně v LPIS. Slevu dává chybějící přístup z komunikace.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "tvar.efektivni_sirka_m",
+          "tvar.casti",
+          "pristup.komunikace",
+          "lpis.pokryti_pct"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Běžná KN parcela, ale API KN chybělo, takže plomby ani ochrana z KN nejsou ověřeny. Chybí zajištěný přístup.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "pristup.komunikace"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Mimo ZCHÚ, Natura 2000 i záplavová území, eroze v LPIS NEO.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 2,
+        "rationale": "Parcela je v poli, ale hraničí s areálem sportoviště a zástavbou. Bez územního plánu nelze říct víc než drobný potenciál.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+        "severity": "nizka",
+        "description": "Parcela podle katastru nesousedí s komunikací. U polí uvnitř honu je to běžné, ale přístup vede přes cizí pozemky a může komplikovat samostatný prodej nebo změnu uživatele. Na ortofotu je vidět polní cesta u severní hranice.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "PACHT_DVA_UZIVATELE",
+        "severity": "stredni",
+        "description": "Půdu v LPIS užívají dvě firmy (PROTECO AGRO 75,8 %, ZOD Zálabí 11,7 %). Jde pravděpodobně o pachty, které omezují volné nakládání. Vlastník ani smlouvy nejsou známy.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "lpis.dily"
+        ]
+      },
+      {
+        "code": "CAST_MIMO_LPIS",
+        "severity": "nizka",
+        "description": "Asi 12,5 % parcely není v LPIS. Na ortofotu jde o travnatý pás na severu. Není jasné, kdo ho užívá.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "SMISENA_BONITA",
+        "severity": "nizka",
+        "description": "Většina plochy je IV. třída s 36 body, kvalitní půda I. třídy tvoří jen 22 %. Hodnota tak záleží na rozložení bonity.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.kody"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Pachtovné od stávajících uživatelů zajišťuje výnos z investice.",
+        "fact_refs": [
+          "lpis.uzivatele"
+        ]
+      },
+      {
+        "description": "Podíl 22 % půdy I. třídy (91 bodů) zvyšuje kvalitu parcely. Parcela je kompaktní a vhodná pro velkovýrobu.",
+        "fact_refs": [
+          "bpej.kody",
+          "tvar.kompaktnost",
+          "tvar.efektivni_sirka_m"
+        ]
+      },
+      {
+        "description": "Sousedství zástavby a sportovního areálu může časem dát drobný potenciál nad zemědělské využití. Bez územního plánu to nelze potvrdit.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Vlastník, spoluvlastnické podíly, plomby, věcná břemena a zástavy (API KN nebylo k dispozici, LV není ve vstupu)",
+        "why_it_matters": "Určuje, zda lze parcelu koupit a s jakým zatížením.",
+        "how_to_obtain": "Výpis z LV z Nahlížení do KN nebo zapnout API KN (CUZK_API_KEY)."
+      },
+      {
+        "what": "Pachtovní smlouvy se dvěma uživateli (doba, cena, výpověď)",
+        "why_it_matters": "Ovlivňují výnos a možnost nakládat s parcelou.",
+        "how_to_obtain": "Zeptat se vlastníka a uživatelů PROTECO AGRO s.r.o. a ZOD Zálabí, a.s."
+      },
+      {
+        "what": "Právní zajištění přístupu k parcele",
+        "why_it_matters": "Parcela nesousedí s komunikací, přístup vede přes cizí pozemky.",
+        "how_to_obtain": "Zjistit z katastrální mapy, jaké parcely a cesty vedou k parcele, případně jejich vlastníky a břemena."
+      },
+      {
+        "what": "Územní plán",
+        "why_it_matters": "Potvrdí, zda parcela zůstane zemědělská a zda má upside u zástavby.",
+        "how_to_obtain": "Územní plán obce Němčice, web obce nebo stavební úřad."
+      },
+      {
+        "what": "Vliv nadzemního vedení jižně od parcely",
+        "why_it_matters": "Ochranné pásmo a případné břemeno mohou omezit využití.",
+        "how_to_obtain": "Dotaz u provozovatele vedení a ověření v LV."
+      }
+    ],
+    "verdict": "ZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Stáhnout LV a zjistit vlastníka, podíly, plomby, břemena a zástavy.",
+      "Ověřit pachtovní smlouvy s PROTECO AGRO a ZOD Zálabí (doba, cena, výpověď).",
+      "Zjistit, jak je zajištěn přístup k parcele přes sousední pozemky.",
+      "Zkontrolovat územní plán a ochranné pásmo vedení.",
+      "Oslovit vlastníka s nabídkou výkupu."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T18:52:25+00:00",
+    "prompt_version": "a73a7854",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 51.3,
+    "cost_usd_equiv": 0.10815079999999999,
+    "num_turns": 4,
+    "image": true
+  }
+}

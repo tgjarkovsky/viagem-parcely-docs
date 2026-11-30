@@ -1,0 +1,161 @@
+{
+  "parcel": "Přísnotice (736261) – 753/30",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "AKTIVNI_ZONA_ZAPLAV",
+      "severity": "vysoka",
+      "message": "100.0 % parcely leží v aktivní zóně záplavového území.",
+      "fact_refs": [
+        "zaplavy.aktivni_zona_pct"
+      ],
+      "verdict_cap": "PROVERIT"
+    },
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    },
+    {
+      "code": "UZKY_PRUH",
+      "severity": "stredni",
+      "message": "Úzký pruh (efektivní šířka 3.6 m).",
+      "fact_refs": [
+        "tvar.efektivni_sirka_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Úzký pruh orné půdy (728 m², šířka cca 3,6 m, délka 200 m) uvnitř velkého honu, bez přístupu z komunikace a celý v aktivní zóně záplavového území. Samostatně je prakticky neobhospodařovatelný a pro investora nemá smysl, proto NEZAJEM.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu je pruh orné půdy mezi dlouhými úzkými parcelami uprostřed velkého honu (LPIS 98,4 %, orná půda, fyzická osoba). Obhospodařuje se spolu se sousedy, bez viditelné hranice. Na parcele není zástavba ani les.",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 4,
+        "rationale": "Vážený průměr 57 bodů, převaha třídy III (76,5 %), část II.",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Pruh široký 3,6 m a dlouhý 200 m, kompaktnost 0,05, bez sousedství s komunikací. Samostatně ho nelze obdělávat.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.kompaktnost",
+          "tvar.uzky_pruh",
+          "pristup.komunikace",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Běžná parcela KN, ale plomby a ochrana z API KN nejsou k dispozici.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.druh_pozemku"
+        ]
+      },
+      "omezeni": {
+        "value": 1,
+        "rationale": "100 % parcely leží v aktivní zóně záplavového území. ZCHÚ ani Natura parcelu nezasahují.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "ochrana.natura_evl",
+          "ochrana.mzchu"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela leží uvnitř polí, bez zástavby. Aktivní zóna záplav další využití vylučuje.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "AKTIVNI_ZONA_ZAPLAV",
+        "severity": "vysoka",
+        "description": "Celá parcela leží v aktivní zóně záplavového území, kde platí přísná omezení.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      {
+        "code": "UZKY_PRUH",
+        "severity": "vysoka",
+        "description": "Efektivní šířka 3,6 m při délce 201 m. Pozemek je nesamostatný a využitelný jen společně se sousedními parcelami v honu.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.uzky_pruh",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "BEZ_PRISTUPU",
+        "severity": "nizka",
+        "description": "Parcela nesousedí s žádnou komunikací. V honu je to běžné, ale právně jde o pozemek bez zajištěného přístupu.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      },
+      {
+        "code": "MALA_VYMERA",
+        "severity": "stredni",
+        "description": "Výměra 728 m² je pro samostatnou investici nesmyslně malá.",
+        "fact_refs": [
+          "mapa.vymera_m2"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Pozemek hospodaří fyzická osoba společně s okolním honem, je tedy pravděpodobně propachtovaný. Mohl by mít smysl jen jako doplněk při koupi sousedních parcel nebo většího celku.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Ochrana, BPEJ z KN, plomby a LV z API KN",
+        "why_it_matters": "Bez nich nelze ověřit právní stav. Verdikt to ale neotočí.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit dotaz znovu, nebo prověřit LV na nahlížení do KN."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Samostatně neoslovovat. Řešit jen jako součást nákupu sousedních parcel v honu.",
+      "Pokud by se nákup zvažoval, ověřit LV, pacht a břemena.",
+      "Prověřit u správce toku dopad aktivní zóny záplav na hospodaření."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:10:48+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 33.9,
+    "cost_usd_equiv": 0.08723540000000002,
+    "num_turns": 4,
+    "image": true
+  }
+}

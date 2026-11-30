@@ -1,0 +1,163 @@
+{
+  "parcel": "Hašlovice (781193) – 615/5",
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Kompaktní orná půda o výměře 12,8 ha, 98 % v LPIS, bez Natury, ZCHÚ i záplav. Půda je ale slabá: asi 76 % výměry je třída V a vážený průměr je jen 14,7 bodu. Velká výměra a propachtování dvěma uživateli ji dělají použitelnou pro investora, proto stojí za oslovení vlastníka. Chybějící přístup ke komunikaci je u pole uvnitř honu běžný a řeší se přes sousední pozemky.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu je převážně travnatá zemědělská plocha, v LPIS vedená jako orná půda (74 %) a TTP (24 %). V severovýchodním rohu je malý pruh lesního porostu (několik procent výměry) a malá louka. Lesík leží uvnitř parcely, zástavba tam není.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Převaha třídy V (76 %) a vážený průměr 14,7 bodu. Třída I tvoří asi 21 % výměry, ale i tam je jen 24 bodů.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 4,
+        "rationale": "Velká kompaktní parcela, 12,8 ha, 98 % v LPIS, aktivně obhospodařovaná. Jediným problémem je, že nesousedí s komunikací.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "lpis.pokryti_pct",
+          "tvar.efektivni_sirka_m",
+          "pristup.komunikace",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Běžná KN parcela bez zjištěné zvláštní ochrany. API KN ale chybí, takže plomby a ochranu z KN neznáme. Parcela nemá zajištěný přístup z komunikace.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "pristup.komunikace",
+          "ochrana.natura_evl"
+        ]
+      },
+      "omezeni": {
+        "value": 4,
+        "rationale": "Mimo ZCHÚ, Natura i záplavy. Část parcely, přibližně čtvrtina výměry, je silně erozně ohrožená (TTP díl).",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Bez územního plánu je využití jen zemědělské. Parcela leží uvnitř honu, k zástavbě se přímo nepřimyká.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+        "severity": "nizka",
+        "description": "Parcela podle KN nesousedí s komunikací. Přístup vede přes sousední pozemky, což je u polí uvnitř honu běžné. Při samostatném prodeji nebo změně uživatele může být přístup problém.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "pristup.sousedni_komunikace"
+        ]
+      },
+      {
+        "code": "SLABA_BONITA",
+        "severity": "nizka",
+        "description": "Převaha třídy ochrany V, asi 76 % výměry, a nízká bodová výnosnost, což omezuje výnos z pachtu i hodnotu půdy. Úřední cena 2,08 Kč/m² není tržní cena.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer",
+          "bpej.cena_kc_m2_vazeny_prumer"
+        ]
+      },
+      {
+        "code": "EROZE_SEO",
+        "severity": "nizka",
+        "description": "Díl s TTP, asi 24 % parcely, je silně erozně ohrožený. Mírná eroze je i na orné části.",
+        "fact_refs": [
+          "lpis.dily"
+        ]
+      },
+      {
+        "code": "ROZDIL_KN_LPIS_KULTURA",
+        "severity": "nizka",
+        "description": "KN vede celou parcelu jako ornou půdu, LPIS má 24 % jako TTP. Na ortofotu je v severovýchodním cípu malý lesní pruh. Jde o běžný rozdíl evidence bez vlivu na verdikt.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "lpis.dily",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "VICE_UZIVATELU_PACHT",
+        "severity": "nizka",
+        "description": "Parcelu užívají dvě firmy, AGROCON Kájov a SUTERA. Je pravděpodobně propachtovaná, což je pro investora plus, ale omezuje volné nakládání.",
+        "fact_refs": [
+          "lpis.uzivatele"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Velká souvislá výměra 12,8 ha s ověřeným obhospodařováním (98 % v LPIS). Parcela generuje pachtovní výnos a lze ji spojit s navazujícími pozemky.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "lpis.pokryti_pct",
+          "lpis.uzivatele"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN: plomby, ochrana, BPEJ z KN, LV",
+        "why_it_matters": "Nelze vyloučit plombu nebo zvláštní ochranu. Zdroj byl přeskočen.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a opakovat dotaz, případně stáhnout LV z Nahlížení do KN."
+      },
+      {
+        "what": "Přesná výměra lesního pruhu uvnitř parcely",
+        "why_it_matters": "Podle ortofota je malý, ale potvrdil by drobnost rozporu KN a skutečnosti.",
+        "how_to_obtain": "Překrýt geometrii parcely s ortofotem v GIS nebo ověřit v KN, zda se na části nevede lesní pozemek."
+      }
+    ],
+    "verdict": "ZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Stáhnout LV: vlastníci, spoluvlastnické podíly, plomby, věcná břemena a zástavy.",
+      "Zjistit pachtovní smlouvy s AGROCON Kájov a SUTERA: doba, výše pachtu, výpovědní podmínky.",
+      "Ověřit právní přístup na parcelu přes sousední pozemky (služebnost, polní cesty).",
+      "Doplnit data z API KN (ochrana, BPEJ z KN) a ověřit výměru lesního pruhu.",
+      "Zjistit v územním plánu obce Hašlovice funkční využití pozemku."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:14:48+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 23.7,
+    "cost_usd_equiv": 0.039421399999999995,
+    "num_turns": 3,
+    "image": true
+  }
+}

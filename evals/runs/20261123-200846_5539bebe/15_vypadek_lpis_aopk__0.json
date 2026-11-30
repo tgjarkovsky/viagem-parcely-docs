@@ -1,0 +1,153 @@
+{
+  "parcel": "Němčice u Kolína (616451) – 477/7",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    },
+    {
+      "code": "VYPADEK_ZDROJE",
+      "severity": "stredni",
+      "message": "Zdroje nedostupné: lpis, aopk. Vyhodnocení je neúplné.",
+      "fact_refs": [],
+      "verdict_cap": "PROVERIT"
+    }
+  ],
+  "assessment": {
+    "summary": "Kompaktní orná půda 3,25 ha, na ortofotu obdělávané pole. Půda je smíšená: 22 % třída I (91 b.) a 78 % třída IV (36 b.), vážený průměr 48 b. Mimo záplavy. LPIS a AOPK nedodaly data, takže verdikt je podle tvrdého flagu omezen na PROVERIT. Před oslovením vlastníka je třeba ověřit Natura/ZCHÚ a uživatele/kulturu v LPIS. Pokud tam nic nevyjde, jde o zajímavou parcelu.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu je obdělávané pole se stopami pojezdů, bez zástavby, lesa a vody. Na severu je úzký travnatý okraj u jízdárny. Těsně pod jižní hranicí vede elektrické vedení se sloupem. LPIS nelze ověřit.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 3,
+        "rationale": "Vážený průměr 48 bodů (pásmo 40–54). Třída I na 22 % výměry kvalitu zvedá, ale převažuje třída IV (78 %).",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 4,
+        "rationale": "Kompaktní tvar, 3,25 ha, šířka asi 127 m, obdělávané pole. Jediný problém je, že parcela nesousedí s komunikací. Přítomnost v LPIS nelze ověřit.",
+        "fact_refs": [
+          "tvar.kompaktnost",
+          "tvar.efektivni_sirka_m",
+          "mapa.vymera_m2",
+          "pristup.komunikace",
+          "ortofoto",
+          "zdroj.lpis"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Běžná parcela z katastrální mapy. Plomby a ochrana z API KN nejsou k dispozici, proto skóre nejde zvednout výš.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 3,
+        "rationale": "Záplavy jsou vyloučeny. Natura, ZCHÚ a eroze jsou neznámé, protože AOPK i LPIS neodpověděly, proto střední hodnota s nízkou jistotou.",
+        "fact_refs": [
+          "zaplavy.nejhorsi",
+          "zdroj.aopk",
+          "zdroj.lpis"
+        ]
+      },
+      "upside": {
+        "value": 2,
+        "rationale": "Parcela leží poblíž zástavby a jízdárny, ale dotýká se jí jen okrajově. Bez územního plánu nelze víc doložit.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+        "severity": "nizka",
+        "description": "Parcela podle katastru nesousedí s komunikací. U polí uvnitř honu je to běžné, přístup vede přes sousední pozemky. Právně jde o pozemek bez zajištěného přístupu.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      },
+      {
+        "code": "SMISENA_KVALITA_PUDY",
+        "severity": "nizka",
+        "description": "Většina parcely (78 %) je ve třídě ochrany IV s 36 body. Lepší třída I zabírá jen 22 %.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.kody"
+        ]
+      },
+      {
+        "code": "VEDENI_VN_NA_OKRAJI",
+        "severity": "nizka",
+        "description": "Na ortofotu je těsně pod jižní hranicí sloup elektrického vedení, který může omezovat orbu v tom místě. Do parcely zasahuje nejvýše okrajově.",
+        "fact_refs": [
+          "ortofoto"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Podíl 22 % půdy třídy I (91 bodů) je nadprůměrně kvalitní. Kompaktní blok 3,25 ha je dobře obhospodařovatelný a vhodný k propachtování.",
+        "fact_refs": [
+          "bpej.kody",
+          "tvar.kompaktnost",
+          "mapa.vymera_m2"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "LPIS: kultura, uživatel a eroze",
+        "why_it_matters": "Ukáže, zda je pole obhospodařováno, kým (pacht) a jaká je erozní ohroženost.",
+        "how_to_obtain": "Zopakovat dotaz na LPIS (eAGRI) nebo zkontrolovat v Portálu farmáře."
+      },
+      {
+        "what": "AOPK: ZCHÚ a Natura 2000",
+        "why_it_matters": "Případná ochrana území by omezila hospodaření a mohla by změnit verdikt.",
+        "how_to_obtain": "Zopakovat dotaz na AOPK nebo zkontrolovat mapu na nature.cz."
+      },
+      {
+        "what": "API KN: plomby, ochrana, LV",
+        "why_it_matters": "Plomby nebo omezení ve vlastnictví jsou z dostupných dat nezjistitelné.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a dotaz zopakovat, případně vyžádat LV z nahlížení do KN."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "nizka",
+    "next_steps": [
+      "Zopakovat dotaz na AOPK a ověřit Natura 2000 a ZCHÚ.",
+      "Zopakovat dotaz na LPIS: kdo parcelu obhospodařuje, kultura a eroze.",
+      "Doplnit API KN (plomby, ochrana) a stáhnout LV.",
+      "Po oslovení vlastníka ověřit břemena (včetně vedení VN), pacht a územní plán.",
+      "Ověřit fyzický přístup k parcele přes sousední pozemky."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:12:07+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 36.8,
+    "cost_usd_equiv": 0.08813750000000001,
+    "num_turns": 4,
+    "image": true
+  }
+}

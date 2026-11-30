@@ -1,0 +1,161 @@
+{
+  "parcel": "Rovné (742210) – 283",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "VZCHU_ZONA_I",
+      "severity": "vysoka",
+      "message": "I. zóna VZCHÚ: CHKO Žďárské vrchy – zóna III.",
+      "fact_refs": [
+        "ochrana.vzchu_zona"
+      ],
+      "verdict_cap": "PROVERIT"
+    }
+  ],
+  "assessment": {
+    "summary": "Orná půda 1,74 ha v CHKO Žďárské vrchy (zóna III), kompaktní blok uvnitř velkého obdělávaného lánu, obhospodařuje ji AGRO Rozsochy. Půda je slabá (třída III/IV, ~22 bodů). Tvrdý flag omezuje verdikt na PROVERIT. Nejde o neodstranitelné omezení, ale je třeba ověřit vlastníka, pacht a dopad režimu CHKO.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu je obdělávaná orná půda bez zástavby, součást velkého lánu se sousedními parcelami. Odpovídá KN i LPIS (standardní orná půda).",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Třída ochrany III (65 %) a IV (35 %), vážený průměr jen ~22 bodů, hluboko pod 40.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 4,
+        "rationale": "Výměra 1,74 ha (těsně pod 2 ha), jeden kompaktní celek široký ~66 m, sousedí s komunikací, 100 % v LPIS. Na ortofotu je ale součást většího lánu obdělávaného jedním uživatelem.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.efektivni_sirka_m",
+          "tvar.casti",
+          "pristup.komunikace",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "API KN neodpovědělo, takže plomby a ochrana z KN nejsou známy. Parcela je v CHKO a obhospodařuje ji cizí subjekt, tedy pravděpodobný pacht.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "lpis.uzivatele"
+        ]
+      },
+      "omezeni": {
+        "value": 3,
+        "rationale": "Celá parcela leží v CHKO (zóna III, mírnější režim). Je mimo Natura, MZCHÚ i záplavy. Eroze je mírná.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.vzchu_zona",
+          "ochrana.natura_evl",
+          "ochrana.natura_po",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela je v poli mimo zástavbu a v CHKO, využití nad zemědělské nic nenaznačuje.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ochrana.vzchu",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "CHKO_ZONA_III",
+        "severity": "stredni",
+        "description": "Celá parcela leží v CHKO Žďárské vrchy, zóna III. Tvrdý flag ji vede jako vysoké riziko a strop verdiktu je PROVERIT. Zóna III je mírnější režim a na orné půdě běžné hospodaření obvykle neomezuje. Omezení mohou být u staveb, změn kultury a zalesnění.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.vzchu_zona"
+        ]
+      },
+      {
+        "code": "PACHT_UZIVATEL",
+        "severity": "stredni",
+        "description": "Půdu obhospodařuje AGRO Rozsochy, a.s. Pravděpodobně je propachtovaná. Pro investora je to výnos z pachtu, ale omezuje to volné nakládání a záleží na délce a podmínkách smlouvy.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "lpis.dily"
+        ]
+      },
+      {
+        "code": "SLABA_PUDA",
+        "severity": "stredni",
+        "description": "Bodová výnosnost je ~22 a třídy ochrany jsou III a IV. Parcela je produkčně slabá, což omezuje pachtovné i hodnotu.",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct"
+        ]
+      },
+      {
+        "code": "CHYBI_API_KN",
+        "severity": "nizka",
+        "description": "API KN nebylo dotazováno. Plomby, ochrana z KN a list vlastnictví nejsou k dispozici.",
+        "fact_refs": [
+          "ochrana.vzchu"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Souvislý lán s jedním uživatelem může usnadnit pronájem nebo stávající pacht. Parcela je kompaktní, přístupná z komunikace a bez záplav.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "pristup.komunikace",
+          "zaplavy.nejhorsi"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Vlastník, spoluvlastnické podíly, plomby, zástavy a věcná břemena (LV)",
+        "why_it_matters": "Určuje, zda lze parcelu vůbec koupit a zda není zatížena.",
+        "how_to_obtain": "List vlastnictví z KN (dálkový přístup nebo ČÚZK API s klíčem)."
+      },
+      {
+        "what": "Pachtovní smlouva s AGRO Rozsochy, a.s.",
+        "why_it_matters": "Délka, cena a výpovědní podmínky pachtu ovlivňují výnos i možnost nakládat s pozemkem.",
+        "how_to_obtain": "Dotaz u vlastníka nebo uživatele. Zákonné předkupní právo a pacht ověřit v kupní smlouvě."
+      },
+      {
+        "what": "Podmínky CHKO Žďárské vrchy pro zónu III",
+        "why_it_matters": "Mohou omezovat změnu kultury, zalesnění nebo stavby.",
+        "how_to_obtain": "Plán péče a podmínky na stránkách AOPK/Správy CHKO ŽV."
+      },
+      {
+        "what": "Územní plán obce Rovné",
+        "why_it_matters": "Určuje, zda je možné jiné využití než zemědělské.",
+        "how_to_obtain": "Web obce nebo stavebního úřadu, případně mapový portál územního plánu."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Vyžádat LV (vlastník, podíly, plomby, zástavy, břemena).",
+      "Zjistit pachtovní smlouvu s AGRO Rozsochy, a.s. (doba, výše pachtovného).",
+      "Ověřit u Správy CHKO Žďárské vrchy, co zóna III znamená pro tuto parcelu.",
+      "Posoudit, zda je slabá půda (~22 bodů) při očekávané ceně přijatelná."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T18:54:23+00:00",
+    "prompt_version": "a73a7854",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 44.6,
+    "cost_usd_equiv": 0.101744,
+    "num_turns": 4,
+    "image": true
+  }
+}

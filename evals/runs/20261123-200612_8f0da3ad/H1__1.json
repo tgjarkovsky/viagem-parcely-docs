@@ -1,0 +1,147 @@
+{
+  "parcel": "Hrušovany u Brna (648833) – 1800/3",
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Orná půda 1,19 ha, třída ochrany II (99 %), 61 bodů, bez Natury, ZCHÚ i záplav. Obhospodařuje ji Zemědělské družstvo Hrušovany u Brna, pravděpodobně na pacht. Parcela je ale dlouhý klínovitý pruh (365 m, průměrná šířka asi 33 m) podél vodního toku a komunikace, takže se hůř obhospodařuje samostatně. Žádné riziko se závažností vysoká, takže stojí za oslovení vlastníka.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu je parcela podlouhlý pruh podél koryta toku a cesty, na východním okraji velkého lánu orné půdy. Část pruhu u toku zarůstá travou a keři, zbytek splývá s polem. V LPIS je 93,8 % parcely (standardní orná půda a úhor). Na východě sousedí se zahrádkářskou osadou. Budova na ní není.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 4,
+        "rationale": "Třída ochrany II na 99,4 % výměry, vážený průměr 61 bodů (pásmo 55–69).",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Výměra 1,19 ha je pod 2 ha a tvar je protáhlý (kompaktnost 0,25, délka 365 m). Přístup z komunikace i LPIS jsou v pořádku a pruh se obdělává společně se sousedním blokem.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "tvar.delka_m",
+          "pristup.komunikace",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 4,
+        "rationale": "Běžná parcela KN, druh pozemku orná půda. Plomby ani ochrana z API KN nejsou k dispozici, proto nejvýš 4.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 4,
+        "rationale": "Mimo ZCHÚ, Naturu i záplavová území. Na 76 % parcely je mírné erozní ohrožení (MEO).",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_evl",
+          "ochrana.natura_po",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 2,
+        "rationale": "Parcela sousedí se zahrádkářskou osadou, ale bez územního plánu nelze nic doložit. Zůstává zemědělské využití.",
+        "fact_refs": [
+          "ortofoto",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "TVAR_PRUH_U_TOKU",
+        "severity": "stredni",
+        "description": "Parcela je dlouhý klínovitý pruh (365 m, kompaktnost 0,25) podél koryta vodního toku (společná hranice 346 m). Na ortofotu je část pruhu zarostlá travou a keři. Samostatně se obdělává hůř a hranice je v terénu hůř patrná.",
+        "fact_refs": [
+          "tvar.kompaktnost",
+          "tvar.delka_m",
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "MALA_VYMERA",
+        "severity": "nizka",
+        "description": "Výměra 1,19 ha je pod hranicí 2 ha pro plně samostatné obhospodařování.",
+        "fact_refs": [
+          "mapa.vymera_m2"
+        ]
+      },
+      {
+        "code": "EROZE_MEO",
+        "severity": "nizka",
+        "description": "Na 76 % parcely je mírná erozní ohroženost (MEO-VR), což může vyžadovat protierozní opatření.",
+        "fact_refs": [
+          "lpis.dily"
+        ]
+      },
+      {
+        "code": "UZIVATEL_LPIS",
+        "severity": "nizka",
+        "description": "Půdu v LPIS užívá Zemědělské družstvo Hrušovany u Brna, pravděpodobně na pacht. Výnos z pachtu je pro investora plus, ale omezuje volné nakládání.",
+        "fact_refs": [
+          "lpis.uzivatele"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Půda třídy ochrany II s navazujícím pachtýřem (družstvo) dává stabilní výnos z pachtu.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "lpis.uzivatele"
+        ]
+      },
+      {
+        "description": "Parcela leží přímo u komunikace a sousedí s dalšími pozemky orné půdy. Je to možný doplněk při skupování sousedních pozemků.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Ochrana, BPEJ z KN, plomby a LV z API KN",
+        "why_it_matters": "Nelze ověřit plomby, zástavy a omezení zapsaná v katastru.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit dotaz znovu, nebo stáhnout LV z Nahlížení do KN."
+      },
+      {
+        "what": "Vlastník, spoluvlastnické podíly, břemena, pachtovní smlouva, územní plán",
+        "why_it_matters": "Standardní due diligence před výkupem. Pacht s družstvem ovlivní volné nakládání a cenu.",
+        "how_to_obtain": "LV z katastru, dotaz na vlastníka a družstvo, územní plán na webu obce Hrušovany u Brna."
+      }
+    ],
+    "verdict": "ZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Stáhnout LV a ověřit vlastníka, podíly, břemena a zástavy.",
+      "Zjistit u družstva, zda a za jakých podmínek parcelu pachtuje.",
+      "Zkontrolovat v terénu a v katastrální mapě hranici s korytem toku a stav zarostlého pruhu.",
+      "Ověřit v územním plánu obce funkční využití parcely.",
+      "Zvážit nabídku sousedních parcel orné půdy v lánu pro lepší obhospodařovatelnost."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:06:12+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 48.8,
+    "cost_usd_equiv": 0.1027883,
+    "num_turns": 4,
+    "image": true
+  }
+}

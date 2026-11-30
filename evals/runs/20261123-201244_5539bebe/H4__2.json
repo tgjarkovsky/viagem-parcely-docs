@@ -1,0 +1,149 @@
+{
+  "parcel": "Kožlany (672068) – 5824",
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Orná půda 1,64 ha, kompaktní a obhospodařovaná (LPIS 99,8 %, D-K zemědělská a.s., pravděpodobně pacht), s přístupem ze silnice a bez omezení. Půda je slabší: vážený průměr 38,7 bodu, 61 % výměry je ve třídě IV a 39 % ve třídě II. Je v profilu a bez vysokého rizika, takže stojí za oslovení vlastníka. Hlavní limity jsou menší výměra a nižší bonita.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu je souvislá zemědělská plocha, pravděpodobně posečená louka nebo travní porost (viditelné řady po seči). LPIS ji vede jako ornou půdu. Mezi KN a skutečností není podstatný rozpor. Parcela sousedí se silnicí na jihozápadě a s železniční tratí na východě.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Vážený průměr 38,7 bodu (pod 40) a 61 % výměry je ve třídě IV. Třída II zabírá 39 % a bonitu mírně zvedá.",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 4,
+        "rationale": "Jedna kompaktní část o šířce 80 m s přístupem ze silnice a pokrytím v LPIS. Výměra 1,64 ha je pod 2 ha a tvar je mírně členitý (výřez na severu).",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.efektivni_sirka_m",
+          "tvar.kompaktnost",
+          "pristup.komunikace",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Běžná KN parcela bez zjištěné ochrany mimo ZPF. API KN ale neodpovědělo, takže plomby nelze ověřit.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.druh_pozemku"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Parcela je mimo ZCHÚ, Natura 2000 i záplavová území a eroze je nízká (NEO).",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela leží v poli mimo zástavbu a bez územního plánu se dá počítat jen se zemědělským využitím.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "SLABA_BONITA",
+        "severity": "stredni",
+        "description": "Většina parcely (61 %) je ve třídě ochrany IV a vážený průměr je jen 38,7 bodu. Úřední cena 6,77 Kč/m² je nižší, ale není to tržní cena.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer",
+          "bpej.cena_kc_m2_vazeny_prumer"
+        ]
+      },
+      {
+        "code": "PACHT_LPIS",
+        "severity": "nizka",
+        "description": "Půdu obhospodařuje D-K zemědělská a.s., pravděpodobně jako pachtýř. Pro investora je to spíš výnos z pachtu, ale omezuje to volné nakládání.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "lpis.pokryti_pct"
+        ]
+      },
+      {
+        "code": "DRUH_KN_VS_LPIS",
+        "severity": "nizka",
+        "description": "Na ortofotu vypadá porost jako posečená louka, zatímco KN i LPIS vedou ornou půdu. Je to běžný rozdíl v kultuře a verdikt nemění.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "lpis.dily",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "MENSI_VYMERA",
+        "severity": "nizka",
+        "description": "Výměra 1,64 ha je pod 2 ha a tvar je mírně členitý.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Výnos z pachtu od stávajícího uživatele, který hospodaří na celém půdním bloku o 3,81 ha. Parcela je v dobře obhospodařovatelném bloku a má přístup ze silnice.",
+        "fact_refs": [
+          "lpis.dily",
+          "pristup.komunikace"
+        ]
+      },
+      {
+        "description": "Možnost scelení s dalšími sousedními pozemky orné půdy, které tvoří většinu společné hranice.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN: plomby, ochrana, BPEJ z KN a list vlastnictví",
+        "why_it_matters": "Bez nich nelze vyloučit plombu ani omezení vlastnického práva.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit dotaz znovu, případně vyžádat LV z Nahlížení do KN."
+      },
+      {
+        "what": "Územní plán obce Kožlany",
+        "why_it_matters": "Rozhoduje o případném potenciálu nad rámec zemědělského využití.",
+        "how_to_obtain": "Zkontrolovat na webu obce nebo úřadu územního plánování."
+      }
+    ],
+    "verdict": "ZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Oslovit vlastníka a zjistit, zda má s D-K zemědělská a.s. pachtovní smlouvu, na jak dlouho a za jakých podmínek.",
+      "Stáhnout LV a ověřit vlastníky, podíly, plomby, zástavy a věcná břemena.",
+      "Zkontrolovat územní plán obce Kožlany.",
+      "Ověřit fyzický přístup po silnici 5928 a vliv blízké železniční tratě.",
+      "Posoudit nabídkovou cenu s ohledem na slabší bonitu (61 % třída IV)."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:14:08+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 36.5,
+    "cost_usd_equiv": 0.0733389,
+    "num_turns": 4,
+    "image": true
+  }
+}

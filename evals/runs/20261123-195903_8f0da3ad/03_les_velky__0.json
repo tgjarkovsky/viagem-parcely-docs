@@ -1,0 +1,128 @@
+{
+  "parcel": "Malá Bělá (690023) – 388",
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Velký lesní pozemek (cca 60,7 ha) v k. ú. Malá Bělá, bez zásahu do ZCHÚ a Natury, s přístupem po silnici a ostatních komunikacích. Na ortofotu zapojený jehličnatý porost s několika menšími holinami v okolí. Záplavy se týkají jen zlomku parcely (do 0,3 %). Je v profilu a bez vysokého rizika, proto ZAJEM. Standardní due diligence (LV, břemena, ÚP) proběhne po oslovení vlastníka.",
+    "parcel_category": "lesni_pozemek",
+    "actual_use_observed": "Ortofoto: převážně zapojený jehličnatý les, na okolních parcelách místy holiny po těžbě. Na vlastní parcele nejsou patrné zástavba ani zemědělské využití, což odpovídá druhu pozemku v KN.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 3,
+        "rationale": "Lesní pozemek, BPEJ se neuplatňuje. Na ortofotu převažuje zapojený porost, bez dalších dat je strop 3.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "bpej.kody",
+          "ortofoto"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 4,
+        "rationale": "Velká výměra (60 ha) a přístup z komunikací po velké části hranice. Tvar je ale velmi protáhlý (kompaktnost 0,2, délka 2,7 km, šířka cca 225 m), což u lesa není zásadní problém.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "pristup.komunikace",
+          "pristup.sousedni_komunikace",
+          "tvar.kompaktnost",
+          "tvar.delka_m",
+          "tvar.efektivni_sirka_m"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 4,
+        "rationale": "Běžná KN parcela, ochrana jen PUPFL, nezasahuje ZCHÚ ani Natura. Plomby z API KN nejsou k dispozici, vlastnictví a břemena ve vstupu nejsou.",
+        "fact_refs": [
+          "mapa.existuje",
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 4,
+        "rationale": "Mimo ZCHÚ i Natura. Záplavové území Q20 zasahuje jen cca 0,1 % parcely a aktivní zóna 0 %, tedy zanedbatelné.",
+        "fact_refs": [
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "ochrana.vzchu",
+          "zaplavy.nejhorsi",
+          "zaplavy.q20_pct",
+          "zaplavy.aktivni_zona_pct"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Rozsáhlý les mimo zástavbu, jen lesnické využití. Na jižním okraji je u parcely zástavba, ale jde o okrajový úsek.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "ZAPLAVY_Q20_OKRAJ",
+        "severity": "nizka",
+        "description": "Zanedbatelná část parcely (cca 0,1 %) leží v záplavovém území Q20, aktivní zóna se parcely netýká.",
+        "fact_refs": [
+          "zaplavy.q20_pct",
+          "zaplavy.aktivni_zona_pct"
+        ]
+      },
+      {
+        "code": "PROTAHLY_TVAR",
+        "severity": "nizka",
+        "description": "Velmi protáhlý tvar (délka 2,7 km při šířce cca 225 m) zvyšuje délku hranic. To může znamenat vyšší náklady na ochranu a vytyčení.",
+        "fact_refs": [
+          "tvar.kompaktnost",
+          "tvar.delka_m",
+          "tvar.efektivni_sirka_m"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Velký ucelený lesní celek (cca 60 ha) s přístupem z komunikací. Vhodný jako dlouhodobá lesní investice, sousedí s dalšími lesními pozemky (cca 2,4 km společné hranice).",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "pristup.sousedni_komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Stav a skladba porostu (druhy, věk, zásoba dřeva, podíl holin)",
+        "why_it_matters": "Určuje hodnotu lesa i nutné náklady na obnovu. Z ortofota ji nelze spolehlivě určit.",
+        "how_to_obtain": "Lesní hospodářský plán nebo osnova (ÚHÚL), případně prohlídka lesním hospodářem."
+      },
+      {
+        "what": "Data z API KN (plomby, způsob ochrany, LV)",
+        "why_it_matters": "Bez nich nelze potvrdit právní čistotu a případné plomby.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY nebo vyžádat výpis z LV z Nahlížení do KN."
+      }
+    ],
+    "verdict": "ZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Vyžádat LV: vlastníci, spoluvlastnické podíly, věcná břemena, zástavy.",
+      "Ověřit lesní hospodářský plán, stav porostu a případné nájemní či myslivecké smlouvy.",
+      "Zkontrolovat přístup po sousedních komunikacích (441, 437, 438), zda jsou veřejně sjízdné.",
+      "Prověřit územní plán obce, zejména jižní okraj u zástavby.",
+      "Oslovit vlastníka a zjistit cenové očekávání."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T18:59:43+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 18.4,
+    "cost_usd_equiv": 0.045984800000000006,
+    "num_turns": 3,
+    "image": true
+  }
+}

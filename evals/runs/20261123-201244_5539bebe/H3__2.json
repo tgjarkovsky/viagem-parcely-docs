@@ -1,0 +1,155 @@
+{
+  "parcel": "Luboměř (688118) – 546/1",
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Travní porost 1,36 ha na hraně lesa, z 95 % v LPIS (uživatel Zemědělská a.s. Spálov, pravděpodobně pacht), mimo chráněná území i záplavy. Půda je slabá (třída V, cca 14 bodů), silně erozně ohrožená a podle katastru bez přístupu z komunikace. Je v profilu a nemá žádné vysoké riziko, takže stojí za oslovení vlastníka. Půjde ale o levnou půdu s nízkým produkčním potenciálem.",
+    "parcel_category": "trvaly_travni_porost",
+    "actual_use_observed": "Na ortofotu je udržovaná travnatá plocha (louka nebo pastvina) bez zástavby. Na západě sousedí s lesem, na severu těsně za hranicí vede polní cesta, na východě pokračuje stejný travní porost. Odpovídá KN i LPIS.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "100 % výměry je ve třídě ochrany V, vážený průměr je asi 14 bodů, tedy hluboko pod 40 body.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Parcela je kompaktní, má 1,36 ha a je v LPIS. Podle katastru ale nesousedí s komunikací, i když na ortofotu vede polní cesta blízko severní hranice.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.efektivni_sirka_m",
+          "lpis.pokryti_pct",
+          "pristup.komunikace",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Jde o běžnou parcelu TTP. API KN neodpovědělo, takže plomby a typ evidence nejsou ověřené.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 3,
+        "rationale": "Parcela je mimo ZCHÚ, Natura i záplavy. Díl půdního bloku je ale silně erozně ohrožený.",
+        "fact_refs": [
+          "lpis.dily",
+          "ochrana.vzchu",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela leží mimo zástavbu, sousedí jen s TTP a lesem. Bez územního plánu nelze doložit víc než zemědělské využití.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "EROZE_SEO",
+        "severity": "nizka",
+        "description": "Díl půdního bloku je silně erozně ohrožený. Na travním porostu je to menší problém, ale omezuje případnou změnu kultury.",
+        "fact_refs": [
+          "lpis.dily"
+        ]
+      },
+      {
+        "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+        "severity": "nizka",
+        "description": "Podle katastru parcela nesousedí s komunikací. U polí uvnitř honu je to běžné, přístup je přes sousední pozemky. Na ortofotu je polní cesta těsně u severní hranice.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "NIZKA_BONITA",
+        "severity": "stredni",
+        "description": "Celá parcela je ve třídě ochrany V s asi 14 body. Úřední cena je kolem 1,28 Kč/m² a produkční hodnota je nízká.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer",
+          "bpej.cena_kc_m2_vazeny_prumer"
+        ]
+      },
+      {
+        "code": "PACHT_LPIS",
+        "severity": "nizka",
+        "description": "Půdu využívá Zemědělská a.s. Spálov, pravděpodobně na základě pachtu. Je to běžné a dává výnos z pachtu, ale omezuje volné nakládání s pozemkem.",
+        "fact_refs": [
+          "lpis.uzivatele"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Pozemek je využívaný stávajícím zemědělcem, takže může přinášet výnos z pachtu. Je kompaktní a navazuje na další TTP.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "lpis.pokryti_pct",
+          "tvar.kompaktnost"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN: ochrana, plomby, BPEJ z KN a LV",
+        "why_it_matters": "Nelze ověřit plomby, zjednodušenou evidenci ani zákonné omezení.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a opakovat dotaz, nebo vyžádat LV z Nahlížení do KN."
+      },
+      {
+        "what": "Vlastník, pachtovní smlouva, břemena, územní plán",
+        "why_it_matters": "Standardní due diligence, před výkupem je nutné ji provést. Pacht určuje volné nakládání s pozemkem a výnos.",
+        "how_to_obtain": "LV z katastru, dotaz na uživatele (Zemědělská a.s. Spálov), vyjádření obce k ÚP."
+      },
+      {
+        "what": "Fyzický a právní přístup k parcele",
+        "why_it_matters": "Katastr nezachycuje komunikaci, ale na ortofotu je cesta blízko severní hranice.",
+        "how_to_obtain": "Ohledání v terénu a ověření vlastnictví cesty a sousedních parcel v KN."
+      }
+    ],
+    "verdict": "ZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Stáhnout LV a ověřit vlastníka, podíly, plomby a břemena.",
+      "Zjistit u Zemědělské a.s. Spálov, jestli je pacht a za jakých podmínek.",
+      "Ověřit přístup k parcele přes severní polní cestu a přes sousední pozemky.",
+      "Zkontrolovat územní plán obce Luboměř.",
+      "Při oslovení vlastníka počítat s nízkou bonitou při nacenění."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:13:41+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 35.8,
+    "cost_usd_equiv": 0.0698953,
+    "num_turns": 4,
+    "image": true
+  }
+}

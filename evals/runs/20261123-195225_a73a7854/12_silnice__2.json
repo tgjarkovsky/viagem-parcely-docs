@@ -1,0 +1,117 @@
+{
+  "parcel": "Břežany II (614955) – 1490",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Parcela 1490 je ostatní plocha se způsobem využití „Silnice“, tedy úzký pruh (cca 13 m × 1,7 km) vedoucí mezi poli k obci. Není to zemědělská ani lesní půda, a proto je mimo profil Viagem. Verdikt je NEZAJEM.",
+    "parcel_category": "ostatni_plocha",
+    "actual_use_observed": "Ortofoto ukazuje pozemní komunikaci (silnici) mezi poli, vedoucí k zástavbě obce. Podle LPIS se cca 60 % parcely překrývá s půdními bloky orné půdy (menší překryvy, pravděpodobně okraje bloků zasahující do komunikace). Na ortofotu je parcela jako silnice patrná, takže údaj z LPIS je s největší pravděpodobností jen nepřesnost hranic bloků.",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 1,
+        "rationale": "Ostatní plocha, silnice. BPEJ se neuplatňuje, produkční půda to není.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Úzký pruh o efektivní šířce 12,7 m a délce 1,7 km, kompaktnost 0,02. Jde o komunikaci, ne o samostatně obhospodařovatelný pozemek.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost",
+          "mapa.zpusob_vyuziti"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby a ochrana z KN nejsou k dispozici, protože chybí API KN. Veřejná komunikace bývá obvykle ve vlastnictví obce nebo kraje, což ve vstupu není a je potřeba to ověřit. Samotná silnice je ale pro nákup nevhodná.",
+        "fact_refs": [
+          "mapa.zpusob_vyuziti"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Mimo ZCHÚ, Natura 2000 i záplavová území. Omezením je ale samotný charakter veřejné komunikace.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Komunikace, žádný potenciál nad rámec stávajícího využití.",
+        "fact_refs": [
+          "mapa.zpusob_vyuziti"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MIMO_PROFIL_KOMUNIKACE",
+        "severity": "vysoka",
+        "description": "Parcela je ostatní plocha se způsobem využití silnice. Není to zemědělská ani lesní půda a investičně nedává smysl.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "ROZPOR_LPIS_KN",
+        "severity": "stredni",
+        "description": "Podle LPIS je cca 60 % parcely zahrnuto do dílů půdních bloků orné půdy (uživatelé FARMA BŘEŽANY II. s.r.o. a fyzická osoba), přitom katastr eviduje silnici a ortofoto ukazuje komunikaci. Rozpor pravděpodobně vzniká nepřesným vymezením bloků nebo zemědělským záborem okraje komunikace.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.dily",
+          "mapa.zpusob_vyuziti",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "UZKY_PRUH",
+        "severity": "vysoka",
+        "description": "Efektivní šířka 12,7 m při délce téměř 1,7 km. Parcela je prakticky nesamostatná.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Vlastník, plomby, věcná břemena a ochrana z KN (API KN nebylo dostupné)",
+        "why_it_matters": "U komunikace jde nejspíš o veřejný majetek. Pro rozhodnutí je to ale druhotné, protože parcela je mimo profil.",
+        "how_to_obtain": "Výpis z katastru nemovitostí (list vlastnictví) pro parcelu 1490, k. ú. Břežany II. Nebo doplnit CUZK_API_KEY."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Parcelu dál neřešit, je to silnice a leží mimo profil Viagem.",
+      "Pokud tým zajímá okolní orná půda, posoudit sousední parcely orné půdy samostatně.",
+      "Pokud jde o ověření rozporu s LPIS, nechat si v KN zkontrolovat vlastníka a skutečný průběh komunikace."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T18:57:13+00:00",
+    "prompt_version": "a73a7854",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 16.8,
+    "cost_usd_equiv": 0.030134,
+    "num_turns": 3,
+    "image": true
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "parcel": "Luboměř (688118) – 546/1",
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Trvalý travní porost 1,36 ha, který obhospodařuje Zemědělská a.s. Spálov (pravděpodobně pacht). Půda je slabá (třída ochrany V, cca 14 bodů) a silně erozně ohrožená, ale bez Natury, ZCHÚ a záplav. Je v profilu a bez vysokého rizika, takže stojí za oslovení vlastníka. Počítejte s malou výměrou, nízkou produkční hodnotou a chybějícím přímým přístupem z komunikace.",
+    "parcel_category": "trvaly_travni_porost",
+    "actual_use_observed": "Na ortofotu je souvislá travnatá plocha, která plynule navazuje na sousední louky na východě a jihu. Na západě sousedí s lesem. LPIS eviduje 95,4 % parcely jako TTP, což odpovídá katastru. Zástavba, les ani voda na parcele nejsou.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "100 % výměry je ve třídě ochrany V, vážený průměr je jen 13,9 bodu a úřední cena 1,28 Kč/m².",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer",
+          "bpej.cena_kc_m2_vazeny_prumer"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 2,
+        "rationale": "Parcela je kompaktní a v LPIS, ale má jen 1,36 ha a podle katastru nesousedí s komunikací. Přístup vede přes sousední pozemky.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "pristup.komunikace",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Jde o běžnou KN parcelu TTP, ale API KN neodpovědělo, takže plomby a ochrana z KN nejsou ověřeny. Chybí také zajištěný přístup z komunikace.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.druh_pozemku",
+          "pristup.komunikace"
+        ]
+      },
+      "omezeni": {
+        "value": 4,
+        "rationale": "Parcela je mimo ZCHÚ, Naturu i záplavová území. Jediným omezením je silná erozní ohroženost (SEO).",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela leží mimo zástavbu, sousedí s loukami a lesem. Bez územního plánu nelze doložit jiný potenciál než zemědělský.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "EROZE_SEO",
+        "severity": "nizka",
+        "description": "Díl půdního bloku je silně erozně ohrožený. U TTP je to méně problematické než u orné půdy, ale omezuje případnou změnu kultury a způsob hospodaření.",
+        "fact_refs": [
+          "lpis.dily"
+        ]
+      },
+      {
+        "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+        "severity": "nizka",
+        "description": "Parcela nesousedí s komunikací. Na ortofotu je polní cesta těsně nad severní hranicí. Přístup je tedy pravděpodobně přes sousední pozemky a právně není zajištěn.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "pristup.sousedni_komunikace",
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "NIZKA_BONITA",
+        "severity": "nizka",
+        "description": "Celá výměra je ve třídě ochrany V s nízkou bodovou výnosností. Hodnota půdy je proto nízká a výnos z pachtu bude malý.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer"
+        ]
+      },
+      {
+        "code": "PACHT_PRAVDEPODOBNY",
+        "severity": "nizka",
+        "description": "Půdu využívá Zemědělská a.s. Spálov. Pokud není vlastníkem, jde pravděpodobně o pacht, který omezuje volné nakládání s pozemkem. Pro investora je to zároveň zdroj výnosu z pachtu.",
+        "fact_refs": [
+          "lpis.uzivatele"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Pacht stávajícímu uživateli dává stabilní výnos bez vlastního hospodaření. Parcela navazuje na rozsáhlý blok o 18,41 ha.",
+        "fact_refs": [
+          "lpis.dily",
+          "lpis.uzivatele"
+        ]
+      },
+      {
+        "description": "Sousední větší bloky TTP mohou být dalším cílem pro výkup nebo pro společné jednání s uživatelem.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Data z API KN: plomby, ochrana a BPEJ z KN",
+        "why_it_matters": "Bez nich nelze potvrdit, že na parcele nejsou plomby a že nejde o zjednodušenou evidenci.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit dotaz znovu, případně ověřit nahlížením do KN."
+      },
+      {
+        "what": "Vlastník, spoluvlastnické podíly, břemena, zástavy a pachtovní smlouva",
+        "why_it_matters": "Určují, zda lze parcelu koupit a za jakých podmínek. Pacht ovlivňuje výnos i volné nakládání.",
+        "how_to_obtain": "List vlastnictví z KN. Pachtovní smlouvu vyžádat od vlastníka nebo od uživatele, Zemědělské a.s. Spálov."
+      },
+      {
+        "what": "Územní plán a skutečný přístup k parcele",
+        "why_it_matters": "Územní plán určuje případný potenciál nad rámec zemědělství. Přístup ovlivňuje použitelnost při změně uživatele.",
+        "how_to_obtain": "Územní plán obce Luboměř na webu obce nebo úřadu. Přístup ověřit v terénu nebo v mapě pozemků."
+      }
+    ],
+    "verdict": "ZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Vyžádat list vlastnictví a ověřit vlastníka, podíly, břemena a zástavy.",
+      "Zjistit, zda uživatel Zemědělská a.s. Spálov má s vlastníkem pachtovní smlouvu, na jak dlouho a za kolik.",
+      "Doplnit data z API KN (plomby, ochrana) po získání CUZK_API_KEY.",
+      "Ověřit fyzický a právní přístup přes sousední pozemky k polní cestě na severu.",
+      "Zkontrolovat územní plán obce Luboměř."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:13:28+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 57.6,
+    "cost_usd_equiv": 0.12948949999999998,
+    "num_turns": 5,
+    "image": true
+  }
+}

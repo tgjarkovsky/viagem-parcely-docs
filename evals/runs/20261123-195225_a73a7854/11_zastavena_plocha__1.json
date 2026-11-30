@@ -1,0 +1,114 @@
+{
+  "parcel": "Úvaly u Prahy (775738) – 2000",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Parcela 2000 v Úvalech je zastavěná plocha o výměře 256 m² s budovou, uprostřed souvislé zástavby u nádraží. Není to zemědělská ani lesní půda, takže je mimo profil Viagem. Verdikt je NEZAJEM.",
+    "parcel_category": "zastavena_plocha",
+    "actual_use_observed": "Ortofoto potvrzuje budovu s červenou střechou v řadě domů podél silnice u nádraží. Zemědělské využití tu není a v LPIS parcela není.",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 1,
+        "rationale": "Zastavěná plocha s budovou, BPEJ se neuplatňuje, parcela je neprodukční.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.budova",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Parcela má 256 m², je zastavěná domem a není v LPIS. Pro hospodaření je nesamostatná.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "lpis.pokryti_pct",
+          "mapa.budova"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "API KN chybí, takže plomby a ochrana nejsou známé. Vlastnictví a břemena ve vstupu nejsou. U zastavěné parcely jde o běžnou KN parcelu.",
+        "fact_refs": [
+          "mapa.existuje",
+          "mapa.budova"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Parcela je mimo ZCHÚ, Natura 2000 i záplavová území.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 3,
+        "rationale": "Parcela je ve stávající zástavbě u nádraží. Bez územního plánu nelze říct víc a nejde o investici do půdy.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MIMO_PROFIL_ZASTAVENA",
+        "severity": "vysoka",
+        "description": "Jde o zastavěnou plochu a nádvoří s budovou, ne o zemědělskou ani lesní půdu. Katastr, LPIS i ortofoto se shodují.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.budova",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "MALA_VYMERA",
+        "severity": "stredni",
+        "description": "Výměra je 256 m², efektivní šířka asi 10 m, parcela je obklopená cizími pozemky. Samostatně nemá využití pro hospodaření.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.efektivni_sirka_m",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      },
+      {
+        "code": "KN_API_CHYBI",
+        "severity": "nizka",
+        "description": "Chybí data z API KN (plomby, ochrana, vlastník). Pro verdikt nejsou rozhodující.",
+        "fact_refs": [
+          "mapa.existuje"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Vlastník, spoluvlastnické podíly, věcná břemena, zástavy a nájemní vztahy",
+        "why_it_matters": "U zastavěné parcely by byly podstatné jen při změně zaměření, protože ta je mimo profil.",
+        "how_to_obtain": "List vlastnictví z katastru (dálkový přístup nebo CUZK_API_KEY)."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Parcelu dál neřešit, je mimo profil zemědělské a lesní půdy."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T18:56:39+00:00",
+    "prompt_version": "a73a7854",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 27.2,
+    "cost_usd_equiv": 0.05645170000000001,
+    "num_turns": 4,
+    "image": true
+  }
+}

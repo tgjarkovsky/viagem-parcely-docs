@@ -1,0 +1,159 @@
+{
+  "parcel": "Kunratice (728314) – 2371/2",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "AKTIVNI_ZONA_ZAPLAV",
+      "severity": "vysoka",
+      "message": "61.5 % parcely leží v aktivní zóně záplavového území.",
+      "fact_refs": [
+        "zaplavy.aktivni_zona_pct"
+      ],
+      "verdict_cap": "PROVERIT"
+    }
+  ],
+  "assessment": {
+    "summary": "Parcela 2371/2 (0,77 ha) je v katastru trvalý travní porost s vysokou bonitou (třída II, 78 bodů). Na ortofotu je ale zarostlý pás a část skladového areálu s kontejnery, ne louka, a v LPIS parcela není. 61,5 % leží v aktivní zóně záplav (strop PROVERIT). Před oslovením vlastníka je třeba ověřit skutečné využití a použitelnost pro zemědělství.",
+    "parcel_category": "trvaly_travni_porost",
+    "actual_use_observed": "Na ortofotu je východní část zabraná skladovým areálem (řady kontejnerů, zpevněné a navážkové plochy) u průmyslové zóny. Západní část je zarostlá dřevinami (nálet). Louka tam není. Parcela není v LPIS.",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 4,
+        "rationale": "Podle BPEJ třída ochrany II a 78 bodů, tedy papírově vysoká kvalita. Skutečný stav (sklad, nálet) to ale nepotvrzuje, proto ne 5.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer",
+          "ortofoto"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 2,
+        "rationale": "Výměra a přístup ze silnice jsou v pořádku, ale tvar je protáhlý a členitý (kompaktnost 0,19). Parcela není v LPIS a je částečně zastavěná nebo zarostlá.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "pristup.komunikace",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby a ochrana z API KN nejsou k dispozici. Rozpor mezi KN a skutečným využitím (sklad na pozemku vedeném jako TTP) naznačuje možný problém s užíváním.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.druh_pozemku",
+          "ortofoto"
+        ]
+      },
+      "omezeni": {
+        "value": 1,
+        "rationale": "61,5 % parcely leží v aktivní zóně záplavového území. Mimo ZCHÚ a Natura.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.nejhorsi",
+          "ochrana.natura_evl",
+          "ochrana.mzchu"
+        ]
+      },
+      "upside": {
+        "value": 2,
+        "rationale": "Parcela je v průmyslovém okolí u silnice, ale aktivní zóna záplav zástavbu prakticky vylučuje a územní plán není k dispozici.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "AKTIVNI_ZONA_ZAPLAV",
+        "severity": "vysoka",
+        "description": "61,5 % parcely leží v aktivní zóně záplavového území, kde platí přísná omezení staveb a jiných zásahů. Celkem 64,4 % je v Q100.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.q100_pct"
+        ]
+      },
+      {
+        "code": "ROZPOR_KN_ORTOFOTO",
+        "severity": "vysoka",
+        "description": "KN vede trvalý travní porost bez budovy, ale na ortofotu je část parcely skladový areál s kontejnery a zbytek zarostlý dřevinami. Pozemek se pravděpodobně využívá jinak, než odpovídá evidenci.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.budova",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "MIMO_LPIS",
+        "severity": "stredni",
+        "description": "Parcela není v LPIS, nikdo na ní nehospodaří a nelze počítat s pachtem ani dotacemi.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.dily"
+        ]
+      },
+      {
+        "code": "TVAR_PARCELY",
+        "severity": "nizka",
+        "description": "Parcela je protáhlá a členitá (kompaktnost 0,19, délka 221 m, šířka 35 m), což ztěžuje obhospodařování.",
+        "fact_refs": [
+          "tvar.kompaktnost",
+          "tvar.delka_m",
+          "tvar.efektivni_sirka_m"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Půda je podle BPEJ vysoce bonitní (třída II, 78 bodů) a parcela má přístup ze silnice. Pokud se ukáže, že pozemek lze vrátit k zemědělskému využití, má hodnotu.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "pristup.komunikace"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Plomby, ochrana a LV z API KN",
+        "why_it_matters": "Neznáme zápisy, případné řízení ani vlastníka. Nelze potvrdit právní stav.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit dotaz znovu, případně vyžádat LV z nahlížení do KN."
+      },
+      {
+        "what": "Skutečné využití pozemku (sklad, náletová zeleň) a jeho právní základ",
+        "why_it_matters": "Pokud sklad stojí na pozemku bez titulu, nebo je nutné vrácení do původního stavu, mění to hodnotu parcely.",
+        "how_to_obtain": "Prohlídka na místě, dotaz na stavební úřad a ZPF na MČ Praha 4 / Praha-Kunratice."
+      },
+      {
+        "what": "Podrobné vymezení aktivní zóny na parcele",
+        "why_it_matters": "Určuje, která část (cca 38 %) případně zůstává mimo aktivní zónu a je použitelná.",
+        "how_to_obtain": "Zákres záplavového území z VÚV TGM nebo Povodí Vltavy do katastrální mapy."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "nizka",
+    "next_steps": [
+      "Na místě ověřit, co na parcele skutečně je (sklad, nálet) a kdo ji užívá.",
+      "Zjistit z LV vlastníka, břemena, zástavy a případný pacht nebo nájem skladu.",
+      "Získat zákres aktivní zóny záplav a určit, jaká část parcely je mimo ni.",
+      "Ověřit v územním plánu Prahy funkční využití a u stavebního úřadu, zda sklad má povolení.",
+      "Doplnit CUZK_API_KEY a opakovat dotaz kvůli plombám a ochraně."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:02:12+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 30.8,
+    "cost_usd_equiv": 0.0635034,
+    "num_turns": 4,
+    "image": true
+  }
+}

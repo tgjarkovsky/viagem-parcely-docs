@@ -1,0 +1,123 @@
+{
+  "parcel": "Malá Bělá (690023) – 388",
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Souvislý lesní pozemek o výměře cca 60,7 ha, zapojený porost, bez ZCHÚ a Natury, s přístupem z komunikací. Spadá do profilu a nenašel se žádný závažný problém, proto ZAJEM. Chybí data z API KN (plomby, ochrana), ověří se při due diligence.",
+    "parcel_category": "lesni_pozemek",
+    "actual_use_observed": "Na ortofotu převážně zapojený les (smíšený/jehličnatý) v dlouhém úzkém pásu, místy menší holiny v okolí. Žádná zástavba na parcele. LPIS neeviduje nic, což je u lesa normální.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 3,
+        "rationale": "Les bez dalších dat nejvýše 3; ortofoto ukazuje převážně zapojený porost.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "ortofoto"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 4,
+        "rationale": "Velká výměra a přístup z komunikací po dlouhé hranici; tvar je protáhlý (kompaktnost 0,2, délka 2,7 km), ale šířka 225 m je dostačující.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "pristup.sousedni_komunikace",
+          "tvar.kompaktnost",
+          "tvar.efektivni_sirka_m"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Běžná KN parcela, ochrana ZPF/PUPFL; údaje z API KN (plomby, ochrana) nejsou k dispozici, proto nižší skóre.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.existuje"
+        ]
+      },
+      "omezeni": {
+        "value": 4,
+        "rationale": "Mimo ZCHÚ i Natura; záplavy jen zanedbatelně (do 0,3 % plochy, Q20 0,1 %).",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_evl",
+          "ochrana.natura_po",
+          "zaplavy.q20_pct",
+          "zaplavy.q500_pct"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Rozsáhlý les mimo zástavbu, jen lesnické využití; ÚP není k dispozici.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "ZAPLAVY_MINIMALNI",
+        "severity": "nizka",
+        "description": "Zanedbatelná část parcely (0,1 % Q20/Q100, 0,3 % Q500) leží v záplavovém území, mimo aktivní zónu.",
+        "fact_refs": [
+          "zaplavy.nejhorsi",
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.q100_pct"
+        ]
+      },
+      {
+        "code": "PROTAZENY_TVAR",
+        "severity": "nizka",
+        "description": "Protáhlý tvar (délka 2,7 km, kompaktnost 0,2) zvyšuje délku hranic a ztěžuje hospodaření a hlídání.",
+        "fact_refs": [
+          "tvar.kompaktnost",
+          "tvar.delka_m"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Velký ucelený lesní celek 60 ha, navazuje na další lesní pozemky (2,4 km hranice) a je přístupný z komunikací, vhodný pro lesnické hospodaření a dlouhodobé držení.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "okoli.sousede_dle_vyuziti_m",
+          "pristup.sousedni_komunikace"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN (plomby, ochrana, LV)",
+        "why_it_matters": "Nelze potvrdit právní čistotu ani ochranu pozemku.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a zopakovat dotaz, nebo vyžádat LV z katastru."
+      },
+      {
+        "what": "Stav a druhová skladba porostu, věk, zásoba dřeva",
+        "why_it_matters": "Určuje hodnotu lesa; ortofoto ukazuje i holiny a pozůstatky kalamity.",
+        "how_to_obtain": "Hospodářská osnova / LHP z ÚHÚL nebo od vlastníka."
+      }
+    ],
+    "verdict": "ZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Stáhnout LV: vlastníci, podíly, břemena, zástavy.",
+      "Doplnit data z API KN (plomby, ochrana).",
+      "Vyžádat LHP nebo hospodářskou osnovu a ověřit stav porostu.",
+      "Ověřit právní přístup po sousedních komunikacích (parcely 441, 437, 438).",
+      "Zjistit u vlastníka, zda existují smlouvy o hospodaření nebo myslivosti."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:09:22+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 16.4,
+    "cost_usd_equiv": 0.0432898,
+    "num_turns": 3,
+    "image": true
+  }
+}

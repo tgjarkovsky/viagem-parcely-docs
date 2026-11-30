@@ -1,0 +1,147 @@
+{
+  "parcel": "Luboměř (688118) – 546/1",
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Trvalý travní porost o výměře 1,36 ha, na ortofotu odpovídá katastru (udržovaná louka u lesa). Půda je slabá (třída ochrany V, cca 14 bodů) a silně erozně ohrožená, ale parcela je v profilu, bez zásadních omezení a se stávajícím uživatelem (pravděpodobně pachtýř). Stojí za oslovení vlastníka. Cenu je třeba tomu přizpůsobit a před koupí ověřit přístup.",
+    "parcel_category": "trvaly_travni_porost",
+    "actual_use_observed": "Na ortofotu souvislá, sečená nebo pasená louka, bez zástavby. Na západě navazuje les, na severu hraničí s drobnými parcelkami a polní cestou. Souhlasí s KN i LPIS (TTP).",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Celá parcela je ve třídě ochrany V, vážený průměr jen cca 14 bodů, úřední cena 1,28 Kč/m².",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Kompaktní tvar, šířka 62 m a LPIS pokrývá 95 %. Výměra je ale pod 2 ha a parcela podle katastru nesousedí s komunikací.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.efektivni_sirka_m",
+          "tvar.uzky_pruh",
+          "lpis.pokryti_pct",
+          "pristup.komunikace"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 4,
+        "rationale": "Běžná parcela KN, ochrana jen ZPF a žádné zjištěné ZCHÚ. Plomby z API KN ale nebyly ověřeny.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 3,
+        "rationale": "Mimo ZCHÚ, Natura i záplavy, ale půdní blok je silně erozně ohrožený (SEO).",
+        "fact_refs": [
+          "lpis.dily",
+          "ochrana.natura_evl",
+          "ochrana.natura_po",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela leží mimo zástavbu, v okolí je louka a les. Dá se využít jen zemědělsky.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+        "severity": "nizka",
+        "description": "Parcela podle katastru nesousedí s komunikací. Na ortofotu je těsně na severu polní cesta, oddělená úzkými sousedními parcelami. Při samostatném prodeji nebo změně uživatele je třeba ověřit právní přístup.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "pristup.sousedni_komunikace",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "EROZE_SEO",
+        "severity": "nizka",
+        "description": "Díl půdního bloku je silně erozně ohrožený. U travního porostu je to méně kritické, ale omezuje případnou změnu kultury.",
+        "fact_refs": [
+          "lpis.dily"
+        ]
+      },
+      {
+        "code": "SLABA_BONITA",
+        "severity": "stredni",
+        "description": "Celá výměra je ve třídě ochrany V s cca 14 body, tedy půda s nízkou výnosností.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Půdu obhospodařuje Zemědělská a.s. Spálov, pravděpodobně na základě pachtu. Může to přinést stálý výnos z pachtu a zároveň to omezuje volné nakládání s parcelou.",
+        "fact_refs": [
+          "lpis.uzivatele"
+        ]
+      },
+      {
+        "description": "Parcela leží v rámci většího půdního bloku (18,4 ha), takže je dobře využitelná pro stávajícího uživatele. Může ji proto koupit i sousední zemědělec.",
+        "fact_refs": [
+          "lpis.dily"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Plomby, vlastníci, břemena a LV z API KN",
+        "why_it_matters": "Bez nich nelze potvrdit právní čistotu ani vlastnickou strukturu.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY nebo si vyžádat LV z Nahlížení do KN."
+      },
+      {
+        "what": "Právní přístup na pozemek (věcné břemeno cesty, vlastnictví sousedních parcel u polní cesty)",
+        "why_it_matters": "Podle katastru parcela nesousedí s komunikací.",
+        "how_to_obtain": "Zjistit z KN, kdo vlastní parcely mezi pozemkem a polní cestou, a ověřit pachtovní smlouvu."
+      }
+    ],
+    "verdict": "ZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Zjistit vlastníka a spoluvlastnické podíly z LV a ověřit plomby.",
+      "Ověřit pachtovní smlouvu se Zemědělskou a.s. Spálov (doba, výše pachtu, výpovědní lhůty).",
+      "Ověřit přístup k parcele přes sousední pozemky a polní cestu na severu.",
+      "Prověřit územní plán obce.",
+      "Cenu odvodit od nízké bonity (třída V, cca 14 bodů) a od velikosti parcely 1,36 ha."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:06:45+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 22.1,
+    "cost_usd_equiv": 0.052976999999999996,
+    "num_turns": 3,
+    "image": true
+  }
+}

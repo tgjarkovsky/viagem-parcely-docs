@@ -1,0 +1,162 @@
+{
+  "parcel": "Kunratice (728314) – 2371/2",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "AKTIVNI_ZONA_ZAPLAV",
+      "severity": "vysoka",
+      "message": "61.5 % parcely leží v aktivní zóně záplavového území.",
+      "fact_refs": [
+        "zaplavy.aktivni_zona_pct"
+      ],
+      "verdict_cap": "PROVERIT"
+    }
+  ],
+  "assessment": {
+    "summary": "Formálně TTP o výměře 0,77 ha s kvalitní půdou (třída II, 78 bodů), ale v LPIS není (0 %) a na ortofotu je parcela zarostlá stromy a z části využitá jako skladovací plocha v areálu průmyslových hal. Navíc 61,5 % leží v aktivní zóně záplav, takže tvrdý flag omezuje verdikt na PROVERIT. Před oslovením vlastníka ověřit skutečné využití a režim aktivní zóny. Pokud se potvrdí sklad či neúčelový porost, půjde spíše o NEZAJEM.",
+    "parcel_category": "trvaly_travni_porost",
+    "actual_use_observed": "Na ortofotu je západní část parcely porostlá stromy a křovím. Střední a východní část vypadá jako zpevněná skladovací plocha s kontejnery a materiálem u průmyslového areálu. Travní porost ani zemědělské hospodaření nejsou patrné. Severní úzký výběžek podél silnice je také zalesněný.",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 4,
+        "rationale": "Podle BPEJ třída II a 78 bodů (odpovídalo by 5), ale skutečný stav na ortofotu je neprodukční (porost, sklad), proto 4.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "ortofoto"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 2,
+        "rationale": "Přístup ze silnice je, není to úzký pruh, ale tvar je členitý (kompaktnost 0,19), parcela je mimo LPIS a fakticky ji nikdo nehospodaří.",
+        "fact_refs": [
+          "tvar.kompaktnost",
+          "lpis.pokryti_pct",
+          "pristup.komunikace",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby a ochrana z KN nejsou známy (API KN přeskočeno). Druh pozemku v KN neodpovídá skutečnému využití na ortofotu.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.druh_pozemku",
+          "ortofoto"
+        ]
+      },
+      "omezeni": {
+        "value": 1,
+        "rationale": "61,5 % parcely leží v aktivní zóně záplavového území. Natura a ZCHÚ se parcely netýkají.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.nejhorsi",
+          "ochrana.natura_evl"
+        ]
+      },
+      "upside": {
+        "value": 2,
+        "rationale": "Parcela sousedí s průmyslovým areálem, ale aktivní zóna záplav zástavbu prakticky vylučuje a územní plán není k dispozici.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "AKTIVNI_ZONA_ZAPLAV",
+        "severity": "vysoka",
+        "description": "61,5 % parcely leží v aktivní zóně záplavového území (Q100 celkem 64,4 %). Platí zde omezení využití, zejména zákaz staveb a terénních úprav, a hrozí časté zaplavení.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.q100_pct",
+          "zaplavy.q5_pct"
+        ]
+      },
+      {
+        "code": "ROZPOR_KN_ORTOFOTO",
+        "severity": "stredni",
+        "description": "V KN je TTP, ale na ortofotu je významná část zarostlá stromy a část slouží jako skladovací plocha. Nejde o běžný rozdíl orná/TTP.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "MIMO_LPIS",
+        "severity": "stredni",
+        "description": "Žádná část parcely není v LPIS a nikdo ji nehospodaří. Zemědělská půda bez obhospodařování, nelze počítat s pachtem ani dotačním výnosem.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.dily",
+          "lpis.uzivatele"
+        ]
+      },
+      {
+        "code": "PRUMYSLOVE_OKOLI",
+        "severity": "nizka",
+        "description": "Parcela sousedí s průmyslovým areálem a vodním tokem. Možné neoprávněné užívání nebo kontaminace od okolního provozu.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Kvalitní půda (třída II, 78 bodů), pokud by se dala vrátit k zemědělskému využití mimo zarostlé a zpevněné části.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer"
+        ]
+      },
+      {
+        "description": "Přístup z celé délky silnice (236 m společné hranice).",
+        "fact_refs": [
+          "pristup.sousedni_komunikace"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z KN: ochrana, plomby, způsob ochrany, vlastník a LV",
+        "why_it_matters": "Bez nich nelze potvrdit právní čistotu ani to, zda je na parcele plomba.",
+        "how_to_obtain": "Zadat CUZK_API_KEY a znovu spustit dotaz, nebo vyžádat LV z Nahlížení do KN."
+      },
+      {
+        "what": "Skutečné využití a případné neoprávněné užívání (sklad)",
+        "why_it_matters": "Pokud je část parcely zpevněná a využívaná třetí osobou, vzniká právní a vyklizovací riziko a půda není zemědělsky využitelná.",
+        "how_to_obtain": "Ohledání na místě, aktuální ortofoto, dotaz na vlastníka a stavební úřad."
+      },
+      {
+        "what": "Územní plán a podmínky aktivní zóny",
+        "why_it_matters": "Určuje, zda je jakýkoli jiný potenciál než zemědělský reálný.",
+        "how_to_obtain": "Územní plán Prahy (Geoportál IPR) a vyjádření správce toku."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Ohledání na místě nebo aktuální snímek: zjistit, zda sklad zasahuje na parcelu a kdo ji užívá.",
+      "Doplnit data z KN (CUZK_API_KEY) a vyžádat LV: vlastník, plomby, břemena, nájmy.",
+      "Ověřit u správce toku a vodoprávního úřadu režim aktivní zóny pro využití pozemku.",
+      "Zkontrolovat územní plán Prahy a případnou kontaminaci okolního areálu.",
+      "Rozhodnout o oslovení vlastníka až po potvrzení, že je půda zemědělsky využitelná."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:10:34+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 44.1,
+    "cost_usd_equiv": 0.10014999999999999,
+    "num_turns": 4,
+    "image": true
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "parcel": "Hašlovice (781193) – 615/5",
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Souvislé pole o výměře 12,8 ha, obhospodařované dvěma firmami (pravděpodobně pacht), mimo chráněná území i záplavy. Půda je ale slabá: 76 % výměry je ve třídě ochrany V a vážený průměr je jen 14,7 bodu. Parcela nesousedí s komunikací, což je u polí uvnitř honu běžné. Oslovit vlastníka stojí za to hlavně kvůli výměře a kompaktnosti, ne kvůli kvalitě půdy.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu je převážně travnatá nebo zemědělsky využívaná plocha. V severovýchodním cípu je malý lesík a kousek louky, které katastr vede jako součást orné půdy. LPIS eviduje 73,9 % jako ornou půdu a 24,3 % jako trvalý travní porost. Budova na parcele není.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Převažuje třída ochrany V (76 %), vážený průměr 14,7 bodu. Třída I tvoří jen 21 % a její bodová hodnota je také nízká.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 4,
+        "rationale": "Parcela je kompaktní, má 12,8 ha, je v LPIS (98 %) a obhospodařovaná. Jediným problémem je, že nesousedí s komunikací.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.efektivni_sirka_m",
+          "tvar.casti",
+          "lpis.pokryti_pct",
+          "pristup.komunikace"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby a ochrana z KN nejsou k dispozici, protože API KN neodpovědělo. Parcela nemá přístup z komunikace a v malé části se katastr rozchází s ortofotem.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "pristup.komunikace",
+          "ortofoto"
+        ]
+      },
+      "omezeni": {
+        "value": 4,
+        "rationale": "Parcela je mimo ZCHÚ, Natura 2000 i záplavová území. Část LPIS bloku (24 % parcely) je silně erozně ohrožená, což je mírné omezení.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_evl",
+          "ochrana.natura_po",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Využití je jen zemědělské. Parcela leží mimo zástavbu a územní plán není ve vstupu.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "mapa.budova"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "SLABA_PUDA",
+        "severity": "stredni",
+        "description": "76 % výměry je ve třídě ochrany V a vážený průměr je 14,7 bodu. Pozemek je agronomicky slabý a hodnota spočívá hlavně ve výměře.",
+        "fact_refs": [
+          "bpej.tridy_ochrany_pct",
+          "bpej.body_vazeny_prumer"
+        ]
+      },
+      {
+        "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+        "severity": "nizka",
+        "description": "Parcela podle katastru nesousedí s žádnou komunikací. Přístup vede přes sousední pozemky, což je u polí v honu běžné, ale je to relevantní při samostatném prodeji nebo změně uživatele.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      },
+      {
+        "code": "ROZPOR_KN_ORTOFOTO",
+        "severity": "nizka",
+        "description": "Součástí parcely vedené jako orná půda je na ortofotu malý lesní porost a kousek louky při severovýchodním okraji. LPIS eviduje 24 % jako trvalý travní porost. Jde o malou část výměry.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "lpis.dily",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "EROZE_SEO",
+        "severity": "nizka",
+        "description": "Díl půdního bloku pokrývající 24 % parcely je silně erozně ohrožený (SEO) a má přechodné období hospodaření. Zbytek je mírně ohrožený.",
+        "fact_refs": [
+          "lpis.dily"
+        ]
+      },
+      {
+        "code": "VICE_UZIVATELU",
+        "severity": "nizka",
+        "description": "Půdu obhospodařují dvě různé firmy, pravděpodobně na pacht. To omezuje volné nakládání, ale může znamenat výnos z pachtu.",
+        "fact_refs": [
+          "lpis.uzivatele"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Velký kompaktní celek o výměře 12,8 ha, už obhospodařovaný, s pravděpodobným příjmem z pachtu.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.casti",
+          "lpis.uzivatele"
+        ]
+      },
+      {
+        "description": "Nízká úřední cena (2,08 Kč/m²) naznačuje, že pozemek může být cenově dostupný. Tržní cenu to neurčuje.",
+        "fact_refs": [
+          "bpej.cena_kc_m2_vazeny_prumer"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Data z API KN: plomby, ochrana, BPEJ z KN, LV",
+        "why_it_matters": "Bez nich nelze potvrdit, že na parcele nejsou plomby ani zvláštní evidence.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a zopakovat dotaz, nebo vyžádat LV z Nahlížení do KN."
+      },
+      {
+        "what": "Vlastníci, podíly, břemena, zástavy, pachtovní smlouvy, územní plán",
+        "why_it_matters": "Standardní due diligence před výkupem. Nejsou součástí vstupu.",
+        "how_to_obtain": "LV z katastru, dotaz u vlastníka na pachtovní smlouvy, územní plán od obce."
+      },
+      {
+        "what": "Právní zajištění přístupu na parcelu",
+        "why_it_matters": "Parcela nesousedí s komunikací a přístup vede přes cizí pozemky.",
+        "how_to_obtain": "Zkontrolovat věcná břemena cesty na LV sousedních parcel a dotázat se současných uživatelů."
+      }
+    ],
+    "verdict": "ZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Oslovit vlastníka a zjistit, zda je půda propachtovaná firmám AGROCON Kájov a SUTERA, za jakých podmínek a na jak dlouho.",
+      "Vyžádat LV a ověřit vlastníky, podíly, břemena, zástavy a plomby.",
+      "Doplnit data z API KN (CUZK_API_KEY).",
+      "Ověřit přístup na parcelu a případné věcné břemeno cesty přes sousední pozemky.",
+      "Zjistit v územním plánu obce, jak je pozemek vymezen.",
+      "Při jednání s vlastníkem zohlednit nízkou bonitu půdy a malou lesní část."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:07:17+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 45.5,
+    "cost_usd_equiv": 0.1052471,
+    "num_turns": 4,
+    "image": true
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "parcel": "Malá Bělá (690023) – 388",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Lesní pozemek o výměře cca 60,7 ha, kompaktní jeden celek (protáhlý, délka 2,7 km, šířka ~225 m) s přístupem ze tří sousedních komunikací. Žádná ochrana přírody ani významné záplavy, ortofoto potvrzuje zapojený les. Verdikt PROVERIT, protože chybí API KN (plomby, ochrana, LV) a údaje o vlastnících, spoluvlastnictví, břemenech a stavu porostu.",
+    "parcel_category": "lesni_pozemek",
+    "actual_use_observed": "Ortofoto: převážně zapojený jehličnatý/smíšený les v úzkém protáhlém pásu, v okolí jsou patrné pruhové holiny (mimo parcelu nebo na jejím okraji). U jižního cípu zástavba a komunikace. Neodpovídá LPIS (0 %), což je u lesa v pořádku.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 3,
+        "rationale": "Les se na ortofotu jeví jako zapojený porost; bez dat o druhové skladbě, věku a zásobě (LHP/PRVKÚL) a bez BPEJ je strop 3.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "bpej.kody",
+          "ortofoto"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 4,
+        "rationale": "Velká výměra 60,7 ha, jeden celek, přístup z silnice a ostatních komunikací. Protáhlý tvar (kompaktnost 0,2, délka 2,7 km) a svažitý terén ztěžují těžbu.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "tvar.delka_m",
+          "tvar.efektivni_sirka_m",
+          "tvar.casti",
+          "pristup.komunikace",
+          "pristup.sousedni_komunikace"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Chybí API KN, takže plomby, ochrana a typ evidence nejsou ověřeny. Vlastnictví a břemena nejsou ve vstupu. Dráha na hranici může znamenat ochranné pásmo.",
+        "fact_refs": [
+          "mapa.existuje",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      },
+      "omezeni": {
+        "value": 4,
+        "rationale": "Mimo ZCHÚ i Natura, aktivní zóna 0 %. Zasahuje jen zanedbatelný podíl Q20/Q100 (0,1 %). Lesní hospodářský režim (lesní zákon) a eroze nejsou ve vstupu.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.q20_pct",
+          "zaplavy.q100_pct"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Rozsáhlý les mimo zástavbu, jen lesnické využití. Jižní cíp je blízko zástavby, ale bez ÚP nelze nic tvrdit.",
+        "fact_refs": [
+          "mapa.budova",
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "CHYBI_API_KN",
+        "severity": "stredni",
+        "description": "Nebyl dostupný REST API KN: neznáme plomby, ochranu ani typ evidence parcely. Může to změnit právní čistotu.",
+        "fact_refs": [
+          "mapa.existuje"
+        ]
+      },
+      {
+        "code": "ZAPLAVY_MALY_PODIL",
+        "severity": "nizka",
+        "description": "Zanedbatelný podíl parcely (0,1 % Q20/Q100, 0,3 % Q500) leží v záplavovém území, aktivní zóna nezasažena.",
+        "fact_refs": [
+          "zaplavy.nejhorsi",
+          "zaplavy.q20_pct",
+          "zaplavy.q100_pct",
+          "zaplavy.aktivni_zona_pct"
+        ]
+      },
+      {
+        "code": "TVAR_PROTAZENY",
+        "severity": "nizka",
+        "description": "Dlouhý úzký pás (2,7 km, šířka ~225 m) s velkým obvodem. Delší hranice se sousedy, vyšší nároky na vymezení hranic a ochranu před škůdci a kůrovcem.",
+        "fact_refs": [
+          "tvar.kompaktnost",
+          "tvar.delka_m",
+          "tvar.efektivni_sirka_m"
+        ]
+      },
+      {
+        "code": "STAV_POROSTU",
+        "severity": "stredni",
+        "description": "Okolní lesy mají patrné holiny, tedy pravděpodobně kalamitní těžby. Stav porostu na parcele nelze z dostupných dat spolehlivě určit a ovlivňuje hodnotu.",
+        "fact_refs": [
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "DRAHA_NA_HRANICI",
+        "severity": "nizka",
+        "description": "Parcela sousedí s dráhou (782 m společné hranice): možné ochranné pásmo dráhy, hluk a vliv na nakládání.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Velký ucelený lesní celek 60,7 ha s dobrým přístupem po třech komunikacích, vhodný jako dlouhodobá lesní investice a pro těžbu dřeva.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.casti",
+          "pristup.sousedni_komunikace"
+        ]
+      },
+      {
+        "description": "Žádné překryvy s ochranou přírody (ZCHÚ, Natura), takže lesní hospodaření není omezeno ochrannými režimy.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Vlastník, spoluvlastnické podíly, zástavy, věcná břemena, plomby (LV)",
+        "why_it_matters": "U 60 ha lesa je častá roztříštěnost vlastnictví nebo státní/obecní vlastník; ovlivňuje možnost koupě.",
+        "how_to_obtain": "Výpis z LV přes nahlížení do KN nebo API KN s klíčem CUZK_API_KEY."
+      },
+      {
+        "what": "Stav a skladba porostu, věk, zásoba, těžební plán (LHP/LHO), kalamity",
+        "why_it_matters": "Určuje skutečnou hodnotu lesa, zda je to zapojený porost nebo holina.",
+        "how_to_obtain": "Dotaz na ÚHÚL (data LHP), lesního hospodáře nebo vlastníka; obhlídka v terénu."
+      },
+      {
+        "what": "Smlouvy o správě/hospodaření a nájmu (myslivost, těžební smlouvy)",
+        "why_it_matters": "Může omezovat volné nakládání a výnos.",
+        "how_to_obtain": "Dotaz u vlastníka při jednání; ověření uživatele honitby u honitebního společenstva."
+      },
+      {
+        "what": "Fyzická přístupnost a stav komunikací, věcná břemena cesty",
+        "why_it_matters": "Katastr neříká, zda jsou sousední komunikace sjízdné a veřejné.",
+        "how_to_obtain": "Terénní prohlídka, nahlížení do KN u sousedních parcel 437, 438, 441."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Doplnit API KN (CUZK_API_KEY) a získat LV: vlastník, podíly, plomby, zástavy, břemena.",
+      "Zjistit stav porostu a těžební plán přes ÚHÚL/LHP nebo lesního hospodáře.",
+      "Prověřit, zda je vlastník stát, obec (Lesy ČR, obecní lesy) nebo soukromá osoba, a jeho ochotu prodávat.",
+      "Ověřit sjízdnost a veřejnost přístupových komunikací 437, 438 a 441 a dopad ochranného pásma dráhy.",
+      "Při jednání zjistit stav hranic a vytyčení v terénu, protože pás je dlouhý."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T18:53:17+00:00",
+    "prompt_version": "a73a7854",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 24.9,
+    "cost_usd_equiv": 0.0404751,
+    "num_turns": 3,
+    "image": true
+  }
+}

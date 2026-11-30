@@ -1,0 +1,166 @@
+{
+  "parcel": "Přísnotice (736261) – 753/30",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "AKTIVNI_ZONA_ZAPLAV",
+      "severity": "vysoka",
+      "message": "100.0 % parcely leží v aktivní zóně záplavového území.",
+      "fact_refs": [
+        "zaplavy.aktivni_zona_pct"
+      ],
+      "verdict_cap": "PROVERIT"
+    },
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    },
+    {
+      "code": "UZKY_PRUH",
+      "severity": "stredni",
+      "message": "Úzký pruh (efektivní šířka 3.6 m).",
+      "fact_refs": [
+        "tvar.efektivni_sirka_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Úzký pruh orné půdy (728 m², šířka cca 3,6 m, délka 200 m) uprostřed velkého honu, obdělávaný spolu se sousedními bloky. Samostatně prakticky nepoužitelný a celý v aktivní zóně záplavového území. Pro investora nezajímavé; verdikt PROVERIT je strop od tvrdého flagu, věcně spíše nezájem.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu je parcela úzký pruh mezi dvěma velkými poli, obdělávaný společně se sousedy. V LPIS je jako standardní orná půda (98,4 % pokrytí) a uživatelem je fyzická osoba. Nic neodporuje katastru.",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 4,
+        "rationale": "Vážený průměr 57 bodů, 76,5 % třída III a 23,5 % třída II, takže pásmo 55–69 bodů.",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Pruh široký 3,6 m a dlouhý 201 m, výměra 728 m². Nesousedí s komunikací a samostatně se obhospodařovat nedá.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.uzky_pruh",
+          "mapa.vymera_m2",
+          "pristup.komunikace",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Běžná orná půda, ochrana jen ZPF. Plomby ani LV neznáme, protože API KN chybí. Parcela je bez zajištěného přístupu.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "pristup.komunikace"
+        ]
+      },
+      "omezeni": {
+        "value": 1,
+        "rationale": "100 % parcely leží v aktivní zóně záplavového území. ZCHÚ ani Natura parcelu nezasahují a eroze je nízká (NEO).",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "ochrana.natura_evl",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Parcela leží uprostřed polí, kde je možné jen zemědělské využití. Aktivní zóna záplav další využití prakticky vylučuje.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "zaplavy.aktivni_zona_pct"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "AKTIVNI_ZONA_ZAPLAV",
+        "severity": "vysoka",
+        "description": "Celá parcela leží v aktivní zóně záplavového území. V ní platí omezení staveb a využití a tvrdý flag omezuje verdikt nejvýše na PROVERIT.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      {
+        "code": "UZKY_PRUH",
+        "severity": "stredni",
+        "description": "Parcela je široká 3,6 m a dlouhá 201 m, kompaktnost 0,05. Samostatně se nedá obhospodařovat a má smysl jen pro souseda, který obdělává okolní pole.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.kompaktnost",
+          "tvar.delka_m",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "BEZ_PRISTUPU",
+        "severity": "nizka",
+        "description": "Parcela podle katastru nesousedí s žádnou komunikací. Přístup vede jen přes sousední pozemky, což je u polí uvnitř honu běžné, ale právně přístup není zajištěn.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      },
+      {
+        "code": "MALA_VYMERA",
+        "severity": "stredni",
+        "description": "Výměra 728 m² je pro investici do zemědělské půdy nesmyslně malá.",
+        "fact_refs": [
+          "mapa.vymera_m2"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Obdělává ji fyzická osoba, která není vlastník, takže parcela je pravděpodobně propachtovaná. Pro okolní uživatele může mít smysl jako doplněk, ale pro Viagem je výnos z pachtu zanedbatelný.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "lpis.dily"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Plomby, vlastník, břemena, zástavy a LV z API KN",
+        "why_it_matters": "Bez nich nevíme, zda je parcela právně čistá a komu patří. Verdikt to ale nezmění.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit znovu, nebo stáhnout LV z nahlížení do KN."
+      },
+      {
+        "what": "Skutečný stav záplavového území a pachtovní vztahy",
+        "why_it_matters": "Potvrdí, že aktivní zóna parcelu omezuje, a ukáže, zda ji někdo drží v pachtu.",
+        "how_to_obtain": "Dotaz na vodoprávní úřad a na vlastníka."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Zvážit, zda parcelu vůbec řešit: pruh 728 m² v aktivní zóně záplav nemá samostatnou hodnotu. Řešit ji má smysl jen jako součást většího balíku okolních pozemků.",
+      "Ověřit, zda stejný vlastník nemá i sousední parcely, které by dohromady dávaly smysluplný celek.",
+      "Doplnit API KN (LV, plomby, vlastník, břemena) a zjistit pachtovní vztahy.",
+      "U vodoprávního úřadu ověřit, jaká omezení platí v aktivní zóně záplavového území."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:02:29+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 18.3,
+    "cost_usd_equiv": 0.051464899999999994,
+    "num_turns": 3,
+    "image": true
+  }
+}

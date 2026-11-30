@@ -1,0 +1,139 @@
+{
+  "parcel": "Břežany II (614955) – 1500",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Parcela 0,9 ha vedená jako orná půda, BPEJ třída ochrany I (87 bodů), bez přírodních omezení, sousedí se silnicí. V LPIS ale vůbec není a na ortofotu vypadá jako neobdělávaná suchá ruderální plocha u zemědělského areálu a zástavby. Verdikt PROVERIT: nejdřív zjistit, proč se neobhospodařuje a zda ji lze vrátit do zemědělského využití (jde o rozpor KN × LPIS × ortofoto). Pokud ano, je kvalitou zajímavá.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu řídce porostlá suchá travnato-plevelná plocha (úhor/ruderál) bez viditelné orby a plodiny. Sousední pole na západě a jihu jsou obdělávaná. V okolí stromy, zemědělský areál s halami a obytná zástavba. Parcela není v LPIS.",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 5,
+        "rationale": "Třída ochrany I a 87 bodů BPEJ na celé výměře. Aktuální stav porostu je ale zanedbaný.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Kompaktní tvar a přístup z komunikace jsou dobré, výměra 0,9 ha je ale malá a parcela není v LPIS.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "tvar.efektivni_sirka_m",
+          "pristup.komunikace",
+          "lpis.pokryti_pct"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby a ochrana z KN nejsou ověřeny (API KN neodpovědělo). Rozpor KN s realitou snižuje jistotu.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.druh_pozemku",
+          "ortofoto"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Mimo ZCHÚ, Natura 2000 i záplavová území. Eroze z LPIS není k dispozici, protože parcela v LPIS není.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 3,
+        "rationale": "Parcela leží na hraně obce u zástavby a zemědělského areálu. Bez územního plánu nelze říct víc.",
+        "fact_refs": [
+          "ortofoto",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "ROZPOR_KN_LPIS_ORTOFOTO",
+        "severity": "stredni",
+        "description": "KN vede orná půda, ale v LPIS není (0 %, žádný uživatel) a na ortofotu je neobdělávaná ruderální plocha. Skutečné využití může být jiné, nebo je půda dlouhodobě opuštěná.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "lpis.pokryti_pct",
+          "lpis.dily",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "MALA_VYMERA",
+        "severity": "nizka",
+        "description": "Výměra cca 0,9 ha je pod 2 ha, samostatné obhospodařování je méně efektivní.",
+        "fact_refs": [
+          "mapa.vymera_m2"
+        ]
+      },
+      {
+        "code": "BLIZKOST_AREALU",
+        "severity": "nizka",
+        "description": "Parcela sousedí se zemědělským areálem a zástavbou, možné kolize v užívání (např. skládka, vyjezděná plocha).",
+        "fact_refs": [
+          "ortofoto"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Velmi kvalitní půda (třída I, 87 bodů) vhodná k obnovení zemědělského využití nebo k pachtu.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer"
+        ]
+      },
+      {
+        "description": "Poloha na hraně obce u zástavby může mít potenciál nad rámec zemědělského využití, ověřit v územním plánu.",
+        "fact_refs": [
+          "ortofoto",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z KN: ochrana, plomby, způsob využití, LV",
+        "why_it_matters": "Neví se o plombách ani o zvláštní ochraně, nelze potvrdit druh pozemku.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a opakovat dotaz, nebo vyžádat LV z nahlížení do KN."
+      },
+      {
+        "what": "Důvod absence v LPIS a skutečné užívání",
+        "why_it_matters": "Může jít o nezemědělské užívání, nebo opuštěnou půdu. Ovlivňuje použitelnost a hodnotu.",
+        "how_to_obtain": "Ohledání na místě, dotaz u vlastníka, ověření na SZIF/obecním úřadě, případně aktuální ortofoto."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Ohledat parcelu na místě a zjistit skutečné využití (orná, úhor, skládka, výběh).",
+      "Ověřit proč není v LPIS a zda ji lze do evidence zařadit.",
+      "Stáhnout LV: vlastníci, podíly, břemena, zástavy, plomby.",
+      "Ověřit pacht nebo jiné užívání u vlastníka.",
+      "Zjistit v územním plánu funkční využití, zejména vůči zástavbě."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:02:52+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 42.2,
+    "cost_usd_equiv": 0.0780321,
+    "num_turns": 4,
+    "image": true
+  }
+}

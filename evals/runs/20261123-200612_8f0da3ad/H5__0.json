@@ -1,0 +1,119 @@
+{
+  "parcel": "Klíčov u Mrákova (666238) – 5103",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Parcela 5103 je 1,06 ha ostatní plochy se způsobem využití ostatní komunikace. Je to 1,26 km dlouhý pruh široký asi 8 m, na ortofotu vedený jako cesta mezi poli. Není to zemědělská ani lesní půda, takže je mimo profil Viagem a verdikt je NEZAJEM. Družstvo navíc 58 % parcely obhospodařuje jako ornou půdu a TTP, což je rozpor s evidencí v KN.",
+    "parcel_category": "ostatni_plocha",
+    "actual_use_observed": "Na ortofotu je úzký dlouhý pruh podél hranic polí, který vypadá jako polní cesta nebo mez. Podle LPIS se 58,2 % parcely překrývá s půdními bloky ZOD Mrákov (orná půda a TTP).",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 1,
+        "rationale": "Ostatní plocha / komunikace, BPEJ se neuplatňuje. Parcela nemá produkční bonitu.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Úzký pruh široký 8,4 m a dlouhý 1,26 km, kompaktnost 0,02. Samostatně ho nelze obhospodařovat, slouží jako přístup k okolním polím.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby a ochrana z API KN nejsou k dispozici. Jde o komunikační parcelu s rozporem mezi KN a LPIS.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.zpusob_vyuziti",
+          "lpis.pokryti_pct"
+        ]
+      },
+      "omezeni": {
+        "value": 4,
+        "rationale": "Mimo ZCHÚ, Natura i záplavy. Eroze je u dílů převážně mírná, jeden díl TTP je silně erozně ohrožený.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Pruh mezi poli mimo zástavbu, bez zjevného potenciálu nad rámec současného využití.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MIMO_PROFIL_KOMUNIKACE",
+        "severity": "vysoka",
+        "description": "Parcela je v KN vedena jako ostatní plocha, ostatní komunikace, ne jako zemědělská nebo lesní půda. Na ortofotu je to cesta mezi poli.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "UZKY_PRUH",
+        "severity": "vysoka",
+        "description": "Efektivní šířka je 8,4 m při délce 1,26 km. Parcela je prakticky nesamostatná a nelze ji hospodářsky využít.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost"
+        ]
+      },
+      {
+        "code": "ROZPOR_KN_LPIS",
+        "severity": "stredni",
+        "description": "Družstvo obdělává 58 % parcely v půdních blocích LPIS (orná půda, TTP), přestože KN ji eviduje jako komunikaci. Pravděpodobně zasahuje do cesty nebo je geometrie nepřesná.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.dily",
+          "mapa.zpusob_vyuziti"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Údaje z KN API: ochrana, plomby, LV",
+        "why_it_matters": "Potvrdily by status komunikace a případné omezení, ale verdikt by se nezměnil.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a zopakovat dotaz, případně stáhnout LV."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Parcelu neřešit, není to zemědělská ani lesní půda.",
+      "Pokud by byl zájem o okolní pozemky, ověřit přístup po této cestě a její vlastníka (často obec)."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:07:07+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 31.7,
+    "cost_usd_equiv": 0.0860713,
+    "num_turns": 4,
+    "image": true
+  }
+}

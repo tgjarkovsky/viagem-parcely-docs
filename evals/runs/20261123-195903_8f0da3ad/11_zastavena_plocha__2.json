@@ -1,0 +1,93 @@
+{
+  "parcel": "Úvaly u Prahy (775738) – 2000",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Parcela 2000 v Úvalech je zastavěná plocha o výměře 256 m² s rodinným domem v husté zástavbě u nádraží. Není to zemědělská ani lesní půda, takže je mimo profil Viagem. Verdikt NEZAJEM.",
+    "parcel_category": "zastavena_plocha",
+    "actual_use_observed": "Na ortofotu je na parcele střecha rodinného domu v souvislé zástavbě podél silnice u železniční stanice. Odpovídá katastru (zastavěná plocha a nádvoří, budova). V LPIS parcela není.",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 1,
+        "rationale": "Zastavěná plocha je neprodukční, BPEJ se neuplatňuje.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Má jen 256 m² a stojí na ní budova. Není v LPIS a zemědělsky ji nelze obhospodařovat.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "mapa.budova",
+          "lpis.pokryti_pct"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby a ochrana z API KN nejsou k dispozici, takže právní stav nelze potvrdit. Z dostupných dat nic závadného nevyplývá.",
+        "fact_refs": [
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Parcela leží mimo ZCHÚ, Natura 2000 i záplavová území.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Bez územního plánu nelze žádný potenciál doložit a parcela je mimo investiční zaměření na půdu.",
+        "fact_refs": [
+          "ortofoto",
+          "mapa.druh_pozemku"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MIMO_PROFIL_ZASTAVENA",
+        "severity": "vysoka",
+        "description": "Parcela je zastavěná plocha s budovou v intravilánu, nikoli zemědělská nebo lesní půda. Ortofoto to potvrzuje.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.budova",
+          "ortofoto"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN (plomby, ochrana, LV)",
+        "why_it_matters": "Verdikt NEZAJEM se nezmění, ale chybí potvrzení právního stavu.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit dotaz znovu."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Parcelu dál neřešit, je mimo profil zemědělské a lesní půdy."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:03:34+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 21.0,
+    "cost_usd_equiv": 0.0488831,
+    "num_turns": 4,
+    "image": true
+  }
+}

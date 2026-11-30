@@ -1,0 +1,117 @@
+{
+  "parcel": "Klíčov u Mrákova (666238) – 5103",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Parcela 5103 je ostatní plocha s využitím ostatní komunikace, tedy polní cesta dlouhá asi 1,26 km a široká 8,4 m. Není to zemědělská ani lesní půda, takže je mimo profil Viagem a verdikt je NEZAJEM. Podíl v LPIS (58 %) je jen překryv s bloky družstva, který nevypovídá o obdělávané půdě k výkupu.",
+    "parcel_category": "ostatni_plocha",
+    "actual_use_observed": "Na ortofotu je dlouhý úzký pruh vedoucí mezi poli jako polní cesta. Po obou stranách je orná půda a travní porost. Část pruhu družstvo zřejmě obdělává spolu se sousedními bloky (LPIS 58,2 %).",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 1,
+        "rationale": "Ostatní plocha vedená jako komunikace, BPEJ se neuplatňuje.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Úzký pruh široký 8,4 m a dlouhý 1,26 km s velmi nízkou kompaktností, prakticky nesamostatný.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Údaje z KN o ochraně a plombách chybí. Komunikační parcely bývají často v obecním nebo veřejném vlastnictví.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.zpusob_vyuziti"
+        ]
+      },
+      "omezeni": {
+        "value": 4,
+        "rationale": "Mimo ZCHÚ, Natura 2000 i záplavová území. Sousední bloky LPIS jsou mírně až silně erozně ohrožené.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Polní cesta mezi poli bez zástavby, žádný zjevný potenciál nad rámec současného využití.",
+        "fact_refs": [
+          "mapa.zpusob_vyuziti",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MIMO_PROFIL_KOMUNIKACE",
+        "severity": "vysoka",
+        "description": "Parcela je ostatní plocha využívaná jako ostatní komunikace, ne zemědělská ani lesní půda.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "UZKY_PRUH",
+        "severity": "vysoka",
+        "description": "Efektivní šířka je 8,4 m při délce 1,26 km, parcela je prakticky nesamostatná.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost"
+        ]
+      },
+      {
+        "code": "UZIVANI_DRUZSTVEM",
+        "severity": "nizka",
+        "description": "Část parcely (58 %) leží v blocích LPIS obhospodařovaných družstvem. Je to jiná kultura než v KN a může jít o neformální nebo smluvní užívání.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.uzivatele",
+          "lpis.dily"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Údaje z KN (ochrana, plomby, vlastník, LV)",
+        "why_it_matters": "Pro komunikaci je důležité vědět, zda ji vlastní obec nebo stát. Verdikt to ale nezmění.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY nebo vyžádat LV z Nahlížení do KN."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Parcelu nezařazovat do výkupu, je to polní cesta mimo profil.",
+      "Pokud by o ni byl zájem kvůli přístupu k okolním pozemkům, zjistit vlastníka z LV."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:14:18+00:00",
+    "prompt_version": "5539bebe",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 29.7,
+    "cost_usd_equiv": 0.061516,
+    "num_turns": 4,
+    "image": true
+  }
+}

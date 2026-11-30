@@ -1,0 +1,166 @@
+{
+  "parcel": "Malá Bělá (690023) – 364/2",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "AKTIVNI_ZONA_ZAPLAV",
+      "severity": "vysoka",
+      "message": "74.8 % parcely leží v aktivní zóně záplavového území.",
+      "fact_refs": [
+        "zaplavy.aktivni_zona_pct"
+      ],
+      "verdict_cap": "PROVERIT"
+    },
+    {
+      "code": "MZCHU",
+      "severity": "vysoka",
+      "message": "Parcela v maloplošném ZCHÚ: NPP Klokočka (81.2 %). Hospodaření zásadně omezeno.",
+      "fact_refs": [
+        "ochrana.mzchu"
+      ],
+      "verdict_cap": "PROVERIT"
+    },
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Lesní pozemek o výměře 3 719 m², zapojený porost, ale 81 % leží v NPP Klokočka, téměř celý v EVL Natura 2000 a 75 % v aktivní zóně záplav. Hospodaření je zásadně omezené a omezení je neodstranitelné, proto jde o malý, nesamostatný a špatně přístupný pozemek bez investičního smyslu. Doporučuji nezájem; strop tvrdých flagů je PROVERIT, ale reálně nejde o cíl výkupu.",
+    "parcel_category": "lesni_pozemek",
+    "actual_use_observed": "Na ortofotu zapojený listnatý/smíšený les, bez budovy. Při jižní hranici vede železniční trať (soused Dráha) a podél ní koryto toku. Odpovídá druhu pozemku v KN (les).",
+    "fit_with_profile": "castecne",
+    "scores": {
+      "produkce": {
+        "value": 2,
+        "rationale": "Zapojený porost podle ortofota, ale bez dat o porostu a v NPP s omezeným hospodařením je reálné lesnické využití velmi omezené.",
+        "fact_refs": [
+          "ortofoto",
+          "mapa.druh_pozemku",
+          "ochrana.mzchu"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Malá výměra 0,37 ha, tvar protáhlý (kompaktnost 0,37), žádná sousední komunikace, jen přes sousední lesy nebo dráhu, není v LPIS.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "tvar.kompaktnost",
+          "pristup.komunikace",
+          "lpis.pokryti_pct"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 2,
+        "rationale": "Parcela je v NPP, tedy ve zvláštním režimu ochrany přírody, a ještě v EVL. API KN (plomby, ochrana) není k dispozici.",
+        "fact_refs": [
+          "ochrana.mzchu",
+          "ochrana.natura_evl",
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 1,
+        "rationale": "MZCHÚ (NPP) na 81 %, EVL na téměř celé ploše a aktivní zóna záplav na 75 %.",
+        "fact_refs": [
+          "ochrana.mzchu",
+          "ochrana.natura_evl",
+          "zaplavy.aktivni_zona_pct"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Les v NPP a aktivní zóně záplav, mimo zástavbu, bez potenciálu nad rámec lesního využití.",
+        "fact_refs": [
+          "ochrana.mzchu",
+          "zaplavy.aktivni_zona_pct",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MZCHU_NPP",
+        "severity": "vysoka",
+        "description": "81,2 % parcely leží v NPP Klokočka. Hospodaření je zásadně omezeno a vyžaduje souhlas orgánu ochrany přírody.",
+        "fact_refs": [
+          "ochrana.mzchu"
+        ]
+      },
+      {
+        "code": "AKTIVNI_ZONA_ZAPLAV",
+        "severity": "vysoka",
+        "description": "74,8 % parcely leží v aktivní zóně záplavového území (v Q100 je 90 %), v zóně platí zákaz staveb a omezení nakládání.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.q100_pct"
+        ]
+      },
+      {
+        "code": "NATURA_EVL",
+        "severity": "stredni",
+        "description": "Parcela je z 99,8 % v EVL Niva Bělé u Klokočky, což přidává další omezení lesnického hospodaření.",
+        "fact_refs": [
+          "ochrana.natura_evl"
+        ]
+      },
+      {
+        "code": "BEZ_PRISTUPU",
+        "severity": "stredni",
+        "description": "Podle katastru nesousedí s žádnou komunikací, sousedí s lesem, dráhou a korytem toku, takže přístup je nezajištěný.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      },
+      {
+        "code": "MALA_VYMERA",
+        "severity": "nizka",
+        "description": "Výměra 0,37 ha je pro samostatnou investici malá. Pozemek není v LPIS.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "lpis.pokryti_pct"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Data z API KN (plomby, ochrana, typ evidence, LV)",
+        "why_it_matters": "Nelze ověřit právní stav ani doplňující ochranu pozemku.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a zopakovat dotaz, případně vyžádat LV z Nahlížení do KN."
+      },
+      {
+        "what": "Lesní hospodářský plán / typ porostu a věk",
+        "why_it_matters": "Určuje hodnotu porostu, ale v NPP je jeho využitelnost stejně omezená.",
+        "how_to_obtain": "Údaje z LHP nebo od místního lesního hospodáře (ÚHÚL)."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "stredni",
+    "next_steps": [
+      "Neoslovovat vlastníka, pokud investiční strategie nepočítá s pozemky v ochraně přírody.",
+      "Pokud by se přesto zvažoval výkup, ověřit u orgánu ochrany přírody (AOPK/správa NPP), co smí vlastník dělat podle ochranných podmínek NPP.",
+      "Zjistit u správce povodí (Povodí) omezení v aktivní zóně záplav.",
+      "Doplnit data z API KN (plomby, LV) a zkontrolovat případné předkupní právo státu u pozemků v ZCHÚ."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-23T19:00:02+00:00",
+    "prompt_version": "8f0da3ad",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 18.8,
+    "cost_usd_equiv": 0.0478043,
+    "num_turns": 3,
+    "image": true
+  }
+}
