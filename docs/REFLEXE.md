@@ -1,5 +1,7 @@
 # Reflexe
 
+> Psáno 23. 11. po odevzdání interview úlohy, týká se fáze 1. Co přibylo potom (hromadné posouzení, OpenRouter, historie, demo, prompt na výkup a přeprodej), popisuje [POSTUP.md](POSTUP.md). Body níže, které se tím změnily: optika „investor do půdy“ je nahrazená výkupem a přeprodejem (ADR 013) a hromadný režim pro celé KÚ, zmíněný v části Provoz jako nápad do produkce, už existuje (ADR 010, 016).
+
 ## Co jsem postavil a proč takhle
 
 Zadání chtělo prompt a k němu minimální obal. Postavil jsem to obráceně: hlavní práce je v obalu a prompt má 33 řádků. Opírám to o tezi z ADR 002. U současných modelů rozhoduje o spolehlivosti hlavně čtveřice:
@@ -105,7 +107,7 @@ Je to užitečný signál „něco nesedí“, ne důkaz.
 7. **Hodnocení kvality textu** (LLM-as-judge s rubrikou, kalibrovaný na ručně ohodnocených výstupech) a víc běhů na case.
 
 ## Čas
-Odhad zadání byl 4–8 h. Reálně jsem strávil přibližně 2 h čistého času (18:20 až zhruba 20:30, detail v časovém logu v `DECISIONS.md`). Kód psal Claude Code. Moje práce byla:
+Odhad zadání byl 4–8 h. Reálně jsem strávil přibližně 2 h čistého času (18:20 až zhruba 20:30, detail v [POSTUP.md](POSTUP.md)). Kód psal Claude Code. Moje práce byla:
 - rozhodnout zaměření (investor do půdy, ne developer),
 - vybrat a ověřit zdroje dat,
 - určit, co rozhoduje kód a co model,

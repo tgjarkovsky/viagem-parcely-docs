@@ -1,0 +1,110 @@
+{
+  "parcel": "Břežany II (614955) – 1490",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Jde o 1,7 km dlouhou silnici (ostatní plocha, způsob využití Silnice, 21 867 m², šířka cca 13 m) mezi poli, končící u zástavby obce. Je mimo profil Viagem. LPIS pokrývá jen asi 0,6 % parcely, což jsou okrajové přesahy sousedních půdních bloků, ne obhospodařování. Pravděpodobný kupec ani nájemce není žádný, případně jen obec nebo správce silnice. Verdikt NEZAJEM.",
+    "parcel_category": "ostatni_plocha",
+    "actual_use_observed": "Na ortofotu je v celé délce komunikace mezi ornými poli, na východě zasahuje k okraji zástavby. Zemědělské využití na ní není vidět.",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 1,
+        "rationale": "Komunikace, neprodukční plocha. BPEJ se u ostatní plochy neuplatňuje.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "bpej.kody",
+          "ortofoto"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Nikdo ji neobhospodařuje (v LPIS cca 0,6 %, okrajové přesahy bloků). Je to silnice bez zjevného kupce nebo nájemce kromě obce či správce komunikace.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.dily",
+          "mapa.zpusob_vyuziti",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby a ochrana z API KN nejsou k dispozici. Silnice je navíc typicky veřejně užívaná.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.zpusob_vyuziti"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Mimo ZCHÚ, Natura i záplavová území.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Úzký dlouhý pruh komunikace bez stavebního potenciálu, zájemce jen veřejnoprávní subjekt.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost",
+          "mapa.zpusob_vyuziti"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MIMO_PROFIL_KOMUNIKACE",
+        "severity": "vysoka",
+        "description": "Parcela je silnice (ostatní plocha), mimo výkupní profil. Zemědělsky ani lesnicky nevyužitelná.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "BEZ_KUPCE",
+        "severity": "stredni",
+        "description": "V LPIS je jen asi 0,6 % parcely, nikdo ji neobhospodařuje a nemá zjevného kupce ani nájemce. Je dlouhá 1,7 km a široká 12,7 m.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "tvar.delka_m",
+          "tvar.efektivni_sirka_m"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Ochrana, plomby a list vlastnictví z API KN",
+        "why_it_matters": "Neznáme vlastníka (pravděpodobně obec nebo kraj) ani případné zatížení silnice.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY nebo dohledat list vlastnictví v Nahlížení do KN."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Neoslovovat vlastníka s nabídkou výkupu.",
+      "Pokud by byl zájem, ověřit u obce, zda jde o veřejně přístupnou komunikaci a zda ji vlastník nabízí."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-25T15:58:19+00:00",
+    "prompt_version": "97af913d",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 28.9,
+    "cost_usd_equiv": 0.0791895,
+    "num_turns": 4,
+    "image": true
+  }
+}

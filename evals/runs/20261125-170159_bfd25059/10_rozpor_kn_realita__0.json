@@ -1,0 +1,120 @@
+{
+  "parcel": "Břežany II (614955) – 1500",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Kompaktní orná půda 0,9 ha, třída ochrany I (87 bodů), u silnice, vedle zemědělského areálu a zástavby obce. V LPIS není a na ortofotu vypadá jako neobdělaná ladem ležící plocha (travní/ruderální porost, suché plochy). To je podstatný rozpor mezi KN a skutečností, proto PROVERIT. Pravděpodobný kupec je majitel sousedního areálu nebo okolní zemědělec, případně obec či developer na hraně zástavby. Před oslovením ověřit, zda pozemek někdo reálně využívá mimo LPIS.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu neobdělaná plocha (úhor nebo extenzivní travní porost se suchými lysými místy), uvnitř polní cesty a pásy stromů. Bez zástavby na parcele. Na severovýchodě soused se zemědělským areálem a zástavbou, na jihu lesní pás a silnice.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 5,
+        "rationale": "Třída ochrany I, 87 bodů, 100 % výměry.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Tvar a přístup jsou dobré, ale nikdo parcelu podle LPIS neobhospodařuje a na ortofotu je neobdělaná. Kupce lze hledat mezi sousedy a v blízkém areálu.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "tvar.kompaktnost",
+          "pristup.komunikace",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 4,
+        "rationale": "Běžná KN parcela orné půdy, ochrana jen ZPF. Plomby z API KN nejsou známy.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Mimo ZCHÚ, Natura i záplavová území.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 3,
+        "rationale": "Parcela leží u zástavby a zemědělského areálu a má přístup ze silnice. Bez územního plánu nelze doložit víc.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "NEOBHOSPODAROVANO",
+        "severity": "stredni",
+        "description": "Orná půda v KN s třídou ochrany I není v LPIS (0 %) a na ortofotu vypadá jako ladem ležící plocha. Nikdo ji zjevně neobdělává, což je rozpor mezi KN a skutečností.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.uzivatele",
+          "mapa.druh_pozemku",
+          "ortofoto"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Kvalitní půda (třída I, 87 bodů), kompaktní tvar a přístup ze dvou komunikací. Dobře prodejná sousedním zemědělcům.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "tvar.kompaktnost",
+          "pristup.sousedni_komunikace"
+        ]
+      },
+      {
+        "description": "Parcela sousedí se zástavbou a zemědělským areálem, takže ji může koupit soused, obec nebo developer.",
+        "fact_refs": [
+          "ortofoto"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN (plomby, ochrana, LV)",
+        "why_it_matters": "Plomby nebo zvláštní ochrana by mohly výkup zkomplikovat.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a znovu spustit, nebo vyžádat LV z Nahlížení do KN."
+      },
+      {
+        "what": "Skutečné využití a případný pachtýř mimo LPIS",
+        "why_it_matters": "Určuje, zda má parcela zjevného kupce, nebo je opuštěná.",
+        "how_to_obtain": "Ohledání na místě, novější ortofoto, dotaz u obce nebo vlastníka."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Ověřit na místě nebo na novějším ortofotu, zda pozemek někdo využívá (seč, pastva, pacht mimo LPIS).",
+      "Zjistit vlastníka a LV (spoluvlastnictví, plomby, břemena, zástavy).",
+      "Zkontrolovat územní plán, zda parcela nepatří do zastavitelné plochy.",
+      "Oslovit majitele sousedního zemědělského areálu a okolní zemědělce jako možné kupce."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-25T16:02:00+00:00",
+    "prompt_version": "bfd25059",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 48.0,
+    "cost_usd_equiv": 0.1449723,
+    "num_turns": 5,
+    "image": true
+  }
+}

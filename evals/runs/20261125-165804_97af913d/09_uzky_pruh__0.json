@@ -1,0 +1,167 @@
+{
+  "parcel": "Přísnotice (736261) – 753/30",
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "AKTIVNI_ZONA_ZAPLAV",
+      "severity": "vysoka",
+      "message": "100.0 % parcely leží v aktivní zóně záplavového území.",
+      "fact_refs": [
+        "zaplavy.aktivni_zona_pct"
+      ],
+      "verdict_cap": "PROVERIT"
+    },
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    },
+    {
+      "code": "UZKY_PRUH",
+      "severity": "stredni",
+      "message": "Úzký pruh (efektivní šířka 3.6 m).",
+      "fact_refs": [
+        "tvar.efektivni_sirka_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Úzký pruh orné půdy (728 m², šířka 3,6 m, délka 201 m) uvnitř velkého obdělávaného honu, 98,4 % v LPIS u fyzické osoby. Pravděpodobný kupec/nájemce je stávající uživatel v LPIS, případně sousední zemědělci. Tvrdý flag omezuje verdikt na PROVERIT kvůli 100% aktivní zóně záplav: je třeba ověřit, jak moc to omezuje prodejnost a užívání, protože pole je přitom obdělávané.",
+    "parcel_category": "orna_puda",
+    "actual_use_observed": "Na ortofotu je pruh mezi obdělávanými poli (orba) a dělí dvě skupiny podélných parcel. Odpovídá LPIS (standardní orná půda, 98,4 %). Na jednom konci při lese, ale pruh samotný je na poli.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 4,
+        "rationale": "Vážený průměr 57 bodů, 76,5 % třída III a 23,5 % třída II. Hodnoceno podle bodů, ne jen nejvyšší třídy.",
+        "fact_refs": [
+          "bpej.body_vazeny_prumer",
+          "bpej.tridy_ochrany_pct"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Pruh je obdělávaný (LPIS 98,4 %), ale je jen 3,6 m široký a nemá přístup z komunikace. Zjevný kupec je uživatel v LPIS.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "tvar.efektivni_sirka_m",
+          "pristup.komunikace",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 4,
+        "rationale": "Běžná KN parcela, orná půda bez budovy. Plomby ani ochrana z KN nejsou známé, protože API KN neodpovědělo.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.budova",
+          "zdroj.api_kn"
+        ]
+      },
+      "omezeni": {
+        "value": 1,
+        "rationale": "Celá parcela leží v aktivní zóně záplavového území. ZCHÚ a Natura se jí netýkají a eroze je nízká.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "ochrana.vzchu",
+          "ochrana.natura_evl",
+          "lpis.dily"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Úzký pruh uvnitř pole, mimo zástavbu a bez komunikace. Prodejný jen na zemědělském trhu.",
+        "fact_refs": [
+          "tvar.uzky_pruh",
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "AKTIVNI_ZONA_ZAPLAV",
+        "severity": "vysoka",
+        "description": "100 % parcely leží v aktivní zóně záplavového území. Omezuje stavby a úpravy terénu a může omezit hodnotu i využití. Orná půda se zde přesto obdělává.",
+        "fact_refs": [
+          "zaplavy.aktivni_zona_pct",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      {
+        "code": "UZKY_PRUH",
+        "severity": "stredni",
+        "description": "Efektivní šířka 3,6 m při délce 201 m. Samostatně je pruh obtížně použitelný, využít ho může prakticky jen uživatel sousedního pole.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.kompaktnost"
+        ]
+      },
+      {
+        "code": "BEZ_PRISTUPU",
+        "severity": "nizka",
+        "description": "Parcela nesousedí s komunikací. Přístup vede přes sousední orná pole, což je u polí v honu běžné.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Pachtýř v LPIS (fyzická osoba) obhospodařuje pruh jako součást velkého bloku a je přirozený kupec nebo nájemce. Pruh je pro něj součást pole.",
+        "fact_refs": [
+          "lpis.uzivatele",
+          "lpis.dily"
+        ]
+      },
+      {
+        "description": "Sousedé (456 m společné hranice s ornou půdou) jsou další možní kupci. Pruh vede mezi dvěma skupinami obdělávaných parcel.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Ochrana, plomby a LV z API KN",
+        "why_it_matters": "Neověříme plomby, typ evidence ani vlastníka a spoluvlastníky.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a opakovat dotaz, případně vyžádat LV z nahlížení do KN."
+      },
+      {
+        "what": "Skutečný dopad aktivní zóny záplav na využití a prodejnost",
+        "why_it_matters": "Aktivní zóna zakazuje stavby a může ovlivnit pachtovní i kupní zájem. Pole se ale obdělává.",
+        "how_to_obtain": "Ověřit u vodoprávního úřadu a ve Vodohospodářské mapě, jak je zóna vymezena a co omezuje."
+      }
+    ],
+    "verdict": "PROVERIT",
+    "confidence": "stredni",
+    "next_steps": [
+      "Ověřit u vodoprávního úřadu, co aktivní zóna záplav konkrétně omezuje u orné půdy.",
+      "Vyžádat LV (vlastník, spoluvlastníci, břemena, plomby) a doplnit data z API KN.",
+      "Zjistit, kdo je uživatel v LPIS, a zda pruh pachtuje od vlastníka.",
+      "Po oslovení vlastníka nabídnout pruh jako první pachtýři a poté sousedním zemědělcům.",
+      "Zvážit nízkou cenu odpovídající úzkému pruhu bez přístupu a s omezením záplavami."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-25T15:58:04+00:00",
+    "prompt_version": "97af913d",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 20.4,
+    "cost_usd_equiv": 0.0765209,
+    "num_turns": 3,
+    "image": true
+  }
+}

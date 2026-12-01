@@ -1,0 +1,155 @@
+[
+ {
+  "id": "01_orna_happy",
+  "run": 0,
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 3,
+   "obhospodarovatelnost": 4,
+   "pravni_cistota": 4,
+   "omezeni": 5,
+   "upside": 1
+  },
+  "risks": [
+   "BEZ_PRISTUPU_Z_KOMUNIKACE",
+   "DELENY_UZIVATEL"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 34.5,
+  "cost": 0.1120868
+ },
+ {
+  "id": "09_uzky_pruh",
+  "run": 0,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 4,
+   "obhospodarovatelnost": 3,
+   "pravni_cistota": 4,
+   "omezeni": 1,
+   "upside": 1
+  },
+  "risks": [
+   "AKTIVNI_ZONA_ZAPLAV",
+   "BEZ_PRISTUPU",
+   "UZKY_PRUH"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 20.4,
+  "cost": 0.0765209
+ },
+ {
+  "id": "10_rozpor_kn_realita",
+  "run": 0,
+  "verdict": "PROVERIT",
+  "verdict_llm": "PROVERIT",
+  "override": null,
+  "scores": {
+   "produkce": 5,
+   "obhospodarovatelnost": 3,
+   "pravni_cistota": 4,
+   "omezeni": 5,
+   "upside": 3
+  },
+  "risks": [
+   "MIMO_LPIS_NEOBDELAVANO"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 42.5,
+  "cost": 0.11924589999999999
+ },
+ {
+  "id": "11_zastavena_plocha",
+  "run": 0,
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 1,
+   "obhospodarovatelnost": 2,
+   "pravni_cistota": 3,
+   "omezeni": 5,
+   "upside": 3
+  },
+  "risks": [
+   "BEZ_VYUZITI_LPIS",
+   "MIMO_PROFIL"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 14.8,
+  "cost": 0.064327
+ },
+ {
+  "id": "12_silnice",
+  "run": 0,
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 1,
+   "obhospodarovatelnost": 1,
+   "pravni_cistota": 3,
+   "omezeni": 5,
+   "upside": 1
+  },
+  "risks": [
+   "BEZ_KUPCE",
+   "MIMO_PROFIL_KOMUNIKACE"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 28.9,
+  "cost": 0.0791895
+ },
+ {
+  "id": "14_stavebni_st",
+  "run": 0,
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 1,
+   "obhospodarovatelnost": 1,
+   "pravni_cistota": 3,
+   "omezeni": 5,
+   "upside": 2
+  },
+  "risks": [
+   "MIMO_PROFIL_ZASTAVENA"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 23.5,
+  "cost": 0.0674938
+ },
+ {
+  "id": "16_zahrada_v_zastavbe",
+  "run": 0,
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "scores": {
+   "produkce": 5,
+   "obhospodarovatelnost": 3,
+   "pravni_cistota": 4,
+   "omezeni": 5,
+   "upside": 3
+  },
+  "risks": [
+   "BEZ_PRISTUPU_Z_KOMUNIKACE",
+   "UZKY_PRUH"
+  ],
+  "fails": [],
+  "bad_refs": [],
+  "duration_s": 32.8,
+  "cost": 0.08788480000000001
+ }
+]

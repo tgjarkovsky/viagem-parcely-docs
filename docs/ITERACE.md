@@ -54,3 +54,20 @@ Proč nejde o kosmetiku: mění se **definice výstupu**, ne formulace. Selhán�
 **Výsledek v2 (`5539bebe`):** hlavní sada 30/30 (15 × 2), hold-out 18/18 (6 × 3). H6 je teď stabilně ZÁJEM 3/3 a hold-out má shodu verdiktu 6/6.
 Jediná zbývající nestabilita: 08 (TTP v Praze, 62 % v aktivní zóně) 1× PROVĚŘIT, 1× NEZÁJEM. Strop pravidel je PROVĚŘIT a obě odpovědi jsou obhajitelné. Pevnější hranici by dal jen další tvrdý práh (např. aktivní zóna > 50 % → NEZÁJEM), ale to je obchodní rozhodnutí Viagem, ne moje (viz reflexe).
 Skóre kolísají o ±1 bod u 1–3 oblastí v polovině cases. Verdikt to nemění, ale je to další kandidát na přesun do kódu (např. `produkce` je čistá funkce BPEJ).
+
+## v3 – výkup a přeprodej (`bfd25059`, 25. 11.)
+Změna zadání, ne oprava chyby: Viagem pozemky dlouhodobě nedrží, vykupuje je a prodává dál (ADR 013). Prompt v0–v2 hodnotil optikou investora, který půdu drží, a proto odmítal parcely, které Viagem chce: úzký pruh, který obhospodařuje uživatel sousedního bloku, nebo zahradu mezi zahradami.
+
+Změny:
+- **Profil** rozšířen o zahrady a pozemky na okraji zástavby.
+- **Hodnota = kdo pozemek koupí:** uživatel v LPIS (pachtýř), sousedé, developer nebo obec. Malá výměra, úzký pruh a chybějící přístup samy o sobě nejsou důvod k `NEZAJEM`, jen když parcela nemá zjevného kupce.
+- **Pacht** je pro Viagem plus, protože pachtýř je první kandidát na koupi (dřív „výnos z pachtu“).
+- **Rubrika:** `obhospodarovatelnost` = využitelnost pro kupce, `upside` = potenciál přeprodeje nad zemědělskou cenu (nově stupeň 4 pro hranu zastavěného území s přístupem).
+- **Summary** musí jmenovat pravděpodobného kupce. Stejně upravené popisy polí ve schématu.
+
+Eval:
+- Case 09 (úzký pruh 728 m², z 98 % v bloku 47 ha) má nově očekávaný verdikt `ZAJEM`/`PROVERIT` a zmínku o LPIS (dřív `PROVERIT`/`NEZAJEM`).
+- Nový case 16: zahrada 153 m² mezi zahradami a zástavbou, bez přístupu, mimo LPIS. Očekávání `ZAJEM`/`PROVERIT`, kategorie zahrada, v profilu.
+- Běh na 7 dotčených cases po 1 běhu: mezikrok `97af913d` 7/7, finální `bfd25059` 7/7 (`evals/runs/20261125-170159_bfd25059/report.md`). Case 09 dopadl `PROVERIT`, case 16 `ZAJEM`.
+
+**Co chybí:** celá sada a hold-out s v3 neběžely a 1 běh na case neříká nic o stabilitě. Výsledky v0–v2 v tabulkách výše platí pro starý prompt.

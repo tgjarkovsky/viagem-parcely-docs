@@ -1,0 +1,157 @@
+{
+  "parcel": "Břežany II (614955) – 470/7",
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    },
+    {
+      "code": "UZKY_PRUH",
+      "severity": "stredni",
+      "message": "Úzký pruh (efektivní šířka 10.2 m).",
+      "fact_refs": [
+        "tvar.efektivni_sirka_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Malá zahrada (153 m²) za řadou domů na okraji zástavby, bez budovy, mimo LPIS. Pravděpodobní kupci jsou sousedé, tedy vlastníci přilehlých domů a zahrad (společná hranice 27 m se zastavěnými parcelami a 27 m se zahradami). Je v profilu a nemá zjištěné vysoké riziko, proto ZAJEM. Chybějící přístup z komunikace nevadí, protože zjevný kupec je soused.",
+    "parcel_category": "zahrada",
+    "actual_use_observed": "Na ortofotu je zarostlá zahrada se stromy a keři uvnitř bloku domů, bez zástavby. Navazují na ni sousední zahrady a dvory domů. Do LPIS nepatří.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 5,
+        "rationale": "BPEJ 2.10.00, třída ochrany I, 85 bodů. U zahrady verdikt na produkci nestavíme.",
+        "fact_refs": [
+          "bpej.kody",
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Malá úzká parcela bez přístupu z komunikace a mimo LPIS, ale obklopená domy a zahradami, takže má zjevné kupce mezi sousedy.",
+        "fact_refs": [
+          "tvar.uzky_pruh",
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m",
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 4,
+        "rationale": "Běžná parcela KN, bez plomby, ochrana jen ZPF. Vlastnictví a břemena nejsou ve vstupu.",
+        "fact_refs": [
+          "kn.typ_parcely",
+          "kn.plomby",
+          "kn.zpusoby_ochrany"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Mimo ZCHÚ, Natura i záplavová území.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 3,
+        "rationale": "Zahrada v zástavbě, kterou může koupit soused. Bez přístupu z komunikace a bez územního plánu nelze doložit víc.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "pristup.komunikace",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+        "severity": "nizka",
+        "description": "Parcela nesousedí s žádnou komunikací, přístup je jen přes sousední pozemky. Kupec z řad sousedů to řeší sám.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      },
+      {
+        "code": "UZKY_PRUH",
+        "severity": "nizka",
+        "description": "Malá výměra 153 m², efektivní šířka 10 m. Pro samostatné zemědělské využití nevhodná, pro souseda jako zahrada použitelná.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "mapa.vymera_m2",
+          "ortofoto"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Prodej sousedním vlastníkům domů nebo zahrad, kteří parcelu mohou připojit ke své zahradě.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      },
+      {
+        "description": "Půda třídy I s 85 body je kvalitní, ale u zahrady v zástavbě to na ceně moc nepřidá.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Vlastník, spoluvlastnické podíly, věcná břemena a zástavy",
+        "why_it_matters": "Určuje, s kým se jedná a zda lze parcelu převést čistě. Standardní due diligence.",
+        "how_to_obtain": "List vlastnictví č. 407 v k. ú. Břežany II z Nahlížení do KN."
+      },
+      {
+        "what": "Územní plán (zařazení parcely do zastavěného území)",
+        "why_it_matters": "Případně zvýší upside, kdyby šlo o zastavitelnou plochu.",
+        "how_to_obtain": "Územní plán obce na webu obce nebo na stavebním úřadě."
+      },
+      {
+        "what": "Skutečný přístup na parcelu a kdo ji fakticky užívá",
+        "why_it_matters": "Pomůže určit nejpravděpodobnějšího kupce mezi sousedy.",
+        "how_to_obtain": "Ohledání na místě, dotaz u sousedů."
+      }
+    ],
+    "verdict": "ZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Stáhnout LV č. 407 a ověřit vlastníka, podíly, břemena a zástavy.",
+      "Zjistit, kdo z okolních domů parcelu fakticky užívá.",
+      "Oslovit vlastníka s nabídkou výkupu.",
+      "Po výkupu nabídnout parcelu sousedům, nejdřív majitelům přilehlých domů.",
+      "Zkontrolovat územní plán, zda parcela leží v zastavěném území."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-25T15:58:39+00:00",
+    "prompt_version": "97af913d",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 32.8,
+    "cost_usd_equiv": 0.08788480000000001,
+    "num_turns": 4,
+    "image": true
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "parcel": "Úvaly u Prahy (775738) – 2000",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Parcela 2000 v Úvalech je zastavěná plocha (256 m²) s rodinným domem v souvislé zástavbě u nádraží, tedy mimo výkupní profil Viagem. V LPIS není, nikdo ji nehospodaří. Případným kupcem je jen soused nebo vlastník okolních domů a zahrad, ne zemědělec. Verdikt: NEZAJEM.",
+    "parcel_category": "zastavena_plocha",
+    "actual_use_observed": "Na ortofotu je na parcele dům (střecha) v řadové zástavbě podél ulice u nádraží, zbytek je malý dvůr nebo zahrada. Sousedí zahrady a další domy.",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 1,
+        "rationale": "Zastavěná plocha s budovou, BPEJ se neuplatňuje, zemědělská produkce žádná.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.budova",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "V LPIS není, nikdo ji nehospodaří. Kupce mimo běžný trh s domy nemá.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.uzivatele",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "API KN nebylo dostupné, plomby a ochrana nejsou známé. Parcela s domem bývá právně složitější.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.budova"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Mimo ZCHÚ, Natura i záplavová území.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_evl",
+          "ochrana.natura_po",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 2,
+        "rationale": "Dům v zástavbě s přístupem z komunikace, ale hotová nemovitost, ne pozemek k přeprodeji sousedům či developerovi.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MIMO_PROFIL_ZASTAVENA",
+        "severity": "vysoka",
+        "description": "Druh pozemku je zastavěná plocha a nádvoří s budovou. Viagem takové parcely nevykupuje.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.budova",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "BEZ_UZIVATELE_LPIS",
+        "severity": "stredni",
+        "description": "Parcela není v LPIS a nikdo ji zemědělsky nevyužívá, takže chybí přirozený kupec.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.uzivatele"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Údaje z API KN (plomby, ochrana, vlastnictví, LV)",
+        "why_it_matters": "Neznáme právní stav parcely. Verdikt to ale nemění, protože je mimo profil.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY a spustit dotaz znovu, případně vyžádat LV z Nahlížení do KN."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Neoslovovat vlastníka s nabídkou výkupu, parcela je mimo profil.",
+      "Pokud jde o balík více parcel od jednoho vlastníka, posoudit jen zahrady a zemědělské parcely samostatně."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-25T16:02:00+00:00",
+    "prompt_version": "bfd25059",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 24.8,
+    "cost_usd_equiv": 0.0907161,
+    "num_turns": 4,
+    "image": true
+  }
+}

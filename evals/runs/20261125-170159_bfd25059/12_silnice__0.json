@@ -1,0 +1,117 @@
+{
+  "parcel": "Břežany II (614955) – 1490",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Parcela 1490 je silnice (ostatní plocha) dlouhá asi 1,7 km a široká 12,7 m, vede polem k zástavbě obce. Je mimo profil Viagem. Do LPIS zasahuje jen 0,6 % (okraje sousedních půdních bloků), takže ji nikdo neobhospodařuje. Pravděpodobný kupec je jen obec nebo kraj jako správce komunikace, zemědělec ani soused ne. Verdikt je NEZAJEM.",
+    "parcel_category": "ostatni_plocha",
+    "actual_use_observed": "Na ortofotu je pás komunikace, který vede mezi poli k zástavbě obce na východě. Vlastní zemědělské využití parcely není vidět. LPIS se jí dotýká jen okrajovým přesahem sousedních bloků orné půdy.",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 1,
+        "rationale": "Silnice, neprodukční plocha, BPEJ se neuplatňuje.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "bpej.kody"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Nikdo ji neobhospodařuje (LPIS 0,6 %), je to komunikace a zjevný kupec chybí.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "tvar.kompaktnost",
+          "tvar.efektivni_sirka_m",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby a ochrana z KN nejsou k dispozici. Silnice obvykle slouží veřejnému užívání, vlastnictví ve vstupu ověřit nelze.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.zpusob_vyuziti"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Mimo ZCHÚ, Natura i záplavová území.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 1,
+        "rationale": "Pás silnice nelze přeprodat sousedům ani developerovi jako stavební či zahradní pozemek.",
+        "fact_refs": [
+          "mapa.zpusob_vyuziti",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MIMO_PROFIL_KOMUNIKACE",
+        "severity": "vysoka",
+        "description": "Parcela je silnice vedená jako ostatní plocha. Do výkupního profilu nespadá.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.zpusob_vyuziti",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "BEZ_KUPCE",
+        "severity": "vysoka",
+        "description": "V LPIS je jen 0,6 % parcely, nikdo ji nehospodaří a neleží na ní žádný využívaný pozemek. Žádný zjevný kupec mimo veřejnou správu.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.dily",
+          "ortofoto"
+        ]
+      },
+      {
+        "code": "UZKY_DLOUHY_PAS",
+        "severity": "nizka",
+        "description": "Protáhlý pás, délka asi 1,7 km, šířka 12,7 m, kompaktnost 0,02.",
+        "fact_refs": [
+          "tvar.delka_m",
+          "tvar.efektivni_sirka_m",
+          "tvar.kompaktnost"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Vlastník a vlastnické poměry, plomby, věcná břemena (API KN nedostupné)",
+        "why_it_matters": "U silnice jde pravděpodobně o majetek obce nebo kraje. Pro verdikt NEZAJEM to nic nemění.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY, případně výpis z LV z Nahlížení do KN."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Parcelu neoslovovat.",
+      "Pokud půjde o tip od vlastníka, ověřit na LV, zda parcela není silnice ve vlastnictví obce nebo kraje."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-25T16:02:24+00:00",
+    "prompt_version": "bfd25059",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 28.1,
+    "cost_usd_equiv": 0.07845490000000001,
+    "num_turns": 4,
+    "image": true
+  }
+}

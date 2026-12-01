@@ -1,0 +1,97 @@
+{
+  "parcel": "Břežany II (614955) – st. 10",
+  "verdict": "NEZAJEM",
+  "verdict_llm": "NEZAJEM",
+  "override": null,
+  "hard_flags": [],
+  "assessment": {
+    "summary": "Parcela st. 10 (372 m²) je zastavěná plocha s budovou uprostřed obce, což potvrzuje i ortofoto. Je mimo profil Viagem: není to zemědělská ani lesní půda, zahrada ani pozemek na okraji zástavby. V LPIS není. Pravděpodobný kupec žádný, jen běžný realitní trh se stavbami. Verdikt NEZAJEM.",
+    "parcel_category": "zastavena_plocha",
+    "actual_use_observed": "Na ortofotu je parcela převážně zastavěná budovou se sedlovou střechou, v souvislé zástavbě u silnice. Odpovídá katastru (zastavěná plocha a nádvoří).",
+    "fit_with_profile": "mimo_profil",
+    "scores": {
+      "produkce": {
+        "value": 1,
+        "rationale": "Zastavěná plocha je neprodukční, BPEJ se neuplatňuje.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "bpej.kody",
+          "mapa.budova"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 1,
+        "rationale": "Parcela není v LPIS, nikdo ji zemědělsky nevyužívá a pro model Viagem nemá zjevného kupce.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "lpis.uzivatele",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 3,
+        "rationale": "Plomby a ochranu z API KN neznáme. Je to běžná KN parcela se stavbou, vlastnictví a břemena nejsou ve vstupu.",
+        "fact_refs": [
+          "zdroj.api_kn",
+          "mapa.budova"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Mimo ZCHÚ, Natura 2000 i záplavová území.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 2,
+        "rationale": "Parcela má přístup ze silnice a leží v zástavbě, ale jde o stavbu, kterou prodává realitní trh, ne výkup pozemků.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "mapa.budova",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "MIMO_PROFIL_ZASTAVENA",
+        "severity": "vysoka",
+        "description": "Zastavěná plocha s budovou je mimo výkupní profil Viagem a nemá využití v LPIS.",
+        "fact_refs": [
+          "mapa.druh_pozemku",
+          "mapa.budova",
+          "lpis.pokryti_pct"
+        ]
+      }
+    ],
+    "opportunities": [],
+    "data_gaps": [
+      {
+        "what": "Ochrana, plomby a LV z API KN",
+        "why_it_matters": "Verdikt NEZAJEM to nezmění, protože parcela je mimo profil.",
+        "how_to_obtain": "Doplnit CUZK_API_KEY nebo vyžádat LV z Nahlížení do KN."
+      }
+    ],
+    "verdict": "NEZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Neoslovovat vlastníka, parcela je mimo profil.",
+      "Případnou nabídku předat kolegům přes realitní kanál, pokud se tak u zastavěných parcel postupuje."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-25T16:02:36+00:00",
+    "prompt_version": "bfd25059",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 22.9,
+    "cost_usd_equiv": 0.067126,
+    "num_turns": 4,
+    "image": true
+  }
+}

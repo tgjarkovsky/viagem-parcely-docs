@@ -1,0 +1,165 @@
+{
+  "parcel": "Břežany II (614955) – 470/7",
+  "verdict": "ZAJEM",
+  "verdict_llm": "ZAJEM",
+  "override": null,
+  "hard_flags": [
+    {
+      "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+      "severity": "nizka",
+      "message": "Parcela podle katastru nesousedí s žádnou komunikací. U polí uvnitř honu běžné (přístup přes sousední pozemky), ale právně jde o pozemek bez zajištěného přístupu – relevantní hlavně při samostatném prodeji nebo změně uživatele.",
+      "fact_refs": [
+        "pristup.komunikace",
+        "okoli.sousede_dle_vyuziti_m"
+      ],
+      "verdict_cap": null
+    },
+    {
+      "code": "UZKY_PRUH",
+      "severity": "stredni",
+      "message": "Úzký pruh (efektivní šířka 10.2 m).",
+      "fact_refs": [
+        "tvar.efektivni_sirka_m"
+      ],
+      "verdict_cap": null
+    }
+  ],
+  "assessment": {
+    "summary": "Malá zahrada (153 m²) uprostřed řadové zástavby, bez budovy. Pravděpodobný kupec je soused, tedy majitel okolních domů a zahrad (společná hranice se zahradami i zastavěnými plochami). Je v profilu, zjevný kupec existuje a nic závažného se nezjistilo. Chybějící přístup z komunikace a úzký tvar jsou u zahrady v zástavbě běžné. Verdikt je ZAJEM.",
+    "parcel_category": "zahrada",
+    "actual_use_observed": "Na ortofotu je zarostlá zahrada (keře, stromy) za domy v řadové zástavbě, bez budovy. V LPIS parcela není.",
+    "fit_with_profile": "v_profilu",
+    "scores": {
+      "produkce": {
+        "value": 5,
+        "rationale": "BPEJ 2.10.00, třída ochrany I, 85 bodů. U zahrady na produkci verdikt nestavím.",
+        "fact_refs": [
+          "bpej.nejvyssi_trida",
+          "bpej.body_vazeny_prumer"
+        ]
+      },
+      "obhospodarovatelnost": {
+        "value": 3,
+        "rationale": "Parcela je malá, úzká, bez přístupu z komunikace a mimo LPIS. Zjevné kupce má mezi sousedy, kteří ji pravděpodobně využívají jako zahradu.",
+        "fact_refs": [
+          "tvar.uzky_pruh",
+          "pristup.komunikace",
+          "lpis.pokryti_pct",
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      },
+      "pravni_cistota": {
+        "value": 4,
+        "rationale": "Běžná parcela KN bez plomb, ochrana jen ZPF. Vlastnictví a břemena ve vstupu nejsou.",
+        "fact_refs": [
+          "kn.typ_parcely",
+          "kn.plomby",
+          "kn.zpusoby_ochrany"
+        ]
+      },
+      "omezeni": {
+        "value": 5,
+        "rationale": "Mimo ZCHÚ, Natura i záplavová území.",
+        "fact_refs": [
+          "ochrana.vzchu",
+          "ochrana.mzchu",
+          "ochrana.natura_po",
+          "ochrana.natura_evl",
+          "zaplavy.nejhorsi"
+        ]
+      },
+      "upside": {
+        "value": 3,
+        "rationale": "Zahrada v zástavbě obce, kterou koupí soused. Bez přístupu z komunikace a bez územního plánu výš nehodnotím.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "pristup.komunikace",
+          "ortofoto"
+        ]
+      }
+    },
+    "risks": [
+      {
+        "code": "BEZ_PRISTUPU_Z_KOMUNIKACE",
+        "severity": "nizka",
+        "description": "Parcela podle katastru nesousedí s komunikací, přístup vede přes sousední pozemky. U zahrady zapuštěné v zástavbě je to běžné a kupec ze sousedství problém nemá.",
+        "fact_refs": [
+          "pristup.komunikace",
+          "okoli.sousede_dle_vyuziti_m"
+        ]
+      },
+      {
+        "code": "UZKY_PRUH",
+        "severity": "nizka",
+        "description": "Efektivní šířka 10,2 m a délka 15 m. Pro zahradu a prodej sousedovi nevadí. Tvrdý flag má sice severitu střední, ale tvar sousedům využití nebrání.",
+        "fact_refs": [
+          "tvar.efektivni_sirka_m",
+          "tvar.delka_m",
+          "tvar.uzky_pruh"
+        ]
+      },
+      {
+        "code": "MIMO_LPIS",
+        "severity": "nizka",
+        "description": "Parcela není v LPIS. U zahrady v zástavbě je to očekávané a nejde o zanedbanou zemědělskou půdu.",
+        "fact_refs": [
+          "lpis.pokryti_pct",
+          "ortofoto"
+        ]
+      }
+    ],
+    "opportunities": [
+      {
+        "description": "Přeprodej sousedům (majitelé okolních domů a zahrad) k rozšíření zahrady. Parcela sousedí s nimi na hranici 26,7 m se zahradami a 27,4 m se zastavěnými plochami.",
+        "fact_refs": [
+          "okoli.sousede_dle_vyuziti_m",
+          "ortofoto"
+        ]
+      },
+      {
+        "description": "Malá výměra 153 m² znamená nízký kapitál na výkup. Půda je třídy ochrany I.",
+        "fact_refs": [
+          "mapa.vymera_m2",
+          "bpej.nejvyssi_trida"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "what": "Vlastník a spoluvlastnické podíly (LV 407), věcná břemena, zástavy",
+        "why_it_matters": "Určuje, koho oslovit a zda jde parcelu koupit bez zátěží.",
+        "how_to_obtain": "Výpis z katastru nemovitostí k LV 407 (Nahlížení do KN)."
+      },
+      {
+        "what": "Skutečný uživatel zahrady a vztah k sousedním domům",
+        "why_it_matters": "Pravděpodobně jde o první kupce. Vlastník může být některý ze sousedů.",
+        "how_to_obtain": "Porovnat vlastníky okolních parcel na LV a ověřit při oslovení vlastníka."
+      },
+      {
+        "what": "Územní plán (zastavitelnost)",
+        "why_it_matters": "Může zvýšit potenciál přeprodeje.",
+        "how_to_obtain": "Územní plán obce Břežany II, případně dotaz na stavební úřad."
+      }
+    ],
+    "verdict": "ZAJEM",
+    "confidence": "vysoka",
+    "next_steps": [
+      "Zjistit vlastníka z LV 407 a zda nevlastní i sousední parcely.",
+      "Ověřit na LV břemena, zástavy a podíly.",
+      "Oslovit vlastníka s nabídkou výkupu.",
+      "Připravit oslovení sousedů jako kupců (majitelé okolních domů a zahrad).",
+      "Zkontrolovat územní plán obce."
+    ]
+  },
+  "meta": {
+    "assessed_at": "2026-11-25T16:02:36+00:00",
+    "prompt_version": "bfd25059",
+    "backend": "claude_code",
+    "model": "sonnet",
+    "duration_s": 33.1,
+    "cost_usd_equiv": 0.088085,
+    "num_turns": 4,
+    "image": true
+  }
+}
